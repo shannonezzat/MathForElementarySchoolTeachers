@@ -61,7 +61,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "1.1",
   "title": "Intro To Logic",
-  "body": " Intro To Logic   Logic   When we say sentences like \"I will have a coffee or a donut\" or \"If a number is even and divisible by three then it is divisible by six\" we want to make sure we all agree on the precise meaning of the sentence. In this section, we will:    introduce the topic of logical statements  give precise meaning to common english words like \"and\", \"or\", \"all\", \"some\", \"if\", and \"then\"  determine exactly when logical statements are true (and when they are false) and how to show this  introduce various related statements to \"if-then\" statements.    As we move forward in our study we will have a common \"language\" for expressing mathematical ideas.     The Basics  One of the most important aspects of mathematics is communication. As much as it's important to solve problems and master arithmetic and algebraic skills, it's just as important to be able to communicate your answers (or questions) to others so that everyone has the same understanding of what is being said mathematically.  In mathematics we really care about the truth of sentences that we write or say. We introduce the following concepts:   A statement is a sentence that has exactly one truth value; True or False.   \"Ottawa is the capital of Canada\" is a true statement.  \" \" is a false statement.   Non-Examples  \"What time is it?\" is a sentence that is not a statement. It is simply a question and cannot be given a truth value of true or false. Similarly, \"Go do you homework.\" is a command, and not a statement.    Sometimes we want sentences to have a variable in them so that when we fill in the variable with a value it becomes a statement.   An open sentence is a sentence with a variable such that the sentence becomes a statement when you fill in a value into the variable.   \" \" is an open sentence. It is true when or and false for any other numbers.  \"Winnipeg is the capital city of Canadian province P\" is an open sentence. It is true when P = \"Manitoba\" and false for all other Canadian provinces.     Notes For a Deeper Understanding     In open sentences, we usually restrict the allowable inputs for variables. The set of allowable inputs is called the domain . In the first example above, it's implicit that we only want to be a number, and not, say, a colour, or telephone, or anything else! If it's not entirely clear what the domain of an open sentence is, we should tell people what the domain is.    We want statements to have exactly one truth value; either True(T) or False(F). If we know a sentence with a well-defined truth value is a statement and it's not true, it must be false. The easiest way to think about this is by asking yourself \"am I being lied to?\" If the answer is no, then the statement is true (even if it doesn't really apply or make sense).       Answer the following questions about open sentences . Recall that an open sentence is a mathematical sentence containing one or more variables that becomes either a true or false statement when specific values are substituted for the variables.    Determine whether each of the following is an open sentence:          For each open sentence below, state whether it is true or false when the given value is substituted for the variable.   when  when  when     Write an open sentence that describes each situation:   The cost of tickets if each ticket costs $12.  The area of a square with side length .     Suppose is the open sentence “ is a prime number.” List three values of that make true and three that make it false.        Open  Not open (true)  Open  Not open (false)      True  False  True           True examples: . False examples: .        And, Or, and Not  In the English language, there is a lot of ambiguity in the words that we say. Consider the following two sentences:   Your hamburger combo comes with fries or onion rings.    You can check a free bag if you have elite status or you have purchased a business class ticket.   In both of these examples, the word \"or\" has a different meaning. In the first, \"or\" is used exclusively; you can have fries or onion rings but not both. In the second, it is used inclusively; you would expect that you would get to check a free bag if you had elite status and a business class ticket.  In mathematics, we aim to be as precise as possible with our language. We want to make sure that everyone understands the exact same ideas when we express ourselves, especially in determining when a statement is true or false. The mathematical community has agreed upon precise meanings for words such as \"and\", \"or\", \"not\", \"all\", \"some\", and \"if-then\" (among others). Let's learn about them now. In the following definition we use and as variables to mean any two statements:   If and are statements, then:  the statement \"  and  \" is true exactly when is true and is true. Otherwise it is false.  the statement \"  or  \" is false exactly when is false and is false. Otherwise it is true.      Let \"I will have a donair for dinner\" and \"I will have pizza for dinner\". Determine if the statements \" and \" and \" or \" are true when:    I had both a donair and pizza for dinner    I had a donair for dinner, but not pizza    I had pizza for dinner, but not a donair    I had neither a donair nor pizza for dinner.      and :   T    F    F    F      or :   T    T    T    F        If is a statement, then the negation of , written is a statement with the opposite truth value of (but with the same context). If is an open sentence, then is an open sentence with the opposite truth value for each variable input.  If \"2 is a prime number\" (which is true) then \"2 is not a prime number\" (which is false).   If over the domain of counting numbers (which is true when and false otherwise) then (which is false when and true otherwise). You could also write as , or in many other logically equivalent ways.     If over the domain of counting numbers, explain why isn't the negation of .   When , is false, since 5 is not less than 5. However is also false when since 5 is not greater than 5. Since these open sentences do not have opposite truth values for every possible input, one cannot be the negation of the other.    We can write down more complex expressions using combinations of \"and\", \"or\", and \"not\". To help us determine when these complex statements are true, we can use a truth table to look at these compound statements piece by piece:   If and are two (usually compound) statements, we say that they are logically equivalent when their truth values always agree given the truth values of the constituent parts.    Supplementary Video      Quantified Statements When we talk about mathematical ideas, we want to express how many objects they apply to. We do this by using quantifiers:  Universal quantifiers are words that signify every object in our domain (that is, every object under consideration). These are words like \"all\", \"for all\", \"every\", \"no\", \"none\", and \"each\".  Existential quantifiers are words that signify at least one object in our domain. These are words and phrases like \"there is\", \"some\", \"at least one\", and \"there exists\".   Some universally quantified statements are:   All cats are mammals    Each whole number is odd    No polygons have exactly two sides    Every whole number has a non-negative square       Some existentially quantified statements are:   There is an odd integer    Some cats are grey    At least one fraction is equal to 1    There exists a prime number with a factor of 6       You may have noticed that these quantified statements are a combination of a quantifier (universal or existential) and an open sentence, though sometimes when written in English the variable can be hidden. For example, \"there is an odd integer\" can be reworded to \"there is an integer such that is odd.\"   In the two examples above, write the quantified statement using a combination of a quantifier (use only \"For All\" or \"There is\") and an open sentence. Make sure to include a variable. Then, determine the truth value of the quantified statement.   You may have a different wording, but one choice would be:   For all cats , is a mammal (T)    For all whole numbers , is odd (F)    For all polygons , does not have exactly two sides (T)    For all whole numbers , (T)   Note that, for 3, we changed \"No are \", where was an open sentence, to \"All are \".    You may have a slightly different wording, but one choice would be:   There is an integer such that is odd. (T)    There is a cat such that is grey. (T)    There is a fraction such that (T)    There is a prime number such that is divisible by 6 (F)   Later in this chapter we will learn how to write \"is an odd number\" and \"is divisible by 6\" more mathematically, using algebra.     Notes for a Deeper Understanding     A universally quantified statement can be vacuously true if there are no objects that apply to the statement. For example, \"all unicorns are named George\" is not lying to you since you can't find a unicorn not named George, so we consider statements like this true.    Other than vacuously true statements, if a universally quantified statement is true so is the \"existentially\" quantified version. For example, \"all polygons have at least three sides\" is true, so \"some polygons have at least three sides\" is true too! That is; if at least one object satisfies P then \"All P are Q\" being true means that \"Some P are Q\" is true as well. Remember, existential quantifiers only care if an object exists, not how many.      We can negate quantified statements as well. We do this regularly in our daily lives, but let's try and pinpoint what is going on:   A friend tells you that all cats are blue. This is obviously a false statement! Suppose you wanted to reply to your friend with the correct negated (true) statement. Which of the following could you reply with?    Some cats are blue    Some cats are not blue    All cats are not blue    There is a cat that isn't blue    No cats are blue     Statements 2 and 4 are correct. Be careful with statements 3 and 5; the reason we know not all cats are blue is that we've seen cats that are not blue. There may be a cat out there that is blue that we've never seen, so we can't say for sure that no cats are blue.     A friend tells you that some cats have wings. This, like the exercise above, is obviously a false statement! Suppose you wanted to reply to your friend with the correct negated (true) statement. Which of the following could you reply with?    All cats have wings    No cats have wings    Some cats do not have wings    All cats do not have wings     Statements 2 and 4 are correct. Note the form of these two statements: statement 2 is \"No P are Q\" and statement 4 is \"All P are not Q\". As mentioned above, these are logically equivalent.    Note that in the previous two exercises, there was a pattern to negating a quantified statement. In general, this holds for negating any quantified statement.  To negate a quantified statement of the type \"All P are Q\" or \"Some P are Q\":   Switch the type of quantifier to the other    Negate the open sentence part of the quantified statement.     Remember that you can rewrite \"No P are Q\" as \"All P are not Q\". Using this, you can negate \"No P are Q\" to \"Some P are Q\" (and vice versa).   Notes for a Deeper Understanding  It might be clear, but it should be noted that for any statement or open sentence it's true that is logically equivalent to . So, much like negatives, two negations cancel each other out. Since quantified statements are indeed statements, this holds for them as well.      Viewing Quantified Statements as a Diagram  It's quite helpful to view these quantified statements as a diagram. Since most students are familiar with the idea of a Venn diagram (which are circles representing groups of objects), this is the tool we will use to help us visualize these statements.  We want to be able to represent both universally- and existentially quantified statements. For both types, we first need to draw a box representing the domain of all possible objects under consideration:    First Image      For universally quantified statements (e.g., \"All A are B\" or as a concrete example \"All cats are mammals\") we want a circle representing all objects that satisfy condition A (all cats in our example).    Second Image    Now, we want a circle to represent all objects that satisfy B (in our example, all mammals). Note that since we wish to show all A are B, we want to draw this circle so that all of the A objects are also included in the B circle:    Third Image      For existentially quantified statements (e.g., \"Some A are B\" or as a concrete example \"Some cats are grey\") we want a circle representing all objects that satisfy condition A (all cats in our example).    Fourth Image    Now, we want a circle to represent all objects that satisfy B (in our example, things that are grey). Note that there could be cats that are not grey, and grey things that are not cats, so we need to draw the diagram so that they only partially overlap. We also know that there is definitely at least one A that is B (cat that is grey) since the statement tells us so, therefore we can put a little dot in the intersection to represent that object (the grey cat).    Fifth Image      There is an alternate way of representing a universally quantified statement with overlapping circles. We will hatch out the area where we know is empty (the area that is A but not B, or in our example the area that is cats that are not mammals):   Using the ideas above, draw a diagram representing the statement \"No A are B\".   We could represent this in (at least) two ways. One way is as two non-overlapping circles:    No A are B    Or as intersecting circles with the intersection hatched out to indicate it is empty.   No A are B Ver 2         Expressing Even and Odd Numbers Algebraically  In the coming sections, we will be using even and odd numbers as examples of quantified and conditional statements. For example, we can say \"All pairs of whole numbers that are both odd have a sum that is even and a product that is odd\".  To determine the truth values of these statements, it's not enough to only look at some examples, as we'll see in the upcoming section . So we will have to learn to express the idea of even and odd numbers in terms of the property that makes them even and odd.   How would you explain or show to someone that the number 12 is even? How about that 15 is odd? Can you extend these ideas to any even or odd number?   Of course, there are many ways of doing this, but one way is to draw a picture. There is a very good chance that you would do the same thing! Let's start by showing 12 is even:    12=2x6    Here we took 12 dots and organized them as 6 rows of 2. Since 12 can be grouped evenly into rows of 2, we know that 12 is even. Hence, we can write   In general, the number of rows of 2 isn't particularly important to say that a number is even; it's the fact that we can group the number into *some amount* of rows of 2. Usually we'll express this as rows of 2. So for an even whole number , we know for some whole number .    2k=2xk    To show 15 is odd, you probably drew a picture similar to this:    15=2x7+1    Here we took the 15 dots and organized them into 7 rows of 2, but we had 1 dot remaining where we were unable to complete a full row of two. Hence, we can write   Like for even numbers, the number of rows of 2 isn't particularly important to say that a number is odd; it's the fact that we can group the number into as many rows of 2 as possible, we always have 1 left over. Usually we'll express this as rows of 2 + 1 remaining. So for an odd whole number , we know for some whole number .  In picture form:  15=2x7+1      To summarize: let be a whole number.   A number is an even number exactly when for some whole number .    A number is an odd number exactly when for some whole number .      Notes for a Deeper Understanding     The number 0 is even since .    Even really just means \"divisible by 2\". We can (and will in subsequent chapters) extend this idea to express a number being divisible by some other whole number meaning for some whole number . The idea of \"odd\" extends similarly, though you can have more than one part remaining. This is basically the idea of remainders when doing division.    We can also extend these ideas to integers as well (that is, positive and negative counting numbers, including 0).       Supplementary Video: Even and Odd Numbers     "
+  "body": " Intro To Logic   Logic   When we say sentences like \"I will have a coffee or a donut\" or \"If a number is even and divisible by three then it is divisible by six\" we want to make sure we all agree on the precise meaning of the sentence. In this section, we will:    introduce the topic of logical statements  give precise meaning to common english words like \"and\", \"or\", \"all\", \"some\", \"if\", and \"then\"  determine exactly when logical statements are true (and when they are false) and how to show this  introduce various related statements to \"if-then\" statements.    As we move forward in our study we will have a common \"language\" for expressing mathematical ideas.     The Basics  One of the most important aspects of mathematics is communication. As much as it's important to solve problems and master arithmetic and algebraic skills, it's just as important to be able to communicate your answers (or questions) to others so that everyone has the same understanding of what is being said mathematically.  In mathematics we really care about the truth of sentences that we write or say. We introduce the following concepts:    A statement is a sentence that has exactly one truth value; True or False.     \"Ottawa is the capital of Canada\" is a true statement.  \" \" is a false statement.   Non-Examples  \"What time is it?\" is a sentence that is not a statement. It is simply a question and cannot be given a truth value of true or false. Similarly, \"Go do you homework.\" is a command, and not a statement.   Sometimes we want sentences to have a variable in them so that when we fill in the variable with a value it becomes a statement.    An open sentence is a sentence with a variable such that the sentence becomes a statement when you fill in a value into the variable.     \" \" is an open sentence. It is true when or and false for any other numbers.  \"Winnipeg is the capital city of Canadian province P\" is an open sentence. It is true when P = \"Manitoba\" and false for all other Canadian provinces.    Notes For a Deeper Understanding     In open sentences, we usually restrict the allowable inputs for variables. The set of allowable inputs is called the domain . In the first example above, it's implicit that we only want to be a number, and not, say, a colour, or telephone, or anything else! If it's not entirely clear what the domain of an open sentence is, we should tell people what the domain is.    We want statements to have exactly one truth value; either True(T) or False(F). If we know a sentence with a well-defined truth value is a statement and it's not true, it must be false. The easiest way to think about this is by asking yourself \"am I being lied to?\" If the answer is no, then the statement is true (even if it doesn't really apply or make sense).        Answer the following questions about open sentences . Recall that an open sentence is a mathematical sentence containing one or more variables that becomes either a true or false statement when specific values are substituted for the variables.    Determine whether each of the following is an open sentence:          For each open sentence below, state whether it is true or false when the given value is substituted for the variable.   when  when  when     Write an open sentence that describes each situation:   The cost of tickets if each ticket costs $12.  The area of a square with side length .     Suppose is the open sentence is a prime number. List three values of that make true and three that make it false.         Open  Not open (true)  Open  Not open (false)      True  False  True           True examples: . False examples: .        And, Or, and Not  In the English language, there is a lot of ambiguity in the words that we say. Consider the following two sentences:   Your hamburger combo comes with fries or onion rings.    You can check a free bag if you have elite status or you have purchased a business class ticket.   In both of these examples, the word \"or\" has a different meaning. In the first, \"or\" is used exclusively; you can have fries or onion rings but not both. In the second, it is used inclusively; you would expect that you would get to check a free bag if you had elite status and a business class ticket.  In mathematics, we aim to be as precise as possible with our language. We want to make sure that everyone understands the exact same ideas when we express ourselves, especially in determining when a statement is true or false. The mathematical community has agreed upon precise meanings for words such as \"and\", \"or\", \"not\", \"all\", \"some\", and \"if-then\" (among others). Let's learn about them now. In the following definition we use and as variables to mean any two statements:    If and are statements, then:  the statement \"  and  \" is true exactly when is true and is true. Otherwise it is false.  the statement \"  or  \" is false exactly when is false and is false. Otherwise it is true.        Let \"I will have a donair for dinner\" and \"I will have pizza for dinner\". Determine if the statements \" and \" and \" or \" are true when:    I had both a donair and pizza for dinner    I had a donair for dinner, but not pizza    I had pizza for dinner, but not a donair    I had neither a donair nor pizza for dinner.       and :   T    F    F    F      or :   T    T    T    F         If is a statement, then the negation of , written is a statement with the opposite truth value of (but with the same context). If is an open sentence, then is an open sentence with the opposite truth value for each variable input.     If \"2 is a prime number\" (which is true) then \"2 is not a prime number\" (which is false).    If over the domain of counting numbers (which is true when and false otherwise) then (which is false when and true otherwise). You could also write as , or in many other logically equivalent ways.     If over the domain of counting numbers, explain why isn't the negation of .    When , is false, since 5 is not less than 5. However is also false when since 5 is not greater than 5. Since these open sentences do not have opposite truth values for every possible input, one cannot be the negation of the other.    We can write down more complex expressions using combinations of \"and\", \"or\", and \"not\". To help us determine when these complex statements are true, we can use a truth table to look at these compound statements piece by piece:    If and are two (usually compound) statements, we say that they are logically equivalent when their truth values always agree given the truth values of the constituent parts.     Supplementary Video      Quantified Statements  When we talk about mathematical ideas, we want to express how many objects they apply to. We do this by using quantifiers:    Universal quantifiers are words that signify every object in our domain (that is, every object under consideration). These are words like \"all\", \"for all\", \"every\", \"no\", \"none\", and \"each\".  Existential quantifiers are words that signify at least one object in our domain. These are words and phrases like \"there is\", \"some\", \"at least one\", and \"there exists\".     Some universally quantified statements are:   All cats are mammals    Each whole number is odd    No polygons have exactly two sides    Every whole number has a non-negative square       Some existentially quantified statements are:   There is an odd integer    Some cats are grey    At least one fraction is equal to 1    There exists a prime number with a factor of 6      You may have noticed that these quantified statements are a combination of a quantifier (universal or existential) and an open sentence, though sometimes when written in English the variable can be hidden. For example, \"there is an odd integer\" can be reworded to \"there is an integer such that is odd.\"    In the two examples above, write the quantified statement using a combination of a quantifier (use only \"For All\" or \"There is\") and an open sentence. Make sure to include a variable. Then, determine the truth value of the quantified statement.    You may have a different wording, but one choice would be:   For all cats , is a mammal (T)    For all whole numbers , is odd (F)    For all polygons , does not have exactly two sides (T)    For all whole numbers , (T)   Note that, for 3, we changed \"No are \", where was an open sentence, to \"All are \".    You may have a slightly different wording, but one choice would be:   There is an integer such that is odd. (T)    There is a cat such that is grey. (T)    There is a fraction such that (T)    There is a prime number such that is divisible by 6 (F)   Later in this chapter we will learn how to write \"is an odd number\" and \"is divisible by 6\" more mathematically, using algebra.     Notes for a Deeper Understanding     A universally quantified statement can be vacuously true if there are no objects that apply to the statement. For example, \"all unicorns are named George\" is not lying to you since you can't find a unicorn not named George, so we consider statements like this true.    Other than vacuously true statements, if a universally quantified statement is true so is the \"existentially\" quantified version. For example, \"all polygons have at least three sides\" is true, so \"some polygons have at least three sides\" is true too! That is; if at least one object satisfies P then \"All P are Q\" being true means that \"Some P are Q\" is true as well. Remember, existential quantifiers only care if an object exists, not how many.      We can negate quantified statements as well. We do this regularly in our daily lives, but let's try and pinpoint what is going on:    A friend tells you that all cats are blue. This is obviously a false statement! Suppose you wanted to reply to your friend with the correct negated (true) statement. Which of the following could you reply with?    Some cats are blue    Some cats are not blue    All cats are not blue    There is a cat that isn't blue    No cats are blue      Statements 2 and 4 are correct. Be careful with statements 3 and 5; the reason we know not all cats are blue is that we've seen cats that are not blue. There may be a cat out there that is blue that we've never seen, so we can't say for sure that no cats are blue.      A friend tells you that some cats have wings. This, like the exercise above, is obviously a false statement! Suppose you wanted to reply to your friend with the correct negated (true) statement. Which of the following could you reply with?    All cats have wings    No cats have wings    Some cats do not have wings    All cats do not have wings      Statements 2 and 4 are correct. Note the form of these two statements: statement 2 is \"No P are Q\" and statement 4 is \"All P are not Q\". As mentioned above, these are logically equivalent.    Note that in the previous two exercises, there was a pattern to negating a quantified statement. In general, this holds for negating any quantified statement.  To negate a quantified statement of the type \"All P are Q\" or \"Some P are Q\":   Switch the type of quantifier to the other    Negate the open sentence part of the quantified statement.     Remember that you can rewrite \"No P are Q\" as \"All P are not Q\". Using this, you can negate \"No P are Q\" to \"Some P are Q\" (and vice versa).   Notes for a Deeper Understanding  It might be clear, but it should be noted that for any statement or open sentence it's true that is logically equivalent to . So, much like negatives, two negations cancel each other out. Since quantified statements are indeed statements, this holds for them as well.      Viewing Quantified Statements as a Diagram  It's quite helpful to view these quantified statements as a diagram. Since most students are familiar with the idea of a Venn diagram (which are circles representing groups of objects), this is the tool we will use to help us visualize these statements.  We want to be able to represent both universally- and existentially quantified statements. For both types, we first need to draw a box representing the domain of all possible objects under consideration:   First Image     For universally quantified statements (e.g., \"All A are B\" or as a concrete example \"All cats are mammals\") we want a circle representing all objects that satisfy condition A (all cats in our example).   Second Image   Now, we want a circle to represent all objects that satisfy B (in our example, all mammals). Note that since we wish to show all A are B, we want to draw this circle so that all of the A objects are also included in the B circle:   Third Image     For existentially quantified statements (e.g., \"Some A are B\" or as a concrete example \"Some cats are grey\") we want a circle representing all objects that satisfy condition A (all cats in our example).   Fourth Image   Now, we want a circle to represent all objects that satisfy B (in our example, things that are grey). Note that there could be cats that are not grey, and grey things that are not cats, so we need to draw the diagram so that they only partially overlap. We also know that there is definitely at least one A that is B (cat that is grey) since the statement tells us so, therefore we can put a little dot in the intersection to represent that object (the grey cat).   Fifth Image     There is an alternate way of representing a universally quantified statement with overlapping circles. We will hatch out the area where we know is empty (the area that is A but not B, or in our example the area that is cats that are not mammals):    Using the ideas above, draw a diagram representing the statement \"No A are B\".    We could represent this in (at least) two ways. One way is as two non-overlapping circles:   No A are B   Or as intersecting circles with the intersection hatched out to indicate it is empty.   No A are B Ver 2         Expressing Even and Odd Numbers Algebraically  In the coming sections, we will be using even and odd numbers as examples of quantified and conditional statements. For example, we can say \"All pairs of whole numbers that are both odd have a sum that is even and a product that is odd\".  To determine the truth values of these statements, it's not enough to only look at some examples, as we'll see in the upcoming section . So we will have to learn to express the idea of even and odd numbers in terms of the property that makes them even and odd.    How would you explain or show to someone that the number 12 is even? How about that 15 is odd? Can you extend these ideas to any even or odd number?    Of course, there are many ways of doing this, but one way is to draw a picture. There is a very good chance that you would do the same thing! Let's start by showing 12 is even:   12=2x6   Here we took 12 dots and organized them as 6 rows of 2. Since 12 can be grouped evenly into rows of 2, we know that 12 is even. Hence, we can write   In general, the number of rows of 2 isn't particularly important to say that a number is even; it's the fact that we can group the number into *some amount* of rows of 2. Usually we'll express this as rows of 2. So for an even whole number , we know for some whole number .   2k=2xk   To show 15 is odd, you probably drew a picture similar to this:   15=2x7+1   Here we took the 15 dots and organized them into 7 rows of 2, but we had 1 dot remaining where we were unable to complete a full row of two. Hence, we can write   Like for even numbers, the number of rows of 2 isn't particularly important to say that a number is odd; it's the fact that we can group the number into as many rows of 2 as possible, we always have 1 left over. Usually we'll express this as rows of 2 + 1 remaining. So for an odd whole number , we know for some whole number .  In picture form:   15=2x7+1     To summarize: let be a whole number.   A number is an even number exactly when for some whole number .    A number is an odd number exactly when for some whole number .      Notes for a Deeper Understanding     The number 0 is even since .    Even really just means \"divisible by 2\". We can (and will in subsequent chapters) extend this idea to express a number being divisible by some other whole number meaning for some whole number . The idea of \"odd\" extends similarly, though you can have more than one part remaining. This is basically the idea of remainders when doing division.    We can also extend these ideas to integers as well (that is, positive and negative counting numbers, including 0).       Supplementary Video: Even and Odd Numbers     "
 },
 {
   "id": "objectives-structures",
@@ -79,16 +79,43 @@ var ptx_lunr_docs = [
   "type": "Definition",
   "number": "1.1.1",
   "title": "",
-  "body": " A statement is a sentence that has exactly one truth value; True or False.   \"Ottawa is the capital of Canada\" is a true statement.  \" \" is a false statement.   Non-Examples  \"What time is it?\" is a sentence that is not a statement. It is simply a question and cannot be given a truth value of true or false. Similarly, \"Go do you homework.\" is a command, and not a statement.   "
+  "body": "  A statement is a sentence that has exactly one truth value; True or False.   "
+},
+{
+  "id": "subsec-LogicObj-5",
+  "level": "2",
+  "url": "IntroToLogic.html#subsec-LogicObj-5",
+  "type": "Example",
+  "number": "1.1.2",
+  "title": "",
+  "body": " \"Ottawa is the capital of Canada\" is a true statement.  \" \" is a false statement.  "
 },
 {
   "id": "subsec-LogicObj-6",
   "level": "2",
   "url": "IntroToLogic.html#subsec-LogicObj-6",
+  "type": "Example",
+  "number": "1.1.3",
+  "title": "Non-Examples.",
+  "body": "Non-Examples  \"What time is it?\" is a sentence that is not a statement. It is simply a question and cannot be given a truth value of true or false. Similarly, \"Go do you homework.\" is a command, and not a statement.  "
+},
+{
+  "id": "subsec-LogicObj-8",
+  "level": "2",
+  "url": "IntroToLogic.html#subsec-LogicObj-8",
   "type": "Definition",
   "number": "1.1.4",
   "title": "",
-  "body": " An open sentence is a sentence with a variable such that the sentence becomes a statement when you fill in a value into the variable.   \" \" is an open sentence. It is true when or and false for any other numbers.  \"Winnipeg is the capital city of Canadian province P\" is an open sentence. It is true when P = \"Manitoba\" and false for all other Canadian provinces.   "
+  "body": "  An open sentence is a sentence with a variable such that the sentence becomes a statement when you fill in a value into the variable.   "
+},
+{
+  "id": "subsec-LogicObj-9",
+  "level": "2",
+  "url": "IntroToLogic.html#subsec-LogicObj-9",
+  "type": "Example",
+  "number": "1.1.5",
+  "title": "",
+  "body": " \" \" is an open sentence. It is true when or and false for any other numbers.  \"Winnipeg is the capital city of Canadian province P\" is an open sentence. It is true when P = \"Manitoba\" and false for all other Canadian provinces.  "
 },
 {
   "id": "assemblage-Logic-2",
@@ -106,7 +133,7 @@ var ptx_lunr_docs = [
   "type": "Checkpoint",
   "number": "1.1.6",
   "title": "",
-  "body": " Answer the following questions about open sentences . Recall that an open sentence is a mathematical sentence containing one or more variables that becomes either a true or false statement when specific values are substituted for the variables.    Determine whether each of the following is an open sentence:          For each open sentence below, state whether it is true or false when the given value is substituted for the variable.   when  when  when     Write an open sentence that describes each situation:   The cost of tickets if each ticket costs $12.  The area of a square with side length .     Suppose is the open sentence “ is a prime number.” List three values of that make true and three that make it false.        Open  Not open (true)  Open  Not open (false)      True  False  True           True examples: . False examples: .     "
+  "body": "  Answer the following questions about open sentences . Recall that an open sentence is a mathematical sentence containing one or more variables that becomes either a true or false statement when specific values are substituted for the variables.    Determine whether each of the following is an open sentence:          For each open sentence below, state whether it is true or false when the given value is substituted for the variable.   when  when  when     Write an open sentence that describes each situation:   The cost of tickets if each ticket costs $12.  The area of a square with side length .     Suppose is the open sentence is a prime number. List three values of that make true and three that make it false.         Open  Not open (true)  Open  Not open (false)      True  False  True           True examples: . False examples: .     "
 },
 {
   "id": "subsec-AndOrNot-4",
@@ -115,7 +142,7 @@ var ptx_lunr_docs = [
   "type": "Definition",
   "number": "1.1.7",
   "title": "",
-  "body": " If and are statements, then:  the statement \"  and  \" is true exactly when is true and is true. Otherwise it is false.  the statement \"  or  \" is false exactly when is false and is false. Otherwise it is true.    "
+  "body": "  If and are statements, then:  the statement \"  and  \" is true exactly when is true and is true. Otherwise it is false.  the statement \"  or  \" is false exactly when is false and is false. Otherwise it is true.     "
 },
 {
   "id": "subsec-AndOrNot-5",
@@ -124,7 +151,7 @@ var ptx_lunr_docs = [
   "type": "Checkpoint",
   "number": "1.1.8",
   "title": "",
-  "body": " Let \"I will have a donair for dinner\" and \"I will have pizza for dinner\". Determine if the statements \" and \" and \" or \" are true when:    I had both a donair and pizza for dinner    I had a donair for dinner, but not pizza    I had pizza for dinner, but not a donair    I had neither a donair nor pizza for dinner.      and :   T    F    F    F      or :   T    T    T    F      "
+  "body": "  Let \"I will have a donair for dinner\" and \"I will have pizza for dinner\". Determine if the statements \" and \" and \" or \" are true when:    I had both a donair and pizza for dinner    I had a donair for dinner, but not pizza    I had pizza for dinner, but not a donair    I had neither a donair nor pizza for dinner.       and :   T    F    F    F      or :   T    T    T    F      "
 },
 {
   "id": "subsec-AndOrNot-6",
@@ -133,34 +160,52 @@ var ptx_lunr_docs = [
   "type": "Definition",
   "number": "1.1.9",
   "title": "",
-  "body": " If is a statement, then the negation of , written is a statement with the opposite truth value of (but with the same context). If is an open sentence, then is an open sentence with the opposite truth value for each variable input.  If \"2 is a prime number\" (which is true) then \"2 is not a prime number\" (which is false).   If over the domain of counting numbers (which is true when and false otherwise) then (which is false when and true otherwise). You could also write as , or in many other logically equivalent ways.   "
+  "body": "  If is a statement, then the negation of , written is a statement with the opposite truth value of (but with the same context). If is an open sentence, then is an open sentence with the opposite truth value for each variable input.   "
 },
 {
   "id": "subsec-AndOrNot-7",
   "level": "2",
   "url": "IntroToLogic.html#subsec-AndOrNot-7",
-  "type": "Checkpoint",
-  "number": "1.1.12",
+  "type": "Example",
+  "number": "1.1.10",
   "title": "",
-  "body": " If over the domain of counting numbers, explain why isn't the negation of .   When , is false, since 5 is not less than 5. However is also false when since 5 is not greater than 5. Since these open sentences do not have opposite truth values for every possible input, one cannot be the negation of the other.   "
+  "body": " If \"2 is a prime number\" (which is true) then \"2 is not a prime number\" (which is false).  "
 },
 {
   "id": "subsec-AndOrNot-8",
   "level": "2",
   "url": "IntroToLogic.html#subsec-AndOrNot-8",
+  "type": "Example",
+  "number": "1.1.11",
+  "title": "",
+  "body": " If over the domain of counting numbers (which is true when and false otherwise) then (which is false when and true otherwise). You could also write as , or in many other logically equivalent ways.  "
+},
+{
+  "id": "subsec-AndOrNot-9",
+  "level": "2",
+  "url": "IntroToLogic.html#subsec-AndOrNot-9",
+  "type": "Checkpoint",
+  "number": "1.1.12",
+  "title": "",
+  "body": "  If over the domain of counting numbers, explain why isn't the negation of .    When , is false, since 5 is not less than 5. However is also false when since 5 is not greater than 5. Since these open sentences do not have opposite truth values for every possible input, one cannot be the negation of the other.   "
+},
+{
+  "id": "subsec-AndOrNot-10",
+  "level": "2",
+  "url": "IntroToLogic.html#subsec-AndOrNot-10",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
   "body": "truth table "
 },
 {
-  "id": "subsec-AndOrNot-9",
+  "id": "subsec-AndOrNot-11",
   "level": "2",
-  "url": "IntroToLogic.html#subsec-AndOrNot-9",
+  "url": "IntroToLogic.html#subsec-AndOrNot-11",
   "type": "Definition",
   "number": "1.1.13",
   "title": "",
-  "body": " If and are two (usually compound) statements, we say that they are logically equivalent when their truth values always agree given the truth values of the constituent parts.  "
+  "body": "  If and are two (usually compound) statements, we say that they are logically equivalent when their truth values always agree given the truth values of the constituent parts.   "
 },
 {
   "id": "TestFig",
@@ -172,22 +217,40 @@ var ptx_lunr_docs = [
   "body": " Supplementary Video   "
 },
 {
-  "id": "subsec-Quantifiers-2",
+  "id": "subsec-Quantifiers-3",
   "level": "2",
-  "url": "IntroToLogic.html#subsec-Quantifiers-2",
+  "url": "IntroToLogic.html#subsec-Quantifiers-3",
   "type": "Definition",
   "number": "1.1.15",
   "title": "",
-  "body": " Universal quantifiers are words that signify every object in our domain (that is, every object under consideration). These are words like \"all\", \"for all\", \"every\", \"no\", \"none\", and \"each\".  Existential quantifiers are words that signify at least one object in our domain. These are words and phrases like \"there is\", \"some\", \"at least one\", and \"there exists\".   Some universally quantified statements are:   All cats are mammals    Each whole number is odd    No polygons have exactly two sides    Every whole number has a non-negative square       Some existentially quantified statements are:   There is an odd integer    Some cats are grey    At least one fraction is equal to 1    There exists a prime number with a factor of 6      "
+  "body": "  Universal quantifiers are words that signify every object in our domain (that is, every object under consideration). These are words like \"all\", \"for all\", \"every\", \"no\", \"none\", and \"each\".  Existential quantifiers are words that signify at least one object in our domain. These are words and phrases like \"there is\", \"some\", \"at least one\", and \"there exists\".   "
 },
 {
   "id": "subsec-Quantifiers-4",
   "level": "2",
   "url": "IntroToLogic.html#subsec-Quantifiers-4",
+  "type": "Example",
+  "number": "1.1.16",
+  "title": "",
+  "body": " Some universally quantified statements are:   All cats are mammals    Each whole number is odd    No polygons have exactly two sides    Every whole number has a non-negative square     "
+},
+{
+  "id": "subsec-Quantifiers-5",
+  "level": "2",
+  "url": "IntroToLogic.html#subsec-Quantifiers-5",
+  "type": "Example",
+  "number": "1.1.17",
+  "title": "",
+  "body": " Some existentially quantified statements are:   There is an odd integer    Some cats are grey    At least one fraction is equal to 1    There exists a prime number with a factor of 6     "
+},
+{
+  "id": "subsec-Quantifiers-7",
+  "level": "2",
+  "url": "IntroToLogic.html#subsec-Quantifiers-7",
   "type": "Checkpoint",
   "number": "1.1.18",
   "title": "",
-  "body": " In the two examples above, write the quantified statement using a combination of a quantifier (use only \"For All\" or \"There is\") and an open sentence. Make sure to include a variable. Then, determine the truth value of the quantified statement.   You may have a different wording, but one choice would be:   For all cats , is a mammal (T)    For all whole numbers , is odd (F)    For all polygons , does not have exactly two sides (T)    For all whole numbers , (T)   Note that, for 3, we changed \"No are \", where was an open sentence, to \"All are \".    You may have a slightly different wording, but one choice would be:   There is an integer such that is odd. (T)    There is a cat such that is grey. (T)    There is a fraction such that (T)    There is a prime number such that is divisible by 6 (F)   Later in this chapter we will learn how to write \"is an odd number\" and \"is divisible by 6\" more mathematically, using algebra.   "
+  "body": "  In the two examples above, write the quantified statement using a combination of a quantifier (use only \"For All\" or \"There is\") and an open sentence. Make sure to include a variable. Then, determine the truth value of the quantified statement.    You may have a different wording, but one choice would be:   For all cats , is a mammal (T)    For all whole numbers , is odd (F)    For all polygons , does not have exactly two sides (T)    For all whole numbers , (T)   Note that, for 3, we changed \"No are \", where was an open sentence, to \"All are \".    You may have a slightly different wording, but one choice would be:   There is an integer such that is odd. (T)    There is a cat such that is grey. (T)    There is a fraction such that (T)    There is a prime number such that is divisible by 6 (F)   Later in this chapter we will learn how to write \"is an odd number\" and \"is divisible by 6\" more mathematically, using algebra.   "
 },
 {
   "id": "assemblage-Quantifiers-2",
@@ -199,22 +262,22 @@ var ptx_lunr_docs = [
   "body": "vacuously true "
 },
 {
-  "id": "subsec-Quantifiers-7",
+  "id": "subsec-Quantifiers-10",
   "level": "2",
-  "url": "IntroToLogic.html#subsec-Quantifiers-7",
+  "url": "IntroToLogic.html#subsec-Quantifiers-10",
   "type": "Checkpoint",
   "number": "1.1.19",
   "title": "",
-  "body": " A friend tells you that all cats are blue. This is obviously a false statement! Suppose you wanted to reply to your friend with the correct negated (true) statement. Which of the following could you reply with?    Some cats are blue    Some cats are not blue    All cats are not blue    There is a cat that isn't blue    No cats are blue     Statements 2 and 4 are correct. Be careful with statements 3 and 5; the reason we know not all cats are blue is that we've seen cats that are not blue. There may be a cat out there that is blue that we've never seen, so we can't say for sure that no cats are blue.   "
+  "body": "  A friend tells you that all cats are blue. This is obviously a false statement! Suppose you wanted to reply to your friend with the correct negated (true) statement. Which of the following could you reply with?    Some cats are blue    Some cats are not blue    All cats are not blue    There is a cat that isn't blue    No cats are blue      Statements 2 and 4 are correct. Be careful with statements 3 and 5; the reason we know not all cats are blue is that we've seen cats that are not blue. There may be a cat out there that is blue that we've never seen, so we can't say for sure that no cats are blue.   "
 },
 {
-  "id": "subsec-Quantifiers-8",
+  "id": "subsec-Quantifiers-11",
   "level": "2",
-  "url": "IntroToLogic.html#subsec-Quantifiers-8",
+  "url": "IntroToLogic.html#subsec-Quantifiers-11",
   "type": "Checkpoint",
   "number": "1.1.20",
   "title": "",
-  "body": " A friend tells you that some cats have wings. This, like the exercise above, is obviously a false statement! Suppose you wanted to reply to your friend with the correct negated (true) statement. Which of the following could you reply with?    All cats have wings    No cats have wings    Some cats do not have wings    All cats do not have wings     Statements 2 and 4 are correct. Note the form of these two statements: statement 2 is \"No P are Q\" and statement 4 is \"All P are not Q\". As mentioned above, these are logically equivalent.   "
+  "body": "  A friend tells you that some cats have wings. This, like the exercise above, is obviously a false statement! Suppose you wanted to reply to your friend with the correct negated (true) statement. Which of the following could you reply with?    All cats have wings    No cats have wings    Some cats do not have wings    All cats do not have wings      Statements 2 and 4 are correct. Note the form of these two statements: statement 2 is \"No P are Q\" and statement 4 is \"All P are not Q\". As mentioned above, these are logically equivalent.   "
 },
 {
   "id": "subsec-QuantVenn-2",
@@ -232,7 +295,7 @@ var ptx_lunr_docs = [
   "type": "Checkpoint",
   "number": "1.1.21",
   "title": "",
-  "body": " Using the ideas above, draw a diagram representing the statement \"No A are B\".   We could represent this in (at least) two ways. One way is as two non-overlapping circles:    No A are B    Or as intersecting circles with the intersection hatched out to indicate it is empty.   No A are B Ver 2    "
+  "body": "  Using the ideas above, draw a diagram representing the statement \"No A are B\".    We could represent this in (at least) two ways. One way is as two non-overlapping circles:   No A are B   Or as intersecting circles with the intersection hatched out to indicate it is empty.   No A are B Ver 2    "
 },
 {
   "id": "subsec-EvenOdd-4",
@@ -241,7 +304,7 @@ var ptx_lunr_docs = [
   "type": "Checkpoint",
   "number": "1.1.22",
   "title": "",
-  "body": " How would you explain or show to someone that the number 12 is even? How about that 15 is odd? Can you extend these ideas to any even or odd number?   Of course, there are many ways of doing this, but one way is to draw a picture. There is a very good chance that you would do the same thing! Let's start by showing 12 is even:    12=2x6    Here we took 12 dots and organized them as 6 rows of 2. Since 12 can be grouped evenly into rows of 2, we know that 12 is even. Hence, we can write   In general, the number of rows of 2 isn't particularly important to say that a number is even; it's the fact that we can group the number into *some amount* of rows of 2. Usually we'll express this as rows of 2. So for an even whole number , we know for some whole number .    2k=2xk    To show 15 is odd, you probably drew a picture similar to this:    15=2x7+1    Here we took the 15 dots and organized them into 7 rows of 2, but we had 1 dot remaining where we were unable to complete a full row of two. Hence, we can write   Like for even numbers, the number of rows of 2 isn't particularly important to say that a number is odd; it's the fact that we can group the number into as many rows of 2 as possible, we always have 1 left over. Usually we'll express this as rows of 2 + 1 remaining. So for an odd whole number , we know for some whole number .  In picture form:  15=2x7+1     "
+  "body": "  How would you explain or show to someone that the number 12 is even? How about that 15 is odd? Can you extend these ideas to any even or odd number?    Of course, there are many ways of doing this, but one way is to draw a picture. There is a very good chance that you would do the same thing! Let's start by showing 12 is even:   12=2x6   Here we took 12 dots and organized them as 6 rows of 2. Since 12 can be grouped evenly into rows of 2, we know that 12 is even. Hence, we can write   In general, the number of rows of 2 isn't particularly important to say that a number is even; it's the fact that we can group the number into *some amount* of rows of 2. Usually we'll express this as rows of 2. So for an even whole number , we know for some whole number .   2k=2xk   To show 15 is odd, you probably drew a picture similar to this:   15=2x7+1   Here we took the 15 dots and organized them into 7 rows of 2, but we had 1 dot remaining where we were unable to complete a full row of two. Hence, we can write   Like for even numbers, the number of rows of 2 isn't particularly important to say that a number is odd; it's the fact that we can group the number into as many rows of 2 as possible, we always have 1 left over. Usually we'll express this as rows of 2 + 1 remaining. So for an odd whole number , we know for some whole number .  In picture form:   15=2x7+1    "
 },
 {
   "id": "subsec-EvenOdd-5",
@@ -268,7 +331,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "1.2",
   "title": "Conditional Statements",
-  "body": " Conditional Statements   Conditional Statements   In this section we’ll get comfortable with “if–then” statements and how to work with them.    introduce if–then, or conditional, statements: name the parts (P, Q) and write them in symbols with a clear domain  decide when “if P then Q” is true or false (including vacuous truth) using a truth tables, proofs, or a quick counterexample  prove conditionals three ways—direct, by contrapositive, or by contradiction  tell apart converse, inverse, and contrapositive; know which ones are equivalent and when a converse fails  apply logic to real rules (check P-cases and not-Q cases) and avoid common pitfalls with negations and scope    By the end, you’ll understand, test, and prove “if–then” (and simple “iff”) statements with confidence.     What is a Conditional Statement   One of the most important types of statements in mathematics is the conditional statement or, more colloquially, if-then statement . These statements are of the form \"if P then Q\". We call P the condition and Q the conclusion of the conditional statement, or simply the if-part and then-part. We want to know when these statements are true or false, so let's explore this now:    Your professor tells you \"if you get 100 percent on the next midterm then I will give you a dollar\". In which of the following four situations is the professor lying to you (remember, we say a statement is false if it is indeed a lie):     You get 100 percent, and your professor does give you a dollar    You get 100 percent, and your professor does not give you a dollar    You do not get 100 percent, and your professor does give you a dollar    You do not get 100 percent, and your professor does not give you a dollar      The only situation where your professor is lying to you is in situation 2. Situation 1 is obviously true, and the statement does not really apply to situations 3 and 4 as the if-part isn't satisfied. We call the statement vacuously true in these two situations.    Of course, there is nothing special about the meaning of the if-part and then-part in the previous example. In general we can say that an if-then statement is false when the if-part is true and the then-part is false, and it is true otherwise. Now we can construct a truth table for \"if P then Q\":   Truth Table for \"if P then Q\"   Truth Table for \"if P then Q\"      Justifying Conditional Statements  In math, we're more concerned with if-then statements where both the if-part and then-part are open sentences with variables. For example \"if is an odd integer then is also odd.\" In these cases, there's an assumed universal quantifier before these: \"for all integers if is odd then is odd.\" We don't usually write the quantifier, but it's there in the background. Since it's a universally quantified statement, we want it to be true for all inputs into our variables.  Remembering that an if-then statement is only false when the if-part is true and the then-part is false, an if-then statement like the one above is true exactly when there are no inputs that make the if-part true and the then-part false.  To prove an if-then statement is true, we need to show that the \"dreaded case\", where the if-part is true and the then-part is false, never happens. There are three main ways to do this:   Assume the if-part is true, and show that the then part *must* be true. Thus the \"dreaded case\" is impossible. This is called a direct proof .    Assume the then-part is false, and show that the if-part *must* be false. Thus the \"dreaded case\" is impossible.    Assume that there is an input that gives the \"dreaded case\" (where the if-part is true and the then-part is false) and show that some sort of contradiction arises where mathematics \"breaks\".   We will mainly focus on direct proofs in this book, though there are a few times where we will see a proof of another type. When we come across those, we will remind everyone of the logic behind those types of proofs.   Supplementary video: conditional statements     Notes for Additional Understanding  We will mainly focus on direct proofs, though there will be times when we look at the other two types. We will revisit the logic behind those two types when the need arises.   Let's look at some examples of direct proofs.   Show that the following statements are true using direct proofs:   if is an even integer then is even    if and are odd integers then is even    The sum of any six consecutive integers is always odd. (hint: can you reword this as an if-then statement?)      We need to:   assume that is even and    show that must be even.   So let's assume that is even. This means that for some integer . We need to show that is even, thus where the expression in the brackets must be an integer. Now that we have our set-up, we can prove this result. Consider . By our assumption: We know how we need the expression to look algebraically ( as ), so we use our creativity to get there:   Since is an integer, we are done. We have shown that we can always express in the form of an even integer, and this is what we wanted to prove.    We need to:   Assume that and are odd and    Show that must be even.   So let's write our assumption in terms of the algebraic definition of what it means for a number to be odd. So let and for some integers .     Caution!!  CAUTION!! A very common mistake that students make is to use the same variable for the integers in the two above expressions (e.g. and for some integer ). Note that this would mean that and would be the same number (depending on the choice of ). We want and to be possibly different numbers, so we need two different variables to be able to express this.  We need to show that where the bracket is some integer. Now that we have our set-up we can prove the result.  Consider . By our assumption, . We know how we need the expression to look, so we can use our creativity to get there: Since the expression in the brackets is the sum of integers, the bracket simplifies to an integer. So we've written in the form we like and we are done.    As the hint says, it might be easiest to reword this as an if-then statement first. One way to do this is If are consecutive integers (in that order), then is odd.   Now that we have a conditional statement we need to:   Assume our integers are consecutive and    Show their sum is odd    So let's write our assumption algebraically: Since the variables are just names for our numbers, let's let be the smallest integer, be the next smallest, and so on. Since they're all consecutive:   and similarly  and  Now we need to show that we can always write where the bracket is some integer. Let's try to use our creativity to get there:  Consider . Using our assumption and noting the form we want to get, we can do the following: We know we want the expression to be of the form so we can \"pull out\" a 1, and hopefully what is left will have a common factor of 2 so we can factor it out:   Since the expression in brackets are integers multiplied and added together, the expression is an integer, and thus the sum is odd. We have finished our proof.       Why Proofs Are Important  A good question that you have probably thought about is \"why do we even need to prove results like in the previous section?\" and \"If I show a few examples is that enough to prove a result?\" Let's explore these ideas:   Is the conditional statement \"if is a whole number then is a prime number\" always true? Remember, a prime number is a whole number divisible by exactly two whole numbers, 1 and itself.   It is not! However, it may take a while to find a counterexample. If we let we find that is indeed prime. For example, if then and you can check that 53 is a prime number. However, when , we have that and so is not a prime number.    The moral of the story here is that just doing a bunch of examples isn't enough to guarantee a statement is always true. It's possible that you haven't found a case where the result doesn't hold though a case does indeed exist.  Additionally, proofs can give you more information about *why* a result is true. If you study the structure of a proof, in many cases it can give you insight into the precise reasons why a result holds. We'll explore this idea in many proofs to come!       Counterexamples  When we were learning about conditional statements, we discussed when conditional statements were false. Remember, these are false exactly when the if-part is true and the then-part is false.   We call an object that makes the if-part true and the then-part false a counterexample to the conditional statement.   Whenever we can find a counterexample, we know that the conditional statement is a false one.   The statement \"if and are odd counting numbers then is even\" is a false conditional statement since it has the counterexample and . Here, the if-part is true (both 3 and 5 are odd numbers) but the then-part is false ( is not an even number). Note that this is only one of many (in fact infinitely many counterexamples).  The statement \"if is an integer (positive or negative counting number, or zero) then is non-negative\" is a false conditional statement. Here, is a counterexample since is an integer (if-part true) but (then-part false). Note that this is the only counterexample for this conditional statement.   Even though the first example has infinitely many counterexamples and the second only has one, they are still both considered false in the same way, and that way is \"not always true\". There is no \"degree of falseness\".   Notes for Additional Understanding  In the case where a conditional statement is true for some, but not all, elements in the domain of the statement, it's possible to reword the statement to limit the domain so that it is now true. For example, we can change the second example above to \"If is a non-zero integer then is non-negative\" to make a true conditional statement.    Find a counterexample for each of the following false conditional statements:   If is a Canadian provincial capital then it is the city that has the largest population in the province.    If are consecutive counting numbers, then their sum is odd.    If is a polygon with four sides then all angles inside are less than 180 degrees.      As of 2022, the counterexamples are Fredericton (Moncton and Saint John are larger), Quebec City (Montreal [among others] is larger), Regina (Saskatoon is larger), Edmonton (Calgary is larger), and Victoria (Vancouver [among others] is larger).    There are infinitely many sets of 5 consecutive numbers where the sum is even. In fact, any whose smallest number is even will have an even sum (can you prove this?).    One such counterexample is a chevron, where there is one internal angle greater than 180 degrees.     A usual rule in most Canadian provinces is \"If you are drinking alcohol then you must be at least 19 years old\". Which of the following people may be violating this rule (assume people are drinking at most one beverage)?    A 20 year old    A person drinking a beer    A person drinking water    A 16 year old    Intuitively, most people know that you would need to check the person drinking beer, and the 16 year old. The person drinking a beer may be under 19, and the 16 year old may be drinking alcohol. Let's analyze this using the idea of a counterexample:    The 20 year old satisfies the condition \"then-part true\". Since the only time a conditional statement is false is when the \"if-part\" is true and the \"then-part\" false, this can never be a counterexample.    The person drinking a beer satisfies the condition \"if-part true\". If they also satisfy \"then-part false\" (so they are under 19 years old) then they would be a counterexample to the rule. You would check this person.    The person drinking water satisfies \"if-part false\". Just like with 1, there is no possibility that they can be a counterexample.    The 16 year old satisfies \"then part false\". If they are also drinking (the \"if-part\" true) then they are a counterexample. You would check this person.     Even though this was an easy question when you're familiar with the context, many people find reasoning like this *very* challenging to do. Try the next exercise using the same technique as the previous example.   Each of the following cards have a letter on one side and a number on the other. Here is a rule: “if a card has a D on one side, then it has a 3 on the other”. Your task is to select all those cards, but only those cards, which you would have to turn over in order to find out whether the rule is true or false. Which cards would you select? Try your best to explain your reasoning.  Wason Selection Task Cards     Just like the previous example, we need to check situations when either:   The \"if-part\" is true: if the then-part is false we have a counterexample, and    The \"then-part\" is false: if the if-part is true we have a counterexample.     The cards that satisfy this are the D (the if-part is true) to see if there is a 3 on the other side, and the 9 (the then-part is false) to see if there is not a D on the other side.  Note the A and the 3 can not be counterexamples. There is no way for the if-part to be true and the then-part to be false.         The Relationship Between Conditional and Universal Statements  If you think about it, conditional statements with a variable are actually universally quantified statements! There is an implied quantifier hidden in the conditional statement itself. For example, the conditional statement (with the domain of all animals )\"if is a cat then is a mammal\" is interpreted to mean \"for all animals, if is a cat then is a mammal\".  We can view this as logically equivalent to the statement \"all cats are mammals\" (again with the domain of all animals), and we can see the link from the Venn diagram of the statement to all true possibilities for the conditional statement:    All Cats are Mammals    Note that the three distinct areas in that diagram represent one of the true possibilities of the conditional statement. The area that does *not* appear is the \"dreaded row;\" when the if-part is true and the then-part is false. This illustrates that there are no counterexamples for conditional statements that are always true.   Reword each conditional statement as a universally quantified statement. Then draw a Venn diagram representing each conditional statement as a universally quantified statement, identify each of the regions, and give an example of an element in each region:    If is a whole number with a ones-digit of 0 then is divisible by 5. (domain: all whole numbers)    If is a fraction with the numerator then cannot be reduced (i.e. is already in least terms as there is no common factor of and ) (domain: all fractions with counting number numerators and denominators)    If is a number whose English name has four letters, then is odd or less than eight. (domain: all counting numbers). Make this diagram with three circles: all numbers with four letters in their name, all numbers less than eight, and all odd numbers.     Reworded: \"All whole numbers with a ones-digit of 0 are divisible by 5\"    All whole numbers with a ones-digit of 0 are divisible by 5    Regions:   Numbers with 0 as the ones digit and divisible by 5: if-part true and then-part true (ex 10)    Numbers with a digit other than 0 as the ones digit and divisible by 5: if-part false and then-part true (ex 35)    Numbers with a digit other than 0 as the ones digit and not divisible by 5: if-part false and then-part false (ex 27)       Reworded: All fractions with the numerator cannot be reduced.  Diagram: TO BE ADDED  Regions:   Fractions of the form in lowest terms: if-part true and then-part true (ex )    Fractions not of the form in lowest terms: if-part false and then-part true (ex )    Fractions not of the form and not in lowest terms: if-part false and then-part false (ex )       Reworded: All numbers with English names consisting of four letters are odd or less than eight.  Diagram (this one is a little more complicated!): TO BE ADDED  Note that the three main regions can be broken down into subregions:   Numbers with English names consisting of four letters that are odd or less than eight: if-part true and then-part true   odd and not less than eight (ex 9)    not odd and less than eight (ex 4)    both odd and less than eight (ex 5)       Numbers with English names not consisting of four letters that are odd or less than eight: if-part false and then-part true   odd and not less than eight (ex 11)    not odd and less than eight (ex 6)    both odd and less than eight (ex 3)       Numbers with English names not consisting of four letters that are not odd and not less than eight: if-part false and then-part false (ex: 12)         Other Forms of Conditional Statements  There are some important related statements to a conditional statement \"if P then Q\" (for example, if I walk to work then I wear a jacket ). These are the converse where we flip the order of P and Q: if Q then P (if I wear a jacket then I walk to work). The inverse is when we negate both P and Q: if (not P) then (not Q) (if I do not walk to work then I do not wear a jacket). The contrapositive is where we both reverse the order and negate both parts: if (not Q) then (not P): (if I do not wear a jacket then I do not walk to work).  Let's formalize these as a definition:   Let S=\"if P then Q\" be a conditional statement for some P and Q. Then the conditional statement \"if Q then P\" is the converse \" of S, the conditional statement \"if (not P) then (not Q)\" is the inverse of S, and the conditional statement \"if (not Q) then (not P)\" is the contrapositive of S.     We can show that the contrapositive is logically equivalent to the original statement. Let's do it using a truth table:    Truth Table for \"If P then Q\"    You can see that no matter what the truth values for P and Q, the truth value of the original statement \"if P then Q\" and the contrapositive statement \"If (not Q) then (not P)\" agree. So, if we want, we can reword a conditional statement to its contrapositive.  Also, note that the contrapositive of the contrapositive is the original statement; the statements get negated again to bring them back to their original truth values, and the if-part and then-part get swapped back as well.   Show that the converse and inverse of a conditional statement are logically equivalent.     Truth table for converse and inverse of \"If P then Q\"    You can see that no matter what the truth values for P and Q, the truth value of the converse statement \"if Q then P\" and the inverse statement \"If (not P) then (not Q)\" agree.     Write the converse, inverse, and contrapositive of the following statements. Determine the truth value of each conditional statement:    If T is a polygon with three sides, then T is a triangle (domain: polygona).    If L is a whole number with a ones-digit of 2 or 4, then L is even (domain: whole numbers).     Original: If T is a polygon with three sides, then T is a triangle. (T)  Converse: If T is a triangle then it is a polygon with three sides (T)  Inverse: If T is a polygon with more than three sides then T is not a triangle (T)  Contrapositive: If T is not a triangle then T is a polygon with more than three sides (T)    Note that the if-part of this statement is a compound, so we have to be careful negating it. If we let A = \"have a ones digit of 2\" and B = \"have a ones digit of 4\", we can either say \"has a ones digit other than 2 or 4\" [not (A or B)] or we can say \"does not have a ones digit of 2 and does not have a ones digit of 4\" [(not A) and (not B)]. We will use the first, but the second is equally correct.    Original: If L is a whole number with a ones-digit of 2 or 4, then L is even. (T)    Converse: If L is an even whole number then its ones-digit is 2 or 4 (F; counterexample 16)    Inverse: If L is a whole number with a ones-digit other than 2 or 4 then it is odd. (F; counterexample 16)    Contrapositive: If L is an odd whole number, then its ones digit is something other than 2 or 4. (T)        Biconditional Sentences  Look at the previous examples in . Notice in the first example, the original statement and its converse were true (and, it follows that the inverse and contrapositive are true too!). However, in the second, only the original statement and contrapositive were true. Let's view these as Venn diagrams:    If a triangle then a three sided polygon Venn Diagram    If a three sided polygon then a triangle Venn Diagram    If a number ending in 2 or 4 then even Venn Diagram    In the second example, we know there are numbers with ones-digit that aren't 2 or 4 that are still even, so we can think of numbers that do have a ones-digit of 2 or 4 as only a part (later we'll call it a subset ) of the even numbers. For example, 10 is a counterexample to \"If Q then P\" for this example.  Looking at the first example, we want both Venn diagrams to be true. The only way for this to be possible is if both circles are actually the same circle! That's because the two ideas of polygons with three sides and triangles are really the same thing.  Biconditional Venn Diagram for Triangles and Three Sided Polygons  These situations are very special, and we can think of one part as just a \"rewording\" of the idea of the other part. Formally, we call statements where both the original statement and its converse are true biconditional statements and we write it as \"P if and only if Q\", which means \"(if P then Q) *and* (if Q then P)\".  Let's look at a truth table of the biconditional statement:    Truth Table for Biconditional    Here you can see that the biconditional statement is true exactly when its truth values match. So it can never be the case that one of P or Q is true and the other false. This idea will inform how we go about proving biconditional statements.   Which of the following statements can be expressed as true biconditional statements? If so, reword the conditional as a biconditional, and if not, give a counterexample to show why not.    If is an even whole number then is also an even whole number.    (Let be integers). If both and are positive, then is positive.     This can be a true biconditional statement. We can say: a whole number is even if and only if is even.    This can not be a true biconditional statement. The converse \"if is positive then and are positive\" has counterexamples. One is when and .    When we want to prove the biconditional statement \"P if and only if Q\", we do it in two proofs: first, we prove \"if P then Q\"; second, we prove \"if Q then P\". Note that sometimes it's easier to use a logically equivalent form to prove a result (e.g. you can prove the inverse instead of the converse since they are logically equivalent).   Prove \" a whole number is even if and only if is even.\"   Let's do \"if is even then is even\" first. Then we'll find that it's easier to prove the inverse statement \"if is odd then is odd\" than the converse.    Let be even. Then for some whole number . We want to show that which would show that it is always even when is even. Consider Since is a whole number, we have written as an even whole number.    Let be odd. Then for some whole number . We want to show that which would show that it is always odd when is odd. Consider Since is a whole number, we have written as an odd whole number.    Since we showed that both the original statement and its inverse are true, we have shown the biconditional statement is true.        "
+  "body": " Conditional Statements   Conditional Statements   In this section we'll get comfortable with if then statements and how to work with them.    introduce if then, or conditional, statements: name the parts (P, Q) and write them in symbols with a clear domain  decide when if P then Q is true or false (including vacuous truth) using a truth tables, proofs, or a quick counterexample  prove conditionals three ways direct, by contrapositive, or by contradiction  tell apart converse, inverse, and contrapositive; know which ones are equivalent and when a converse fails  apply logic to real rules (check P-cases and not-Q cases) and avoid common pitfalls with negations and scope    By the end, you'll understand, test, and prove if then (and simple iff ) statements with confidence.     What is a Conditional Statement  One of the most important types of statements in mathematics is the conditional statement or, more colloquially, if-then statement . These statements are of the form \"if P then Q\". We call P the condition and Q the conclusion of the conditional statement, or simply the if-part and then-part. We want to know when these statements are true or false, so let's explore this now:    Your professor tells you \"if you get 100 percent on the next midterm then I will give you a dollar\". In which of the following four situations is the professor lying to you (remember, we say a statement is false if it is indeed a lie):     You get 100 percent, and your professor does give you a dollar    You get 100 percent, and your professor does not give you a dollar    You do not get 100 percent, and your professor does give you a dollar    You do not get 100 percent, and your professor does not give you a dollar       The only situation where your professor is lying to you is in situation 2. Situation 1 is obviously true, and the statement does not really apply to situations 3 and 4 as the if-part isn't satisfied. We call the statement vacuously true in these two situations.    Of course, there is nothing special about the meaning of the if-part and then-part in the previous example. In general we can say that an if-then statement is false when the if-part is true and the then-part is false, and it is true otherwise. Now we can construct a truth table for \"if P then Q\":   Truth Table for \"if P then Q\"   Truth Table for \"if P then Q\"      Justifying Conditional Statements  In math, we're more concerned with if-then statements where both the if-part and then-part are open sentences with variables. For example \"if is an odd integer then is also odd.\" In these cases, there's an assumed universal quantifier before these: \"for all integers if is odd then is odd.\" We don't usually write the quantifier, but it's there in the background. Since it's a universally quantified statement, we want it to be true for all inputs into our variables.  Remembering that an if-then statement is only false when the if-part is true and the then-part is false, an if-then statement like the one above is true exactly when there are no inputs that make the if-part true and the then-part false.  To prove an if-then statement is true, we need to show that the \"dreaded case\", where the if-part is true and the then-part is false, never happens. There are three main ways to do this:   Assume the if-part is true, and show that the then part *must* be true. Thus the \"dreaded case\" is impossible. This is called a direct proof .    Assume the then-part is false, and show that the if-part *must* be false. Thus the \"dreaded case\" is impossible.    Assume that there is an input that gives the \"dreaded case\" (where the if-part is true and the then-part is false) and show that some sort of contradiction arises where mathematics \"breaks\".   We will mainly focus on direct proofs in this book, though there are a few times where we will see a proof of another type. When we come across those, we will remind everyone of the logic behind those types of proofs.   Supplementary video: conditional statements     Notes for Additional Understanding  We will mainly focus on direct proofs, though there will be times when we look at the other two types. We will revisit the logic behind those two types when the need arises.   Let's look at some examples of direct proofs.    Show that the following statements are true using direct proofs:   if is an even integer then is even    if and are odd integers then is even    The sum of any six consecutive integers is always odd. (hint: can you reword this as an if-then statement?)       We need to:   assume that is even and    show that must be even.   So let's assume that is even. This means that for some integer . We need to show that is even, thus where the expression in the brackets must be an integer. Now that we have our set-up, we can prove this result. Consider . By our assumption: We know how we need the expression to look algebraically ( as ), so we use our creativity to get there:   Since is an integer, we are done. We have shown that we can always express in the form of an even integer, and this is what we wanted to prove.    We need to:   Assume that and are odd and    Show that must be even.   So let's write our assumption in terms of the algebraic definition of what it means for a number to be odd. So let and for some integers .     Caution!!  CAUTION!! A very common mistake that students make is to use the same variable for the integers in the two above expressions (e.g. and for some integer ). Note that this would mean that and would be the same number (depending on the choice of ). We want and to be possibly different numbers, so we need two different variables to be able to express this.   We need to show that where the bracket is some integer. Now that we have our set-up we can prove the result.  Consider . By our assumption, . We know how we need the expression to look, so we can use our creativity to get there: Since the expression in the brackets is the sum of integers, the bracket simplifies to an integer. So we've written in the form we like and we are done.    As the hint says, it might be easiest to reword this as an if-then statement first. One way to do this is  If are consecutive integers (in that order), then is odd.  Now that we have a conditional statement we need to:   Assume our integers are consecutive and    Show their sum is odd     So let's write our assumption algebraically: Since the variables are just names for our numbers, let's let be the smallest integer, be the next smallest, and so on. Since they're all consecutive:  and similarly  and   Now we need to show that we can always write where the bracket is some integer. Let's try to use our creativity to get there:  Consider . Using our assumption and noting the form we want to get, we can do the following: We know we want the expression to be of the form so we can \"pull out\" a 1, and hopefully what is left will have a common factor of 2 so we can factor it out:   Since the expression in brackets are integers multiplied and added together, the expression is an integer, and thus the sum is odd. We have finished our proof.      Why Proofs Are Important  A good question that you have probably thought about is \"why do we even need to prove results like in the previous section?\" and \"If I show a few examples is that enough to prove a result?\" Let's explore these ideas:    Is the conditional statement \"if is a whole number then is a prime number\" always true? Remember, a prime number is a whole number divisible by exactly two whole numbers, 1 and itself.    It is not! However, it may take a while to find a counterexample. If we let we find that is indeed prime. For example, if then and you can check that 53 is a prime number. However, when , we have that and so is not a prime number.    The moral of the story here is that just doing a bunch of examples isn't enough to guarantee a statement is always true. It's possible that you haven't found a case where the result doesn't hold though a case does indeed exist.  Additionally, proofs can give you more information about *why* a result is true. If you study the structure of a proof, in many cases it can give you insight into the precise reasons why a result holds. We'll explore this idea in many proofs to come!     Counterexamples  When we were learning about conditional statements, we discussed when conditional statements were false. Remember, these are false exactly when the if-part is true and the then-part is false.    We call an object that makes the if-part true and the then-part false a counterexample to the conditional statement.    Whenever we can find a counterexample, we know that the conditional statement is a false one.   The statement \"if and are odd counting numbers then is even\" is a false conditional statement since it has the counterexample and . Here, the if-part is true (both 3 and 5 are odd numbers) but the then-part is false ( is not an even number). Note that this is only one of many (in fact infinitely many counterexamples).  The statement \"if is an integer (positive or negative counting number, or zero) then is non-negative\" is a false conditional statement. Here, is a counterexample since is an integer (if-part true) but (then-part false). Note that this is the only counterexample for this conditional statement.   Even though the first example has infinitely many counterexamples and the second only has one, they are still both considered false in the same way, and that way is \"not always true\". There is no \"degree of falseness\".   Notes for Additional Understanding  In the case where a conditional statement is true for some, but not all, elements in the domain of the statement, it's possible to reword the statement to limit the domain so that it is now true. For example, we can change the second example above to \"If is a non-zero integer then is non-negative\" to make a true conditional statement.     Find a counterexample for each of the following false conditional statements:   If is a Canadian provincial capital then it is the city that has the largest population in the province.    If are consecutive counting numbers, then their sum is odd.    If is a polygon with four sides then all angles inside are less than 180 degrees.       As of 2022, the counterexamples are Fredericton (Moncton and Saint John are larger), Quebec City (Montreal [among others] is larger), Regina (Saskatoon is larger), Edmonton (Calgary is larger), and Victoria (Vancouver [among others] is larger).    There are infinitely many sets of 5 consecutive numbers where the sum is even. In fact, any whose smallest number is even will have an even sum (can you prove this?).    One such counterexample is a chevron, where there is one internal angle greater than 180 degrees.     A usual rule in most Canadian provinces is \"If you are drinking alcohol then you must be at least 19 years old\". Which of the following people may be violating this rule (assume people are drinking at most one beverage)?    A 20 year old    A person drinking a beer    A person drinking water    A 16 year old    Intuitively, most people know that you would need to check the person drinking beer, and the 16 year old. The person drinking a beer may be under 19, and the 16 year old may be drinking alcohol. Let's analyze this using the idea of a counterexample:    The 20 year old satisfies the condition \"then-part true\". Since the only time a conditional statement is false is when the \"if-part\" is true and the \"then-part\" false, this can never be a counterexample.    The person drinking a beer satisfies the condition \"if-part true\". If they also satisfy \"then-part false\" (so they are under 19 years old) then they would be a counterexample to the rule. You would check this person.    The person drinking water satisfies \"if-part false\". Just like with 1, there is no possibility that they can be a counterexample.    The 16 year old satisfies \"then part false\". If they are also drinking (the \"if-part\" true) then they are a counterexample. You would check this person.     Even though this was an easy question when you're familiar with the context, many people find reasoning like this *very* challenging to do. Try the next exercise using the same technique as the previous example.    Each of the following cards have a letter on one side and a number on the other. Here is a rule: if a card has a D on one side, then it has a 3 on the other . Your task is to select all those cards, but only those cards, which you would have to turn over in order to find out whether the rule is true or false. Which cards would you select? Try your best to explain your reasoning.   Wason Selection Task Cards     Just like the previous example, we need to check situations when either:   The \"if-part\" is true: if the then-part is false we have a counterexample, and    The \"then-part\" is false: if the if-part is true we have a counterexample.     The cards that satisfy this are the D (the if-part is true) to see if there is a 3 on the other side, and the 9 (the then-part is false) to see if there is not a D on the other side.  Note the A and the 3 can not be counterexamples. There is no way for the if-part to be true and the then-part to be false.       The Relationship Between Conditional and Universal Statements  If you think about it, conditional statements with a variable are actually universally quantified statements! There is an implied quantifier hidden in the conditional statement itself. For example, the conditional statement (with the domain of all animals )\"if is a cat then is a mammal\" is interpreted to mean \"for all animals, if is a cat then is a mammal\".  We can view this as logically equivalent to the statement \"all cats are mammals\" (again with the domain of all animals), and we can see the link from the Venn diagram of the statement to all true possibilities for the conditional statement:   All Cats are Mammals   Note that the three distinct areas in that diagram represent one of the true possibilities of the conditional statement. The area that does *not* appear is the \"dreaded row;\" when the if-part is true and the then-part is false. This illustrates that there are no counterexamples for conditional statements that are always true.    Reword each conditional statement as a universally quantified statement. Then draw a Venn diagram representing each conditional statement as a universally quantified statement, identify each of the regions, and give an example of an element in each region:    If is a whole number with a ones-digit of 0 then is divisible by 5. (domain: all whole numbers)    If is a fraction with the numerator then cannot be reduced (i.e. is already in least terms as there is no common factor of and ) (domain: all fractions with counting number numerators and denominators)    If is a number whose English name has four letters, then is odd or less than eight. (domain: all counting numbers). Make this diagram with three circles: all numbers with four letters in their name, all numbers less than eight, and all odd numbers.      Reworded: \"All whole numbers with a ones-digit of 0 are divisible by 5\"   All whole numbers with a ones-digit of 0 are divisible by 5   Regions:   Numbers with 0 as the ones digit and divisible by 5: if-part true and then-part true (ex 10)    Numbers with a digit other than 0 as the ones digit and divisible by 5: if-part false and then-part true (ex 35)    Numbers with a digit other than 0 as the ones digit and not divisible by 5: if-part false and then-part false (ex 27)       Reworded: All fractions with the numerator cannot be reduced.  Diagram: TO BE ADDED  Regions:   Fractions of the form in lowest terms: if-part true and then-part true (ex )    Fractions not of the form in lowest terms: if-part false and then-part true (ex )    Fractions not of the form and not in lowest terms: if-part false and then-part false (ex )       Reworded: All numbers with English names consisting of four letters are odd or less than eight.  Diagram (this one is a little more complicated!): TO BE ADDED  Note that the three main regions can be broken down into subregions:   Numbers with English names consisting of four letters that are odd or less than eight: if-part true and then-part true   odd and not less than eight (ex 9)    not odd and less than eight (ex 4)    both odd and less than eight (ex 5)       Numbers with English names not consisting of four letters that are odd or less than eight: if-part false and then-part true   odd and not less than eight (ex 11)    not odd and less than eight (ex 6)    both odd and less than eight (ex 3)       Numbers with English names not consisting of four letters that are not odd and not less than eight: if-part false and then-part false (ex: 12)         Other Forms of Conditional Statements  There are some important related statements to a conditional statement \"if P then Q\" (for example, if I walk to work then I wear a jacket ). These are the converse where we flip the order of P and Q: if Q then P (if I wear a jacket then I walk to work). The inverse is when we negate both P and Q: if (not P) then (not Q) (if I do not walk to work then I do not wear a jacket). The contrapositive is where we both reverse the order and negate both parts: if (not Q) then (not P): (if I do not wear a jacket then I do not walk to work).  Let's formalize these as a definition:    Let S=\"if P then Q\" be a conditional statement for some P and Q. Then the conditional statement \"if Q then P\" is the converse \" of S, the conditional statement \"if (not P) then (not Q)\" is the inverse of S, and the conditional statement \"if (not Q) then (not P)\" is the contrapositive of S.    We can show that the contrapositive is logically equivalent to the original statement. Let's do it using a truth table:   Truth Table for \"If P then Q\"   You can see that no matter what the truth values for P and Q, the truth value of the original statement \"if P then Q\" and the contrapositive statement \"If (not Q) then (not P)\" agree. So, if we want, we can reword a conditional statement to its contrapositive.  Also, note that the contrapositive of the contrapositive is the original statement; the statements get negated again to bring them back to their original truth values, and the if-part and then-part get swapped back as well.    Show that the converse and inverse of a conditional statement are logically equivalent.     Truth table for converse and inverse of \"If P then Q\"   You can see that no matter what the truth values for P and Q, the truth value of the converse statement \"if Q then P\" and the inverse statement \"If (not P) then (not Q)\" agree.      Write the converse, inverse, and contrapositive of the following statements. Determine the truth value of each conditional statement:    If T is a polygon with three sides, then T is a triangle (domain: polygona).    If L is a whole number with a ones-digit of 2 or 4, then L is even (domain: whole numbers).      Original: If T is a polygon with three sides, then T is a triangle. (T)  Converse: If T is a triangle then it is a polygon with three sides (T)  Inverse: If T is a polygon with more than three sides then T is not a triangle (T)  Contrapositive: If T is not a triangle then T is a polygon with more than three sides (T)    Note that the if-part of this statement is a compound, so we have to be careful negating it. If we let A = \"have a ones digit of 2\" and B = \"have a ones digit of 4\", we can either say \"has a ones digit other than 2 or 4\" [not (A or B)] or we can say \"does not have a ones digit of 2 and does not have a ones digit of 4\" [(not A) and (not B)]. We will use the first, but the second is equally correct.    Original: If L is a whole number with a ones-digit of 2 or 4, then L is even. (T)    Converse: If L is an even whole number then its ones-digit is 2 or 4 (F; counterexample 16)    Inverse: If L is a whole number with a ones-digit other than 2 or 4 then it is odd. (F; counterexample 16)    Contrapositive: If L is an odd whole number, then its ones digit is something other than 2 or 4. (T)        Biconditional Sentences  Look at the previous examples in . Notice in the first example, the original statement and its converse were true (and, it follows that the inverse and contrapositive are true too!). However, in the second, only the original statement and contrapositive were true. Let's view these as Venn diagrams:   If a triangle then a three sided polygon Venn Diagram    If a three sided polygon then a triangle Venn Diagram    If a number ending in 2 or 4 then even Venn Diagram   In the second example, we know there are numbers with ones-digit that aren't 2 or 4 that are still even, so we can think of numbers that do have a ones-digit of 2 or 4 as only a part (later we'll call it a subset ) of the even numbers. For example, 10 is a counterexample to \"If Q then P\" for this example.  Looking at the first example, we want both Venn diagrams to be true. The only way for this to be possible is if both circles are actually the same circle! That's because the two ideas of polygons with three sides and triangles are really the same thing.   Biconditional Venn Diagram for Triangles and Three Sided Polygons   These situations are very special, and we can think of one part as just a \"rewording\" of the idea of the other part. Formally, we call statements where both the original statement and its converse are true biconditional statements and we write it as \"P if and only if Q\", which means \"(if P then Q) *and* (if Q then P)\".  Let's look at a truth table of the biconditional statement:   Truth Table for Biconditional   Here you can see that the biconditional statement is true exactly when its truth values match. So it can never be the case that one of P or Q is true and the other false. This idea will inform how we go about proving biconditional statements.    Which of the following statements can be expressed as true biconditional statements? If so, reword the conditional as a biconditional, and if not, give a counterexample to show why not.    If is an even whole number then is also an even whole number.    (Let be integers). If both and are positive, then is positive.      This can be a true biconditional statement. We can say: a whole number is even if and only if is even.    This can not be a true biconditional statement. The converse \"if is positive then and are positive\" has counterexamples. One is when and .    When we want to prove the biconditional statement \"P if and only if Q\", we do it in two proofs: first, we prove \"if P then Q\"; second, we prove \"if Q then P\". Note that sometimes it's easier to use a logically equivalent form to prove a result (e.g. you can prove the inverse instead of the converse since they are logically equivalent).    Prove \" a whole number is even if and only if is even.\"    Let's do \"if is even then is even\" first. Then we'll find that it's easier to prove the inverse statement \"if is odd then is odd\" than the converse.    Let be even. Then for some whole number . We want to show that which would show that it is always even when is even. Consider Since is a whole number, we have written as an even whole number.    Let be odd. Then for some whole number . We want to show that which would show that it is always odd when is odd. Consider Since is a whole number, we have written as an odd whole number.    Since we showed that both the original statement and its inverse are true, we have shown the biconditional statement is true.      "
 },
 {
   "id": "objectives-ConditionalStatements",
@@ -277,12 +340,12 @@ var ptx_lunr_docs = [
   "type": "Objectives",
   "number": "1.2",
   "title": "Conditional Statements",
-  "body": " Conditional Statements   In this section we’ll get comfortable with “if–then” statements and how to work with them.    introduce if–then, or conditional, statements: name the parts (P, Q) and write them in symbols with a clear domain  decide when “if P then Q” is true or false (including vacuous truth) using a truth tables, proofs, or a quick counterexample  prove conditionals three ways—direct, by contrapositive, or by contradiction  tell apart converse, inverse, and contrapositive; know which ones are equivalent and when a converse fails  apply logic to real rules (check P-cases and not-Q cases) and avoid common pitfalls with negations and scope    By the end, you’ll understand, test, and prove “if–then” (and simple “iff”) statements with confidence.   "
+  "body": " Conditional Statements   In this section we'll get comfortable with if then statements and how to work with them.    introduce if then, or conditional, statements: name the parts (P, Q) and write them in symbols with a clear domain  decide when if P then Q is true or false (including vacuous truth) using a truth tables, proofs, or a quick counterexample  prove conditionals three ways direct, by contrapositive, or by contradiction  tell apart converse, inverse, and contrapositive; know which ones are equivalent and when a converse fails  apply logic to real rules (check P-cases and not-Q cases) and avoid common pitfalls with negations and scope    By the end, you'll understand, test, and prove if then (and simple iff ) statements with confidence.   "
 },
 {
-  "id": "sec-ConditionalStatements-3-2-1",
+  "id": "sec-ConditionalStatements-3-2",
   "level": "2",
-  "url": "sec-ConditionalStatements.html#sec-ConditionalStatements-3-2-1",
+  "url": "sec-ConditionalStatements.html#sec-ConditionalStatements-3-2",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -295,7 +358,7 @@ var ptx_lunr_docs = [
   "type": "Checkpoint",
   "number": "1.2.1",
   "title": "",
-  "body": " Your professor tells you \"if you get 100 percent on the next midterm then I will give you a dollar\". In which of the following four situations is the professor lying to you (remember, we say a statement is false if it is indeed a lie):     You get 100 percent, and your professor does give you a dollar    You get 100 percent, and your professor does not give you a dollar    You do not get 100 percent, and your professor does give you a dollar    You do not get 100 percent, and your professor does not give you a dollar      The only situation where your professor is lying to you is in situation 2. Situation 1 is obviously true, and the statement does not really apply to situations 3 and 4 as the if-part isn't satisfied. We call the statement vacuously true in these two situations.   "
+  "body": "  Your professor tells you \"if you get 100 percent on the next midterm then I will give you a dollar\". In which of the following four situations is the professor lying to you (remember, we say a statement is false if it is indeed a lie):     You get 100 percent, and your professor does give you a dollar    You get 100 percent, and your professor does not give you a dollar    You do not get 100 percent, and your professor does give you a dollar    You do not get 100 percent, and your professor does not give you a dollar       The only situation where your professor is lying to you is in situation 2. Situation 1 is obviously true, and the statement does not really apply to situations 3 and 4 as the if-part isn't satisfied. We call the statement vacuously true in these two situations.   "
 },
 {
   "id": "IfThenTruthTable",
@@ -331,7 +394,7 @@ var ptx_lunr_docs = [
   "type": "Checkpoint",
   "number": "1.2.4",
   "title": "",
-  "body": " Show that the following statements are true using direct proofs:   if is an even integer then is even    if and are odd integers then is even    The sum of any six consecutive integers is always odd. (hint: can you reword this as an if-then statement?)      We need to:   assume that is even and    show that must be even.   So let's assume that is even. This means that for some integer . We need to show that is even, thus where the expression in the brackets must be an integer. Now that we have our set-up, we can prove this result. Consider . By our assumption: We know how we need the expression to look algebraically ( as ), so we use our creativity to get there:   Since is an integer, we are done. We have shown that we can always express in the form of an even integer, and this is what we wanted to prove.    We need to:   Assume that and are odd and    Show that must be even.   So let's write our assumption in terms of the algebraic definition of what it means for a number to be odd. So let and for some integers .     Caution!!  CAUTION!! A very common mistake that students make is to use the same variable for the integers in the two above expressions (e.g. and for some integer ). Note that this would mean that and would be the same number (depending on the choice of ). We want and to be possibly different numbers, so we need two different variables to be able to express this.  We need to show that where the bracket is some integer. Now that we have our set-up we can prove the result.  Consider . By our assumption, . We know how we need the expression to look, so we can use our creativity to get there: Since the expression in the brackets is the sum of integers, the bracket simplifies to an integer. So we've written in the form we like and we are done.    As the hint says, it might be easiest to reword this as an if-then statement first. One way to do this is If are consecutive integers (in that order), then is odd.   Now that we have a conditional statement we need to:   Assume our integers are consecutive and    Show their sum is odd    So let's write our assumption algebraically: Since the variables are just names for our numbers, let's let be the smallest integer, be the next smallest, and so on. Since they're all consecutive:   and similarly  and  Now we need to show that we can always write where the bracket is some integer. Let's try to use our creativity to get there:  Consider . Using our assumption and noting the form we want to get, we can do the following: We know we want the expression to be of the form so we can \"pull out\" a 1, and hopefully what is left will have a common factor of 2 so we can factor it out:   Since the expression in brackets are integers multiplied and added together, the expression is an integer, and thus the sum is odd. We have finished our proof.    "
+  "body": "  Show that the following statements are true using direct proofs:   if is an even integer then is even    if and are odd integers then is even    The sum of any six consecutive integers is always odd. (hint: can you reword this as an if-then statement?)       We need to:   assume that is even and    show that must be even.   So let's assume that is even. This means that for some integer . We need to show that is even, thus where the expression in the brackets must be an integer. Now that we have our set-up, we can prove this result. Consider . By our assumption: We know how we need the expression to look algebraically ( as ), so we use our creativity to get there:   Since is an integer, we are done. We have shown that we can always express in the form of an even integer, and this is what we wanted to prove.    We need to:   Assume that and are odd and    Show that must be even.   So let's write our assumption in terms of the algebraic definition of what it means for a number to be odd. So let and for some integers .     Caution!!  CAUTION!! A very common mistake that students make is to use the same variable for the integers in the two above expressions (e.g. and for some integer ). Note that this would mean that and would be the same number (depending on the choice of ). We want and to be possibly different numbers, so we need two different variables to be able to express this.   We need to show that where the bracket is some integer. Now that we have our set-up we can prove the result.  Consider . By our assumption, . We know how we need the expression to look, so we can use our creativity to get there: Since the expression in the brackets is the sum of integers, the bracket simplifies to an integer. So we've written in the form we like and we are done.    As the hint says, it might be easiest to reword this as an if-then statement first. One way to do this is  If are consecutive integers (in that order), then is odd.  Now that we have a conditional statement we need to:   Assume our integers are consecutive and    Show their sum is odd     So let's write our assumption algebraically: Since the variables are just names for our numbers, let's let be the smallest integer, be the next smallest, and so on. Since they're all consecutive:  and similarly  and   Now we need to show that we can always write where the bracket is some integer. Let's try to use our creativity to get there:  Consider . Using our assumption and noting the form we want to get, we can do the following: We know we want the expression to be of the form so we can \"pull out\" a 1, and hopefully what is left will have a common factor of 2 so we can factor it out:   Since the expression in brackets are integers multiplied and added together, the expression is an integer, and thus the sum is odd. We have finished our proof.   "
 },
 {
   "id": "subsec-WhyProofsAreImportant-3",
@@ -340,52 +403,52 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "1.2.5",
   "title": "",
-  "body": " Is the conditional statement \"if is a whole number then is a prime number\" always true? Remember, a prime number is a whole number divisible by exactly two whole numbers, 1 and itself.   It is not! However, it may take a while to find a counterexample. If we let we find that is indeed prime. For example, if then and you can check that 53 is a prime number. However, when , we have that and so is not a prime number.   "
+  "body": "  Is the conditional statement \"if is a whole number then is a prime number\" always true? Remember, a prime number is a whole number divisible by exactly two whole numbers, 1 and itself.    It is not! However, it may take a while to find a counterexample. If we let we find that is indeed prime. For example, if then and you can check that 53 is a prime number. However, when , we have that and so is not a prime number.   "
 },
 {
-  "id": "subsec-Counterexamples-2",
+  "id": "def-Counterexample",
   "level": "2",
-  "url": "sec-ConditionalStatements.html#subsec-Counterexamples-2",
-  "type": "Paragraph (with a defined term)",
-  "number": "",
+  "url": "sec-ConditionalStatements.html#def-Counterexample",
+  "type": "Definition",
+  "number": "1.2.6",
   "title": "",
-  "body": "counterexample "
+  "body": "  We call an object that makes the if-part true and the then-part false a counterexample to the conditional statement.   "
 },
 {
-  "id": "subsec-Counterexamples-3",
+  "id": "subsec-Counterexamples-5",
   "level": "2",
-  "url": "sec-ConditionalStatements.html#subsec-Counterexamples-3",
+  "url": "sec-ConditionalStatements.html#subsec-Counterexamples-5",
   "type": "Example",
   "number": "1.2.7",
   "title": "",
   "body": " The statement \"if and are odd counting numbers then is even\" is a false conditional statement since it has the counterexample and . Here, the if-part is true (both 3 and 5 are odd numbers) but the then-part is false ( is not an even number). Note that this is only one of many (in fact infinitely many counterexamples).  The statement \"if is an integer (positive or negative counting number, or zero) then is non-negative\" is a false conditional statement. Here, is a counterexample since is an integer (if-part true) but (then-part false). Note that this is the only counterexample for this conditional statement.  "
 },
 {
-  "id": "subsec-Counterexamples-6",
+  "id": "subsec-Counterexamples-8",
   "level": "2",
-  "url": "sec-ConditionalStatements.html#subsec-Counterexamples-6",
+  "url": "sec-ConditionalStatements.html#subsec-Counterexamples-8",
   "type": "Checkpoint",
   "number": "1.2.8",
   "title": "",
-  "body": " Find a counterexample for each of the following false conditional statements:   If is a Canadian provincial capital then it is the city that has the largest population in the province.    If are consecutive counting numbers, then their sum is odd.    If is a polygon with four sides then all angles inside are less than 180 degrees.      As of 2022, the counterexamples are Fredericton (Moncton and Saint John are larger), Quebec City (Montreal [among others] is larger), Regina (Saskatoon is larger), Edmonton (Calgary is larger), and Victoria (Vancouver [among others] is larger).    There are infinitely many sets of 5 consecutive numbers where the sum is even. In fact, any whose smallest number is even will have an even sum (can you prove this?).    One such counterexample is a chevron, where there is one internal angle greater than 180 degrees.   "
+  "body": "  Find a counterexample for each of the following false conditional statements:   If is a Canadian provincial capital then it is the city that has the largest population in the province.    If are consecutive counting numbers, then their sum is odd.    If is a polygon with four sides then all angles inside are less than 180 degrees.       As of 2022, the counterexamples are Fredericton (Moncton and Saint John are larger), Quebec City (Montreal [among others] is larger), Regina (Saskatoon is larger), Edmonton (Calgary is larger), and Victoria (Vancouver [among others] is larger).    There are infinitely many sets of 5 consecutive numbers where the sum is even. In fact, any whose smallest number is even will have an even sum (can you prove this?).    One such counterexample is a chevron, where there is one internal angle greater than 180 degrees.   "
 },
 {
-  "id": "subsec-Counterexamples-7",
+  "id": "subsec-Counterexamples-9",
   "level": "2",
-  "url": "sec-ConditionalStatements.html#subsec-Counterexamples-7",
+  "url": "sec-ConditionalStatements.html#subsec-Counterexamples-9",
   "type": "Example",
   "number": "1.2.9",
   "title": "",
   "body": " A usual rule in most Canadian provinces is \"If you are drinking alcohol then you must be at least 19 years old\". Which of the following people may be violating this rule (assume people are drinking at most one beverage)?    A 20 year old    A person drinking a beer    A person drinking water    A 16 year old    Intuitively, most people know that you would need to check the person drinking beer, and the 16 year old. The person drinking a beer may be under 19, and the 16 year old may be drinking alcohol. Let's analyze this using the idea of a counterexample:    The 20 year old satisfies the condition \"then-part true\". Since the only time a conditional statement is false is when the \"if-part\" is true and the \"then-part\" false, this can never be a counterexample.    The person drinking a beer satisfies the condition \"if-part true\". If they also satisfy \"then-part false\" (so they are under 19 years old) then they would be a counterexample to the rule. You would check this person.    The person drinking water satisfies \"if-part false\". Just like with 1, there is no possibility that they can be a counterexample.    The 16 year old satisfies \"then part false\". If they are also drinking (the \"if-part\" true) then they are a counterexample. You would check this person.    "
 },
 {
-  "id": "subsec-Counterexamples-9",
+  "id": "subsec-Counterexamples-11",
   "level": "2",
-  "url": "sec-ConditionalStatements.html#subsec-Counterexamples-9",
+  "url": "sec-ConditionalStatements.html#subsec-Counterexamples-11",
   "type": "Checkpoint",
   "number": "1.2.10",
   "title": "",
-  "body": " Each of the following cards have a letter on one side and a number on the other. Here is a rule: “if a card has a D on one side, then it has a 3 on the other”. Your task is to select all those cards, but only those cards, which you would have to turn over in order to find out whether the rule is true or false. Which cards would you select? Try your best to explain your reasoning.  Wason Selection Task Cards     Just like the previous example, we need to check situations when either:   The \"if-part\" is true: if the then-part is false we have a counterexample, and    The \"then-part\" is false: if the if-part is true we have a counterexample.     The cards that satisfy this are the D (the if-part is true) to see if there is a 3 on the other side, and the 9 (the then-part is false) to see if there is not a D on the other side.  Note the A and the 3 can not be counterexamples. There is no way for the if-part to be true and the then-part to be false.   "
+  "body": "  Each of the following cards have a letter on one side and a number on the other. Here is a rule: if a card has a D on one side, then it has a 3 on the other . Your task is to select all those cards, but only those cards, which you would have to turn over in order to find out whether the rule is true or false. Which cards would you select? Try your best to explain your reasoning.   Wason Selection Task Cards     Just like the previous example, we need to check situations when either:   The \"if-part\" is true: if the then-part is false we have a counterexample, and    The \"then-part\" is false: if the if-part is true we have a counterexample.     The cards that satisfy this are the D (the if-part is true) to see if there is a 3 on the other side, and the 9 (the then-part is false) to see if there is not a D on the other side.  Note the A and the 3 can not be counterexamples. There is no way for the if-part to be true and the then-part to be false.   "
 },
 {
   "id": "subsec-CondExist-6",
@@ -394,7 +457,7 @@ var ptx_lunr_docs = [
   "type": "Checkpoint",
   "number": "1.2.11",
   "title": "",
-  "body": " Reword each conditional statement as a universally quantified statement. Then draw a Venn diagram representing each conditional statement as a universally quantified statement, identify each of the regions, and give an example of an element in each region:    If is a whole number with a ones-digit of 0 then is divisible by 5. (domain: all whole numbers)    If is a fraction with the numerator then cannot be reduced (i.e. is already in least terms as there is no common factor of and ) (domain: all fractions with counting number numerators and denominators)    If is a number whose English name has four letters, then is odd or less than eight. (domain: all counting numbers). Make this diagram with three circles: all numbers with four letters in their name, all numbers less than eight, and all odd numbers.     Reworded: \"All whole numbers with a ones-digit of 0 are divisible by 5\"    All whole numbers with a ones-digit of 0 are divisible by 5    Regions:   Numbers with 0 as the ones digit and divisible by 5: if-part true and then-part true (ex 10)    Numbers with a digit other than 0 as the ones digit and divisible by 5: if-part false and then-part true (ex 35)    Numbers with a digit other than 0 as the ones digit and not divisible by 5: if-part false and then-part false (ex 27)       Reworded: All fractions with the numerator cannot be reduced.  Diagram: TO BE ADDED  Regions:   Fractions of the form in lowest terms: if-part true and then-part true (ex )    Fractions not of the form in lowest terms: if-part false and then-part true (ex )    Fractions not of the form and not in lowest terms: if-part false and then-part false (ex )       Reworded: All numbers with English names consisting of four letters are odd or less than eight.  Diagram (this one is a little more complicated!): TO BE ADDED  Note that the three main regions can be broken down into subregions:   Numbers with English names consisting of four letters that are odd or less than eight: if-part true and then-part true   odd and not less than eight (ex 9)    not odd and less than eight (ex 4)    both odd and less than eight (ex 5)       Numbers with English names not consisting of four letters that are odd or less than eight: if-part false and then-part true   odd and not less than eight (ex 11)    not odd and less than eight (ex 6)    both odd and less than eight (ex 3)       Numbers with English names not consisting of four letters that are not odd and not less than eight: if-part false and then-part false (ex: 12)      "
+  "body": "  Reword each conditional statement as a universally quantified statement. Then draw a Venn diagram representing each conditional statement as a universally quantified statement, identify each of the regions, and give an example of an element in each region:    If is a whole number with a ones-digit of 0 then is divisible by 5. (domain: all whole numbers)    If is a fraction with the numerator then cannot be reduced (i.e. is already in least terms as there is no common factor of and ) (domain: all fractions with counting number numerators and denominators)    If is a number whose English name has four letters, then is odd or less than eight. (domain: all counting numbers). Make this diagram with three circles: all numbers with four letters in their name, all numbers less than eight, and all odd numbers.      Reworded: \"All whole numbers with a ones-digit of 0 are divisible by 5\"   All whole numbers with a ones-digit of 0 are divisible by 5   Regions:   Numbers with 0 as the ones digit and divisible by 5: if-part true and then-part true (ex 10)    Numbers with a digit other than 0 as the ones digit and divisible by 5: if-part false and then-part true (ex 35)    Numbers with a digit other than 0 as the ones digit and not divisible by 5: if-part false and then-part false (ex 27)       Reworded: All fractions with the numerator cannot be reduced.  Diagram: TO BE ADDED  Regions:   Fractions of the form in lowest terms: if-part true and then-part true (ex )    Fractions not of the form in lowest terms: if-part false and then-part true (ex )    Fractions not of the form and not in lowest terms: if-part false and then-part false (ex )       Reworded: All numbers with English names consisting of four letters are odd or less than eight.  Diagram (this one is a little more complicated!): TO BE ADDED  Note that the three main regions can be broken down into subregions:   Numbers with English names consisting of four letters that are odd or less than eight: if-part true and then-part true   odd and not less than eight (ex 9)    not odd and less than eight (ex 4)    both odd and less than eight (ex 5)       Numbers with English names not consisting of four letters that are odd or less than eight: if-part false and then-part true   odd and not less than eight (ex 11)    not odd and less than eight (ex 6)    both odd and less than eight (ex 3)       Numbers with English names not consisting of four letters that are not odd and not less than eight: if-part false and then-part false (ex: 12)      "
 },
 {
   "id": "subsec-OtherFormsCondSt-2",
@@ -406,22 +469,22 @@ var ptx_lunr_docs = [
   "body": "converse inverse contrapositive "
 },
 {
-  "id": "subsec-OtherFormsCondSt-3",
+  "id": "def-ConvInvContra",
   "level": "2",
-  "url": "sec-ConditionalStatements.html#subsec-OtherFormsCondSt-3",
-  "type": "Paragraph (with a defined term)",
-  "number": "",
+  "url": "sec-ConditionalStatements.html#def-ConvInvContra",
+  "type": "Definition",
+  "number": "1.2.12",
   "title": "",
-  "body": "converse inverse contrapositive "
+  "body": "  Let S=\"if P then Q\" be a conditional statement for some P and Q. Then the conditional statement \"if Q then P\" is the converse \" of S, the conditional statement \"if (not P) then (not Q)\" is the inverse of S, and the conditional statement \"if (not Q) then (not P)\" is the contrapositive of S.   "
 },
 {
-  "id": "subsec-OtherFormsCondSt-8",
+  "id": "subsec-OtherFormsCondSt-9",
   "level": "2",
-  "url": "sec-ConditionalStatements.html#subsec-OtherFormsCondSt-8",
+  "url": "sec-ConditionalStatements.html#subsec-OtherFormsCondSt-9",
   "type": "Checkpoint",
   "number": "1.2.13",
   "title": "",
-  "body": " Show that the converse and inverse of a conditional statement are logically equivalent.     Truth table for converse and inverse of \"If P then Q\"    You can see that no matter what the truth values for P and Q, the truth value of the converse statement \"if Q then P\" and the inverse statement \"If (not P) then (not Q)\" agree.   "
+  "body": "  Show that the converse and inverse of a conditional statement are logically equivalent.     Truth table for converse and inverse of \"If P then Q\"   You can see that no matter what the truth values for P and Q, the truth value of the converse statement \"if Q then P\" and the inverse statement \"If (not P) then (not Q)\" agree.   "
 },
 {
   "id": "Bicond1",
@@ -430,43 +493,43 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "1.2.14",
   "title": "",
-  "body": " Write the converse, inverse, and contrapositive of the following statements. Determine the truth value of each conditional statement:    If T is a polygon with three sides, then T is a triangle (domain: polygona).    If L is a whole number with a ones-digit of 2 or 4, then L is even (domain: whole numbers).     Original: If T is a polygon with three sides, then T is a triangle. (T)  Converse: If T is a triangle then it is a polygon with three sides (T)  Inverse: If T is a polygon with more than three sides then T is not a triangle (T)  Contrapositive: If T is not a triangle then T is a polygon with more than three sides (T)    Note that the if-part of this statement is a compound, so we have to be careful negating it. If we let A = \"have a ones digit of 2\" and B = \"have a ones digit of 4\", we can either say \"has a ones digit other than 2 or 4\" [not (A or B)] or we can say \"does not have a ones digit of 2 and does not have a ones digit of 4\" [(not A) and (not B)]. We will use the first, but the second is equally correct.    Original: If L is a whole number with a ones-digit of 2 or 4, then L is even. (T)    Converse: If L is an even whole number then its ones-digit is 2 or 4 (F; counterexample 16)    Inverse: If L is a whole number with a ones-digit other than 2 or 4 then it is odd. (F; counterexample 16)    Contrapositive: If L is an odd whole number, then its ones digit is something other than 2 or 4. (T)     "
+  "body": "  Write the converse, inverse, and contrapositive of the following statements. Determine the truth value of each conditional statement:    If T is a polygon with three sides, then T is a triangle (domain: polygona).    If L is a whole number with a ones-digit of 2 or 4, then L is even (domain: whole numbers).      Original: If T is a polygon with three sides, then T is a triangle. (T)  Converse: If T is a triangle then it is a polygon with three sides (T)  Inverse: If T is a polygon with more than three sides then T is not a triangle (T)  Contrapositive: If T is not a triangle then T is a polygon with more than three sides (T)    Note that the if-part of this statement is a compound, so we have to be careful negating it. If we let A = \"have a ones digit of 2\" and B = \"have a ones digit of 4\", we can either say \"has a ones digit other than 2 or 4\" [not (A or B)] or we can say \"does not have a ones digit of 2 and does not have a ones digit of 4\" [(not A) and (not B)]. We will use the first, but the second is equally correct.    Original: If L is a whole number with a ones-digit of 2 or 4, then L is even. (T)    Converse: If L is an even whole number then its ones-digit is 2 or 4 (F; counterexample 16)    Inverse: If L is a whole number with a ones-digit other than 2 or 4 then it is odd. (F; counterexample 16)    Contrapositive: If L is an odd whole number, then its ones digit is something other than 2 or 4. (T)     "
 },
 {
-  "id": "subsec-BiconditionalSentences-4",
+  "id": "subsec-BiconditionalSentences-6",
   "level": "2",
-  "url": "sec-ConditionalStatements.html#subsec-BiconditionalSentences-4",
+  "url": "sec-ConditionalStatements.html#subsec-BiconditionalSentences-6",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
   "body": "subset "
 },
 {
-  "id": "subsec-BiconditionalSentences-5",
+  "id": "subsec-BiconditionalSentences-9",
   "level": "2",
-  "url": "sec-ConditionalStatements.html#subsec-BiconditionalSentences-5",
+  "url": "sec-ConditionalStatements.html#subsec-BiconditionalSentences-9",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
   "body": "biconditional statements "
 },
 {
-  "id": "subsec-BiconditionalSentences-9",
+  "id": "subsec-BiconditionalSentences-13",
   "level": "2",
-  "url": "sec-ConditionalStatements.html#subsec-BiconditionalSentences-9",
+  "url": "sec-ConditionalStatements.html#subsec-BiconditionalSentences-13",
   "type": "Checkpoint",
   "number": "1.2.15",
   "title": "",
-  "body": " Which of the following statements can be expressed as true biconditional statements? If so, reword the conditional as a biconditional, and if not, give a counterexample to show why not.    If is an even whole number then is also an even whole number.    (Let be integers). If both and are positive, then is positive.     This can be a true biconditional statement. We can say: a whole number is even if and only if is even.    This can not be a true biconditional statement. The converse \"if is positive then and are positive\" has counterexamples. One is when and .   "
+  "body": "  Which of the following statements can be expressed as true biconditional statements? If so, reword the conditional as a biconditional, and if not, give a counterexample to show why not.    If is an even whole number then is also an even whole number.    (Let be integers). If both and are positive, then is positive.      This can be a true biconditional statement. We can say: a whole number is even if and only if is even.    This can not be a true biconditional statement. The converse \"if is positive then and are positive\" has counterexamples. One is when and .   "
 },
 {
-  "id": "subsec-BiconditionalSentences-11",
+  "id": "subsec-BiconditionalSentences-15",
   "level": "2",
-  "url": "sec-ConditionalStatements.html#subsec-BiconditionalSentences-11",
+  "url": "sec-ConditionalStatements.html#subsec-BiconditionalSentences-15",
   "type": "Example",
   "number": "1.2.16",
   "title": "",
-  "body": " Prove \" a whole number is even if and only if is even.\"   Let's do \"if is even then is even\" first. Then we'll find that it's easier to prove the inverse statement \"if is odd then is odd\" than the converse.    Let be even. Then for some whole number . We want to show that which would show that it is always even when is even. Consider Since is a whole number, we have written as an even whole number.    Let be odd. Then for some whole number . We want to show that which would show that it is always odd when is odd. Consider Since is a whole number, we have written as an odd whole number.    Since we showed that both the original statement and its inverse are true, we have shown the biconditional statement is true.   "
+  "body": "  Prove \" a whole number is even if and only if is even.\"    Let's do \"if is even then is even\" first. Then we'll find that it's easier to prove the inverse statement \"if is odd then is odd\" than the converse.    Let be even. Then for some whole number . We want to show that which would show that it is always even when is even. Consider Since is a whole number, we have written as an even whole number.    Let be odd. Then for some whole number . We want to show that which would show that it is always odd when is odd. Consider Since is a whole number, we have written as an odd whole number.    Since we showed that both the original statement and its inverse are true, we have shown the biconditional statement is true.   "
 },
 {
   "id": "sec-Sets",
@@ -475,7 +538,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "1.3",
   "title": "Sets",
-  "body": " Sets   Sets   This section introduces foundational set theory and its connection to logical reasoning.    Define sets and elements; interpret and use symbols such as , , , , and ; understand that sets ignore order and repetition  Represent sets using list, verbal, and set-builder notation, with appropriate domain restrictions and logical conditions  Determine subset and equality relationships between sets; use quantified definitions and their negations to construct or disprove subset claims  Perform basic set operations (union, intersection, difference, complement) and relate them to logical operations (and, or, not) with respect to a specified universe  Recognize and use standard number sets ( , , , ) and describe inclusion relationships among them    By the end of this section, you will be able to describe, manipulate, and reason about sets and their relationships using formal notation.     Intro To Sets  We often talk about collections of objects, like whole numbers, or integers, or polygons, or triangles. So far, we've dealt with these just with words but it was pretty repetitive and clumsy. It would be nice (and it is important!) if we had some rules for talking about collections of objects.  In this section, we introduce our language for collections of objects and their members. We also look at how to combine collections and the relationship between our language for collections and logic.     A set is a collection of objects, called elements , with some rules attached:   Elements do not occur more than once in a set; that is, repetition of an element in a set does not create another \"copy\" of it.    The order in which the elements are listed does not matter.        Often, sets are written with capital letters, like , and so on, and elements of these sets are written with lower case letters, like , and so on. If an object is an element of a set we write . If is not an element of , we write .  There are a few different ways of telling people what elements are in a set. We can:   List the elements; e.g.     Describe the elements in words; e.g.     Describe the elements using mathematical notation; e.g.    We call the final method set builder notation and read the \" \" symbol as the phrase \"such that\". So, in words, we would read this set builder notation as \"whole numbers such that is between 1 and 5, inclusive\", or some other phrase with an equivalent meaning (for example, greater than or equal to 1 and less than or equal to 5).  List all of the elements of these sets, which are initially given in a text description or in set builder notation:                         . Note that 11 is not included as 11 is not less than 11.    It's probably easiest to check this by trial and error. The smallest value of that satisfies this condition is (as but ). And the largest value that satisfies this condition is as but . So .    You might have to know a bit of hockey to know this, but you can look this up in a table on, say, Wikipedia. Thus     There are *no* prime numbers besides 2 that have an even square, as for any odd number is also odd. So     Remember that sets do not have an order to their elements. It's simply a list of what the set contains. A good analogy for a set is a bag containing the elements in your set:    Bag analogy of a set    Note that in the previous exercise, we came across the set with no elements. We call this the empty set and write it as or with   It's very useful to be able to talk about sets contained in other sets. We call these subsets. More generally, let A and B be two sets. If all elements of B are also elements of A, then we say B is a subset of A, and we write    Notice that the definition of a subset contains a quantifier. Use the idea of negation of quantifiers to determine when B is not a subset of A, written .   Remember, to negate a quantifier, we change the quantifier type, and negate the open sentence. So means \"There is an element in B that is not in A.\" In the language of counterexamples, this says that there is a counterexample to the definition of subsets.    You can view the idea of a subset using Venn diagrams. In the diagram below, B is a subset of A:    Subset Venn diagram    Let's look at a few examples of subsets to help us understand how the concept works:   Let's define the following sets:                        Let's check if . If we find one element that is in B but not in A, then Note that but . We've found a counterexample to the definition of a subset, thus   Is ? We can see that all of the elements of C, that is 1,2,4, and 6, are also elements of A. Thus   Is ? Yes! This is \"vacuously true\" as there is no counterexample to the definition of subset. Alternatively you can view it the following way: The statement is not true, as there is no element of D that is not an element of A. So if is false, it must be that its negation is true.  Is ? Of course! Every element of A is also an element of A (obviously!).   Another concept that is important to us is the number of elements in a set A, which we call the cardinality of A. We write this .  Let's let A,B,C, and D be the sets above. Also let Then .   Notes for Additional Understanding  There's no limit to the types of objects sets can contain, and can even contain other sets. There is a lot more to be said about sets (there is an entire branch of mathematics dedicated to studying them), but it's beyond the scope of this book.    Another important concept is when two sets have the same elements. We say that sets A and B are equal , and write if A and B have exactly the same elements. Alternatively, we can say that when and .   Let and . Since all prime numbers less than 10 are 2,3,5 and 7, we have that .   There are a few sets of numbers that we talk about quite a lot (you've probably noticed that so far). Since they are so commonly used, mathematicians have some notation for these, and we'll use this throughout the rest of the textbook to save time and space.    We let and call it the set of natural numbers , or counting numbers .    We let and call it the set of natural numbers with zero , or whole numbers .    We let and call it the set of integers . Note that some other textbooks might use the symbol instead, but is most common.    We let and call it the set of rational numbers . Note that this is saying that the set contains all fractions with integer numerators and denominators, but we cannot have a denominator of 0.    We let be the set of real numbers . This set includes numbers like and all others.    From the following diagram you can see that these sets are listed in a \"subset ordering\", that is .    Inclusion Diagram of Number Sets     Let A,B,C be sets that aren't the empty set (so ). Show that if and then .   Note that this is an if-then statement. So we need to show that it's never the case that the if-part is true and the then-part is false. But, in the definition of subsets we have additional if-then statements as well, so we have to be careful with these \"nested\" conditional statements.  Let's assume the if-part is true: that and . So this means that if then (since A is a subset of B) and if then (since B is a subset of C).  We need to show that the then-part is true; that A is a subset of C, so if then .  So now, using the if-part assumption, let's show that the then-part is true. Let . By our assumption that we know . Now, by the second part of our assumption, that we know that .  Since we started with an element of A and showed that it must be an element of C, we have shown the then-part; that , and this means we've proved that the if-then statement is always true.  Note that you can see this visually using the following Venn diagram:    Inclusion diagram for A, B, and C above      Looking at the Venn diagram for subsets, you may have realized that it's the same as the diagram for conditional statements, which is very related to the universal quantifiers. In fact, they are very related concepts, and we can view the same Venn diagram with these three lenses.  For example, we can phrase the same idea in three ways:   All cats are mammals  If something is a cat, then it is a mammal.  Cats are a subset of mammals.     Let's label the same Venn diagram using the three viewpoints:  INSERT VENN DIAGRAM    Combining Sets  An important thing we wish to do is to be able to talk about set operations. These are very related to logical operations from the previous section.  Sometimes we like to keep track of when objects (like numbers) satisfy all conditions, and other times we like when they satisfy at least one. And another thing we like to talk about is when objects satisfy one condition, but not another. Let's introduce some notation for this:   PUT EXAMPLE HERE THAT SHOWS WHY THESE ARE IMPORTANT     Let A and B be two sets. Then the union of A and B, written is the set of all elements that are either in A or B (or both). In set notation we write       Let A and B be two sets. Then the intersection of A and B, written is the set of all elements that are in both A and B. In set notation we write and       Let A and B be two sets. Then the difference of A and B, written is the set of all elements that are in A but not in B. In set notation we write and     Finally, we like to talk about *all* objects that do not satisfy a rule. However, we have to be careful that we limit the objects just to those that we're interested in talking about.    We call the set of all possible objects we wish to consider the universe , and usually denote this set by the letter .      Let A be a set. We say the set complement , written , is the set of all elements in the universe not in A. In set notation,      Suppose we were only interested in the counting numbers up to 10. Let's define the universe and the following sets:              Then   Here are some Venn diagrams showing the sets above:    Venn Diagram for sets above      Let the universe and define the following sets:     For each set:   Describe the set in words    Give an example of an element contained in the set    Give an example of an element not contained in the set (but still in the universe!)                                  Since elements in an intersection need to satisfy being a member of *both* A and B, we have that .  A possible example of an element in this set is a triangle with one angle of 100 degrees:  An obtuse triangle  A possible example of an element not in this set is a square:  A square      Since elements in a union need to satisfy being a member of *either* A or C (or both), we have that . However, triangles are polygons of at most 5 sides (they have three). Thus we have that and thus we can express and note .    Venn diagram of polygons of at most 5 sides and triangles    An example of an element of the set is the square:  Picture of a square  and a non-example would be a hexagon since it has more than 5 sides:  Picture of a hexagon      Since elements in complement are all elements not in the original set, we have that . In a future Geometry chapter we will show that this set will only contain certain triangles and quadrilaterals (polygons with 4 sides).  An example of an element in the set is a square, since it has all angles of measure exactly 90 degrees (and not larger):  Picture of a square  A non-example is a triangle with one angle with measure 100 degrees:  Picture of an obtuse triangle      Since elements in the set difference need to satisfy being a member of C but not B, we have that . Again, in a future chapter we will show that   Note that the examples and non-examples from the previous part work for this set as well.    Elements in the set difference need to satisfy being a member of A but not A. However there are, of course, *no* elements that are both a member and not a member of a set. Thus, we have that .  Note that since the set is empty, no polygon is an example of an element in the set, and every polygon is a non-example.       "
+  "body": " Sets   Sets   This section introduces foundational set theory and its connection to logical reasoning.    Define sets and elements; interpret and use symbols such as , , , , and ; understand that sets ignore order and repetition  Represent sets using list, verbal, and set-builder notation, with appropriate domain restrictions and logical conditions  Determine subset and equality relationships between sets; use quantified definitions and their negations to construct or disprove subset claims  Perform basic set operations (union, intersection, difference, complement) and relate them to logical operations (and, or, not) with respect to a specified universe  Recognize and use standard number sets ( , , , ) and describe inclusion relationships among them    By the end of this section, you will be able to describe, manipulate, and reason about sets and their relationships using formal notation.     Intro To Sets  We often talk about collections of objects, like whole numbers, or integers, or polygons, or triangles. So far, we've dealt with these just with words but it was pretty repetitive and clumsy. It would be nice (and it is important!) if we had some rules for talking about collections of objects.  In this section, we introduce our language for collections of objects and their members. We also look at how to combine collections and the relationship between our language for collections and logic.    A set is a collection of objects, called elements , with some rules attached:   Elements do not occur more than once in a set; that is, repetition of an element in a set does not create another \"copy\" of it.    The order in which the elements are listed does not matter.       Often, sets are written with capital letters, like , and so on, and elements of these sets are written with lower case letters, like , and so on. If an object is an element of a set we write . If is not an element of , we write .  There are a few different ways of telling people what elements are in a set. We can:   List the elements; e.g.     Describe the elements in words; e.g.     Describe the elements using mathematical notation; e.g.    We call the final method set builder notation and read the \" \" symbol as the phrase \"such that\". So, in words, we would read this set builder notation as \"whole numbers such that is between 1 and 5, inclusive\", or some other phrase with an equivalent meaning (for example, greater than or equal to 1 and less than or equal to 5).    List all of the elements of these sets, which are initially given in a text description or in set builder notation:                           . Note that 11 is not included as 11 is not less than 11.    It's probably easiest to check this by trial and error. The smallest value of that satisfies this condition is (as but ). And the largest value that satisfies this condition is as but . So .    You might have to know a bit of hockey to know this, but you can look this up in a table on, say, Wikipedia. Thus     There are *no* prime numbers besides 2 that have an even square, as for any odd number is also odd. So     Remember that sets do not have an order to their elements. It's simply a list of what the set contains. A good analogy for a set is a bag containing the elements in your set:   Bag analogy of a set   Note that in the previous exercise, we came across the set with no elements. We call this the empty set and write it as or with   It's very useful to be able to talk about sets contained in other sets. We call these subsets. More generally, let A and B be two sets. If all elements of B are also elements of A, then we say B is a subset of A, and we write     Notice that the definition of a subset contains a quantifier. Use the idea of negation of quantifiers to determine when B is not a subset of A, written .    Remember, to negate a quantifier, we change the quantifier type, and negate the open sentence. So means \"There is an element in B that is not in A.\" In the language of counterexamples, this says that there is a counterexample to the definition of subsets.    You can view the idea of a subset using Venn diagrams. In the diagram below, B is a subset of A:   Subset Venn diagram   Let's look at a few examples of subsets to help us understand how the concept works:   Let's define the following sets:                        Let's check if . If we find one element that is in B but not in A, then Note that but . We've found a counterexample to the definition of a subset, thus   Is ? We can see that all of the elements of C, that is 1,2,4, and 6, are also elements of A. Thus   Is ? Yes! This is \"vacuously true\" as there is no counterexample to the definition of subset. Alternatively you can view it the following way: The statement is not true, as there is no element of D that is not an element of A. So if is false, it must be that its negation is true.  Is ? Of course! Every element of A is also an element of A (obviously!).   Another concept that is important to us is the number of elements in a set A, which we call the cardinality of A. We write this .   Let's let A,B,C, and D be the sets above. Also let Then .    Notes for Additional Understanding  There's no limit to the types of objects sets can contain, and can even contain other sets. There is a lot more to be said about sets (there is an entire branch of mathematics dedicated to studying them), but it's beyond the scope of this book.    Another important concept is when two sets have the same elements. We say that sets A and B are equal , and write if A and B have exactly the same elements. Alternatively, we can say that when and .   Let and . Since all prime numbers less than 10 are 2,3,5 and 7, we have that .   There are a few sets of numbers that we talk about quite a lot (you've probably noticed that so far). Since they are so commonly used, mathematicians have some notation for these, and we'll use this throughout the rest of the textbook to save time and space.    We let and call it the set of natural numbers , or counting numbers .    We let and call it the set of natural numbers with zero , or whole numbers .    We let and call it the set of integers . Note that some other textbooks might use the symbol instead, but is most common.    We let and call it the set of rational numbers . Note that this is saying that the set contains all fractions with integer numerators and denominators, but we cannot have a denominator of 0.    We let be the set of real numbers . This set includes numbers like and all others.    From the following diagram you can see that these sets are listed in a \"subset ordering\", that is .   Inclusion Diagram of Number Sets     Let A,B,C be sets that aren't the empty set (so ). Show that if and then .    Note that this is an if-then statement. So we need to show that it's never the case that the if-part is true and the then-part is false. But, in the definition of subsets we have additional if-then statements as well, so we have to be careful with these \"nested\" conditional statements.  Let's assume the if-part is true: that and . So this means that if then (since A is a subset of B) and if then (since B is a subset of C).  We need to show that the then-part is true; that A is a subset of C, so if then .  So now, using the if-part assumption, let's show that the then-part is true. Let . By our assumption that we know . Now, by the second part of our assumption, that we know that .  Since we started with an element of A and showed that it must be an element of C, we have shown the then-part; that , and this means we've proved that the if-then statement is always true.  Note that you can see this visually using the following Venn diagram:   Inclusion diagram for A, B, and C above     Looking at the Venn diagram for subsets, you may have realized that it's the same as the diagram for conditional statements, which is very related to the universal quantifiers. In fact, they are very related concepts, and we can view the same Venn diagram with these three lenses.  For example, we can phrase the same idea in three ways:   All cats are mammals  If something is a cat, then it is a mammal.  Cats are a subset of mammals.     Let's label the same Venn diagram using the three viewpoints:  INSERT VENN DIAGRAM    Combining Sets  An important thing we wish to do is to be able to talk about set operations. These are very related to logical operations from the previous section.  Sometimes we like to keep track of when objects (like numbers) satisfy all conditions, and other times we like when they satisfy at least one. And another thing we like to talk about is when objects satisfy one condition, but not another. Let's introduce some notation for this:   PUT EXAMPLE HERE THAT SHOWS WHY THESE ARE IMPORTANT     Let A and B be two sets. Then the union of A and B, written is the set of all elements that are either in A or B (or both). In set notation we write       Let A and B be two sets. Then the intersection of A and B, written is the set of all elements that are in both A and B. In set notation we write and       Let A and B be two sets. Then the difference of A and B, written is the set of all elements that are in A but not in B. In set notation we write and     Finally, we like to talk about *all* objects that do not satisfy a rule. However, we have to be careful that we limit the objects just to those that we're interested in talking about.    We call the set of all possible objects we wish to consider the universe , and usually denote this set by the letter .      Let A be a set. We say the set complement , written , is the set of all elements in the universe not in A. In set notation,      Suppose we were only interested in the counting numbers up to 10. Let's define the universe and the following sets:              Then   Here are some Venn diagrams showing the sets above:   Venn Diagram for sets above      Let the universe and define the following sets:     For each set:   Describe the set in words    Give an example of an element contained in the set    Give an example of an element not contained in the set (but still in the universe!)                                    Since elements in an intersection need to satisfy being a member of *both* A and B, we have that .  A possible example of an element in this set is a triangle with one angle of 100 degrees:   An obtuse triangle   A possible example of an element not in this set is a square:   A square     Since elements in a union need to satisfy being a member of *either* A or C (or both), we have that . However, triangles are polygons of at most 5 sides (they have three). Thus we have that and thus we can express and note .   Venn diagram of polygons of at most 5 sides and triangles   An example of an element of the set is the square:   Picture of a square   and a non-example would be a hexagon since it has more than 5 sides:   Picture of a hexagon     Since elements in complement are all elements not in the original set, we have that . In a future Geometry chapter we will show that this set will only contain certain triangles and quadrilaterals (polygons with 4 sides).  An example of an element in the set is a square, since it has all angles of measure exactly 90 degrees (and not larger):   Picture of a square   A non-example is a triangle with one angle with measure 100 degrees:   Picture of an obtuse triangle     Since elements in the set difference need to satisfy being a member of C but not B, we have that . Again, in a future chapter we will show that   Note that the examples and non-examples from the previous part work for this set as well.    Elements in the set difference need to satisfy being a member of A but not A. However there are, of course, *no* elements that are both a member and not a member of a set. Thus, we have that .  Note that since the set is empty, no polygon is an example of an element in the set, and every polygon is a non-example.      "
 },
 {
   "id": "objectives-Sets",
@@ -487,13 +550,13 @@ var ptx_lunr_docs = [
   "body": " Sets   This section introduces foundational set theory and its connection to logical reasoning.    Define sets and elements; interpret and use symbols such as , , , , and ; understand that sets ignore order and repetition  Represent sets using list, verbal, and set-builder notation, with appropriate domain restrictions and logical conditions  Determine subset and equality relationships between sets; use quantified definitions and their negations to construct or disprove subset claims  Perform basic set operations (union, intersection, difference, complement) and relate them to logical operations (and, or, not) with respect to a specified universe  Recognize and use standard number sets ( , , , ) and describe inclusion relationships among them    By the end of this section, you will be able to describe, manipulate, and reason about sets and their relationships using formal notation.   "
 },
 {
-  "id": "subsec-IntroToSets-4",
+  "id": "def-Set",
   "level": "2",
-  "url": "sec-Sets.html#subsec-IntroToSets-4",
-  "type": "Paragraph (with a defined term)",
-  "number": "",
+  "url": "sec-Sets.html#def-Set",
+  "type": "Definition",
+  "number": "1.3.1",
   "title": "",
-  "body": "set elements "
+  "body": "  A set is a collection of objects, called elements , with some rules attached:   Elements do not occur more than once in a set; that is, repetition of an element in a set does not create another \"copy\" of it.    The order in which the elements are listed does not matter.      "
 },
 {
   "id": "subsec-IntroToSets-6",
@@ -511,7 +574,7 @@ var ptx_lunr_docs = [
   "type": "Checkpoint",
   "number": "1.3.2",
   "title": "",
-  "body": "List all of the elements of these sets, which are initially given in a text description or in set builder notation:                         . Note that 11 is not included as 11 is not less than 11.    It's probably easiest to check this by trial and error. The smallest value of that satisfies this condition is (as but ). And the largest value that satisfies this condition is as but . So .    You might have to know a bit of hockey to know this, but you can look this up in a table on, say, Wikipedia. Thus     There are *no* prime numbers besides 2 that have an even square, as for any odd number is also odd. So    "
+  "body": "  List all of the elements of these sets, which are initially given in a text description or in set builder notation:                           . Note that 11 is not included as 11 is not less than 11.    It's probably easiest to check this by trial and error. The smallest value of that satisfies this condition is (as but ). And the largest value that satisfies this condition is as but . So .    You might have to know a bit of hockey to know this, but you can look this up in a table on, say, Wikipedia. Thus     There are *no* prime numbers besides 2 that have an even square, as for any odd number is also odd. So    "
 },
 {
   "id": "subsec-IntroToSets-10",
@@ -529,7 +592,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "1.3.3",
   "title": "",
-  "body": " Notice that the definition of a subset contains a quantifier. Use the idea of negation of quantifiers to determine when B is not a subset of A, written .   Remember, to negate a quantifier, we change the quantifier type, and negate the open sentence. So means \"There is an element in B that is not in A.\" In the language of counterexamples, this says that there is a counterexample to the definition of subsets.   "
+  "body": "  Notice that the definition of a subset contains a quantifier. Use the idea of negation of quantifiers to determine when B is not a subset of A, written .    Remember, to negate a quantifier, we change the quantifier type, and negate the open sentence. So means \"There is an element in B that is not in A.\" In the language of counterexamples, this says that there is a counterexample to the definition of subsets.   "
 },
 {
   "id": "subsec-IntroToSets-16",
@@ -556,7 +619,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "1.3.5",
   "title": "",
-  "body": "Let's let A,B,C, and D be the sets above. Also let Then . "
+  "body": " Let's let A,B,C, and D be the sets above. Also let Then .  "
 },
 {
   "id": "subsec-IntroToSets-20",
@@ -577,49 +640,13 @@ var ptx_lunr_docs = [
   "body": " Let and . Since all prime numbers less than 10 are 2,3,5 and 7, we have that .  "
 },
 {
-  "id": "subsec-IntroToSets-23-1-1",
+  "id": "subsec-IntroToSets-23",
   "level": "2",
-  "url": "sec-Sets.html#subsec-IntroToSets-23-1-1",
+  "url": "sec-Sets.html#subsec-IntroToSets-23",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
-  "body": "natural numbers counting numbers "
-},
-{
-  "id": "subsec-IntroToSets-23-2-1",
-  "level": "2",
-  "url": "sec-Sets.html#subsec-IntroToSets-23-2-1",
-  "type": "Paragraph (with a defined term)",
-  "number": "",
-  "title": "",
-  "body": "natural numbers with zero whole numbers "
-},
-{
-  "id": "subsec-IntroToSets-23-3-1",
-  "level": "2",
-  "url": "sec-Sets.html#subsec-IntroToSets-23-3-1",
-  "type": "Paragraph (with a defined term)",
-  "number": "",
-  "title": "",
-  "body": "integers "
-},
-{
-  "id": "subsec-IntroToSets-23-4-1",
-  "level": "2",
-  "url": "sec-Sets.html#subsec-IntroToSets-23-4-1",
-  "type": "Paragraph (with a defined term)",
-  "number": "",
-  "title": "",
-  "body": "rational numbers "
-},
-{
-  "id": "subsec-IntroToSets-23-5-1",
-  "level": "2",
-  "url": "sec-Sets.html#subsec-IntroToSets-23-5-1",
-  "type": "Paragraph (with a defined term)",
-  "number": "",
-  "title": "",
-  "body": "real numbers "
+  "body": "natural numbers counting numbers natural numbers with zero whole numbers integers rational numbers real numbers "
 },
 {
   "id": "subsec-IntroToSets-26",
@@ -628,7 +655,7 @@ var ptx_lunr_docs = [
   "type": "Checkpoint",
   "number": "1.3.7",
   "title": "",
-  "body": " Let A,B,C be sets that aren't the empty set (so ). Show that if and then .   Note that this is an if-then statement. So we need to show that it's never the case that the if-part is true and the then-part is false. But, in the definition of subsets we have additional if-then statements as well, so we have to be careful with these \"nested\" conditional statements.  Let's assume the if-part is true: that and . So this means that if then (since A is a subset of B) and if then (since B is a subset of C).  We need to show that the then-part is true; that A is a subset of C, so if then .  So now, using the if-part assumption, let's show that the then-part is true. Let . By our assumption that we know . Now, by the second part of our assumption, that we know that .  Since we started with an element of A and showed that it must be an element of C, we have shown the then-part; that , and this means we've proved that the if-then statement is always true.  Note that you can see this visually using the following Venn diagram:    Inclusion diagram for A, B, and C above     "
+  "body": "  Let A,B,C be sets that aren't the empty set (so ). Show that if and then .    Note that this is an if-then statement. So we need to show that it's never the case that the if-part is true and the then-part is false. But, in the definition of subsets we have additional if-then statements as well, so we have to be careful with these \"nested\" conditional statements.  Let's assume the if-part is true: that and . So this means that if then (since A is a subset of B) and if then (since B is a subset of C).  We need to show that the then-part is true; that A is a subset of C, so if then .  So now, using the if-part assumption, let's show that the then-part is true. Let . By our assumption that we know . Now, by the second part of our assumption, that we know that .  Since we started with an element of A and showed that it must be an element of C, we have shown the then-part; that , and this means we've proved that the if-then statement is always true.  Note that you can see this visually using the following Venn diagram:   Inclusion diagram for A, B, and C above    "
 },
 {
   "id": "subsec-CombiningSets-4",
@@ -691,7 +718,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "1.3.14",
   "title": "",
-  "body": " Suppose we were only interested in the counting numbers up to 10. Let's define the universe and the following sets:              Then   Here are some Venn diagrams showing the sets above:    Venn Diagram for sets above    "
+  "body": " Suppose we were only interested in the counting numbers up to 10. Let's define the universe and the following sets:              Then   Here are some Venn diagrams showing the sets above:   Venn Diagram for sets above   "
 },
 {
   "id": "subsec-CombiningSets-12",
@@ -700,304 +727,304 @@ var ptx_lunr_docs = [
   "type": "Checkpoint",
   "number": "1.3.15",
   "title": "",
-  "body": " Let the universe and define the following sets:     For each set:   Describe the set in words    Give an example of an element contained in the set    Give an example of an element not contained in the set (but still in the universe!)                                  Since elements in an intersection need to satisfy being a member of *both* A and B, we have that .  A possible example of an element in this set is a triangle with one angle of 100 degrees:  An obtuse triangle  A possible example of an element not in this set is a square:  A square      Since elements in a union need to satisfy being a member of *either* A or C (or both), we have that . However, triangles are polygons of at most 5 sides (they have three). Thus we have that and thus we can express and note .    Venn diagram of polygons of at most 5 sides and triangles    An example of an element of the set is the square:  Picture of a square  and a non-example would be a hexagon since it has more than 5 sides:  Picture of a hexagon      Since elements in complement are all elements not in the original set, we have that . In a future Geometry chapter we will show that this set will only contain certain triangles and quadrilaterals (polygons with 4 sides).  An example of an element in the set is a square, since it has all angles of measure exactly 90 degrees (and not larger):  Picture of a square  A non-example is a triangle with one angle with measure 100 degrees:  Picture of an obtuse triangle      Since elements in the set difference need to satisfy being a member of C but not B, we have that . Again, in a future chapter we will show that   Note that the examples and non-examples from the previous part work for this set as well.    Elements in the set difference need to satisfy being a member of A but not A. However there are, of course, *no* elements that are both a member and not a member of a set. Thus, we have that .  Note that since the set is empty, no polygon is an example of an element in the set, and every polygon is a non-example.    "
+  "body": "  Let the universe and define the following sets:     For each set:   Describe the set in words    Give an example of an element contained in the set    Give an example of an element not contained in the set (but still in the universe!)                                    Since elements in an intersection need to satisfy being a member of *both* A and B, we have that .  A possible example of an element in this set is a triangle with one angle of 100 degrees:   An obtuse triangle   A possible example of an element not in this set is a square:   A square     Since elements in a union need to satisfy being a member of *either* A or C (or both), we have that . However, triangles are polygons of at most 5 sides (they have three). Thus we have that and thus we can express and note .   Venn diagram of polygons of at most 5 sides and triangles   An example of an element of the set is the square:   Picture of a square   and a non-example would be a hexagon since it has more than 5 sides:   Picture of a hexagon     Since elements in complement are all elements not in the original set, we have that . In a future Geometry chapter we will show that this set will only contain certain triangles and quadrilaterals (polygons with 4 sides).  An example of an element in the set is a square, since it has all angles of measure exactly 90 degrees (and not larger):   Picture of a square   A non-example is a triangle with one angle with measure 100 degrees:   Picture of an obtuse triangle     Since elements in the set difference need to satisfy being a member of C but not B, we have that . Again, in a future chapter we will show that   Note that the examples and non-examples from the previous part work for this set as well.    Elements in the set difference need to satisfy being a member of A but not A. However there are, of course, *no* elements that are both a member and not a member of a set. Thus, we have that .  Note that since the set is empty, no polygon is an example of an element in the set, and every polygon is a non-example.   "
 },
 {
   "id": "test-5",
   "level": "1",
   "url": "test-5.html",
-  "type": "Section",
+  "type": "Exercises",
   "number": "1.4",
   "title": "Supplemental Exercises",
-  "body": " Supplemental Exercises   Logic Questions     Which of the following are statements?   It rained yesterday in Nova Scotia.  All cars have engines.  Did you see the game last night?  All dogs go to Heaven.  This statement is false.  Come visit sometime.       Joe says \"Dolphins are mammals or live primarily underwater.\" Is his statement true?      Given each truth table below, provide a statement it represents (that is, define P and Q and determine the relationship between them).     P Q  T T T  F T F  T F F  F F F      P Q  T T T  F T T  T F T  F F F      P Q  T T F  F T F  T F F  F F T      P Q  T T T  F T T  T F T  F F T         Which of the following are open sentences? For each open sentence, identify its domain.    Dog is a mastiff.  Vitamin C helps prevent scurvy.  The statement is both true and false.  Some countries have kings.  No one lives in a house.       For each open sentence in the previous question, give a value of the variable that makes the statement true.      Layla says \"Statement is false.\" How does the truth value of this open sentence depend on the truth value of the variable ?      Draw a truth table for each of the following.   The cow is awake and the pig is asleep.  Stores accept cash or credit as payment.  Education prepares you for a career or is a poor way to spend your time.  Anna and Jordan are not happy.       Write a negation of each of the following.   Gravity is not a force.  City has a population of at least 10 million.  Harold ate a burger and fries for lunch.  There is at least one penguin that has never seen Antarctica.  Everyone on campus is a student or a staff-member.  No beverage is hot and sweet.       For each of the following statements, give a logically equivalent statement with the same domain.   Peter is not unhappy.  Not all books are informative or interesting.  All sculptures are not made of marble.  No film has sound.   Some buses have 4 tires.       Draw (and label) a Venn diagram to illustrate each of the following quantified statements.   All parrots are birds.  Some widgets are gizmos.  No mountains are volcanoes.  Songs are not all classical.  At least one article has no sources.  Not all athletes have strict diets and exercise every day.  Some vegans eat honey, but no vegans eat chicken.  All mammals breathe oxygen, but not all oxygen-breathers are mammals.       Please note: a compound statement made up of three statements (P, Q, R) has a truth table of the following form:   P Q R  T T T  F T T  T F T  F F T  T T F  F T F  T F F  F F F    How many rows would be required to construct a truth table for \"(P and Q) or (R or S)\"?  Construct a truth table for \"(P or Q) and R.\"  Is \"(P or R) and Q\" logically equivalent to \"(P or Q) and R\"? Why or why not?        Conditional Questions     Which of the following are conditional statements?   When it rains, it pours.  If you have any snacks left over, can I have them?  If the stock market crashes, the economy will enter a recession.  is even if and are both multiples of 3.  Let someone else hold your phone if you're scared of dropping it.  If you want to cross the street, then make sure to look both ways for traffic first.       Is the following a valid direct proof of “if is even then is even”? How do you know?  Assume . Then, . Since 2 and 8 are even, we have shown “if is even then is even” to be true.      For each of the following conditional statements, write a contrapositive.   If the Blue Jays win the World Series, I will eat my hat.  Sharks die if they stop moving.  When the weather is cold, the roads are slippery.  If is odd, then it can be written as the sum of an even number and an odd number.       For each of the following conditional statements, determine its truth value. If it is false, make it true by limiting its domain.   If is prime, then is odd.  If is a polygon, then the sum of its interior angles is at least .  If person speaks both official languages of Canada, then they are bilingual.       Prove that if are all odd, then their sum or their product is odd.      Which of the following are biconditional statements?   If the sky is clear at night, you can see the stars.  You will excel academically if and only if you study diligently.  is even exactly when is an integer.  If is an integer, then is as well.  If an animal is a bird then it has feathers, and if an animal has feathers then it is a bird.        Set Theory Questions     For each of the following sets, state a possible universe.   {a, b, c, d, e, f}   {Cats, dogs, parrots, goldfish, snakes}   {I want to go to the park.}       Rewrite each of the following sets by listing their members.   {All egg-laying mammals}  {All Canadian provinces}   {All prime numbers between 10 and 30}   {Canadian NHL teams}       Using the following sets, write the resulting set of each of the set operations below:                Create a set with cardinality 20 in the universe .      Within the universe , find .      Prove that for any two sets , is a subset of both and . Is the same true of ? If so, prove it. If not, provide a counterexample.      In the universe of integers, if , then for each of the following values of , find if possible.    …  …  …       What is the cardinality of each of the following sets?               Explanatory and Critical Thinking Questions      A student says: “The sentence ‘This statement is false’ must be false, because it says so.” Do you agree? Explain what makes this sentence different from other statements in logic.      Another student argues: “Questions and commands are not statements, because they don’t have truth values. But they are still useful in logic because we can always assign them ‘true’ or ‘false.’” Identify the flaw in this reasoning.       A student claims: “The contrapositive of ‘If a shape is a square, then it has four sides’ is ‘If a shape is not a square, then it does not have four sides.’” Is this correct? If not, explain why and give the correct contrapositive.      Consider the statement: “If n is even, then n² is divisible by 4.” A student says: “This is true because 2² = 4 and 4 is divisible by 4.” Critique the student’s reasoning. What mistake are they making, and how should the statement be proved?       A student writes: “The set {1, 2, 2, 3} has four elements.” Explain why this is incorrect, and clarify how sets treat repeated elements.      Another student argues: “The empty set must contain something — otherwise, how would we know it exists?” Do you agree or disagree? Explain carefully.      Suppose a student claims: “Since A ∩ B is always a subset of A and B, then A ∪ B must always be a subset of both as well.” Explain why this reasoning is flawed, and give a counterexample.      "
+  "body": " Supplemental Exercises   Logic Questions    Which of the following are statements?   It rained yesterday in Nova Scotia.  All cars have engines.  Did you see the game last night?  All dogs go to Heaven.  This statement is false.  Come visit sometime.       Joe says \"Dolphins are mammals or live primarily underwater.\" Is his statement true?      Given each truth table below, provide a statement it represents (that is, define P and Q and determine the relationship between them).     P Q  T T T  F T F  T F F  F F F      P Q  T T T  F T T  T F T  F F F      P Q  T T F  F T F  T F F  F F T      P Q  T T T  F T T  T F T  F F T         Which of the following are open sentences? For each open sentence, identify its domain.    Dog is a mastiff.  Vitamin C helps prevent scurvy.  The statement is both true and false.  Some countries have kings.  No one lives in a house.       For each open sentence in the previous question, give a value of the variable that makes the statement true.      Layla says \"Statement is false.\" How does the truth value of this open sentence depend on the truth value of the variable ?      Draw a truth table for each of the following.   The cow is awake and the pig is asleep.  Stores accept cash or credit as payment.  Education prepares you for a career or is a poor way to spend your time.  Anna and Jordan are not happy.       Write a negation of each of the following.   Gravity is not a force.  City has a population of at least 10 million.  Harold ate a burger and fries for lunch.  There is at least one penguin that has never seen Antarctica.  Everyone on campus is a student or a staff-member.  No beverage is hot and sweet.       For each of the following statements, give a logically equivalent statement with the same domain.   Peter is not unhappy.  Not all books are informative or interesting.  All sculptures are not made of marble.  No film has sound.   Some buses have 4 tires.       Draw (and label) a Venn diagram to illustrate each of the following quantified statements.   All parrots are birds.  Some widgets are gizmos.  No mountains are volcanoes.  Songs are not all classical.  At least one article has no sources.  Not all athletes have strict diets and exercise every day.  Some vegans eat honey, but no vegans eat chicken.  All mammals breathe oxygen, but not all oxygen-breathers are mammals.       Please note: a compound statement made up of three statements (P, Q, R) has a truth table of the following form:   P Q R  T T T  F T T  T F T  F F T  T T F  F T F  T F F  F F F    How many rows would be required to construct a truth table for \"(P and Q) or (R or S)\"?  Construct a truth table for \"(P or Q) and R.\"  Is \"(P or R) and Q\" logically equivalent to \"(P or Q) and R\"? Why or why not?       Conditional Questions    Which of the following are conditional statements?   When it rains, it pours.  If you have any snacks left over, can I have them?  If the stock market crashes, the economy will enter a recession.  is even if and are both multiples of 3.  Let someone else hold your phone if you're scared of dropping it.  If you want to cross the street, then make sure to look both ways for traffic first.       Is the following a valid direct proof of if is even then is even ? How do you know?  Assume .  Then, .  Since 2 and 8 are even, we have shown if is even then is even to be true.      For each of the following conditional statements, write a contrapositive.   If the Blue Jays win the World Series, I will eat my hat.  Sharks die if they stop moving.  When the weather is cold, the roads are slippery.  If is odd, then it can be written as the sum of an even number and an odd number.       For each of the following conditional statements, determine its truth value. If it is false, make it true by limiting its domain.   If is prime, then is odd.  If is a polygon, then the sum of its interior angles is at least .  If person speaks both official languages of Canada, then they are bilingual.       Prove that if are all odd, then their sum or their product is odd.      Which of the following are biconditional statements?   If the sky is clear at night, you can see the stars.  You will excel academically if and only if you study diligently.  is even exactly when is an integer.  If is an integer, then is as well.  If an animal is a bird then it has feathers, and if an animal has feathers then it is a bird.       Set Theory Questions    For each of the following sets, state a possible universe.   {a, b, c, d, e, f}   {Cats, dogs, parrots, goldfish, snakes}   {I want to go to the park.}       Rewrite each of the following sets by listing their members.   {All egg-laying mammals}  {All Canadian provinces}   {All prime numbers between 10 and 30}   {Canadian NHL teams}       Using the following sets, write the resulting set of each of the set operations below:                Create a set with cardinality 20 in the universe .      Within the universe , find .      Prove that for any two sets , is a subset of both and . Is the same true of ? If so, prove it. If not, provide a counterexample.      In the universe of integers, if , then for each of the following values of , find one possible set , if such a set exists.    …  …  …       What is the cardinality of each of the following sets?              Explanatory and Critical Thinking Questions     A student says: The sentence This statement is false must be false, because it says so. Do you agree? Explain what makes this sentence different from other statements in logic.      Another student argues: Questions and commands are not statements, because they don't have truth values. But they are still useful in logic because we can always assign them true or false. Identify the flaw in this reasoning.       A student claims: The contrapositive of If a shape is a square, then it has four sides is If a shape is not a square, then it does not have four sides. Is this correct? If not, explain why and give the correct contrapositive.      Consider the statement: If is even, then is divisible by 4. A student says: This is true because and 4 is divisible by 4. Critique the student's reasoning. What mistake are they making, and how should the statement be proved?       A student writes: The set {1, 2, 2, 3} has four elements. Explain why this is incorrect, and clarify how sets treat repeated elements.      Another student argues: The empty set must contain something otherwise, how would we know it exists? Do you agree or disagree? Explain carefully.      Suppose a student claims: Since is always a subset of and , then must always be a subset of both as well. Explain why this reasoning is flawed, and give a counterexample.     "
 },
 {
-  "id": "logic-problems-2-1",
+  "id": "logic-problems-2",
   "level": "2",
-  "url": "test-5.html#logic-problems-2-1",
+  "url": "test-5.html#logic-problems-2",
   "type": "Exercise",
-  "number": "1.4.1.1",
+  "number": "1.4.1",
   "title": "",
   "body": "  Which of the following are statements?   It rained yesterday in Nova Scotia.  All cars have engines.  Did you see the game last night?  All dogs go to Heaven.  This statement is false.  Come visit sometime.    "
 },
 {
-  "id": "logic-problems-2-2",
+  "id": "logic-problems-3",
   "level": "2",
-  "url": "test-5.html#logic-problems-2-2",
+  "url": "test-5.html#logic-problems-3",
   "type": "Exercise",
-  "number": "1.4.1.2",
+  "number": "1.4.2",
   "title": "",
   "body": "  Joe says \"Dolphins are mammals or live primarily underwater.\" Is his statement true?   "
 },
 {
-  "id": "logic-problems-2-3",
+  "id": "logic-problems-4",
   "level": "2",
-  "url": "test-5.html#logic-problems-2-3",
+  "url": "test-5.html#logic-problems-4",
   "type": "Exercise",
-  "number": "1.4.1.3",
+  "number": "1.4.3",
   "title": "",
   "body": "  Given each truth table below, provide a statement it represents (that is, define P and Q and determine the relationship between them).     P Q  T T T  F T F  T F F  F F F      P Q  T T T  F T T  T F T  F F F      P Q  T T F  F T F  T F F  F F T      P Q  T T T  F T T  T F T  F F T      "
 },
 {
-  "id": "logic-problems-2-4",
+  "id": "logic-problems-5",
   "level": "2",
-  "url": "test-5.html#logic-problems-2-4",
+  "url": "test-5.html#logic-problems-5",
   "type": "Exercise",
-  "number": "1.4.1.4",
+  "number": "1.4.4",
   "title": "",
   "body": "  Which of the following are open sentences? For each open sentence, identify its domain.    Dog is a mastiff.  Vitamin C helps prevent scurvy.  The statement is both true and false.  Some countries have kings.  No one lives in a house.    "
 },
 {
-  "id": "logic-problems-2-5",
+  "id": "logic-problems-6",
   "level": "2",
-  "url": "test-5.html#logic-problems-2-5",
+  "url": "test-5.html#logic-problems-6",
   "type": "Exercise",
-  "number": "1.4.1.5",
+  "number": "1.4.5",
   "title": "",
   "body": "  For each open sentence in the previous question, give a value of the variable that makes the statement true.   "
 },
 {
-  "id": "logic-problems-2-6",
+  "id": "logic-problems-7",
   "level": "2",
-  "url": "test-5.html#logic-problems-2-6",
+  "url": "test-5.html#logic-problems-7",
   "type": "Exercise",
-  "number": "1.4.1.6",
+  "number": "1.4.6",
   "title": "",
   "body": "  Layla says \"Statement is false.\" How does the truth value of this open sentence depend on the truth value of the variable ?   "
 },
 {
-  "id": "logic-problems-2-7",
+  "id": "logic-problems-8",
   "level": "2",
-  "url": "test-5.html#logic-problems-2-7",
+  "url": "test-5.html#logic-problems-8",
   "type": "Exercise",
-  "number": "1.4.1.7",
+  "number": "1.4.7",
   "title": "",
   "body": "  Draw a truth table for each of the following.   The cow is awake and the pig is asleep.  Stores accept cash or credit as payment.  Education prepares you for a career or is a poor way to spend your time.  Anna and Jordan are not happy.    "
 },
 {
-  "id": "logic-problems-2-8",
+  "id": "logic-problems-9",
   "level": "2",
-  "url": "test-5.html#logic-problems-2-8",
+  "url": "test-5.html#logic-problems-9",
   "type": "Exercise",
-  "number": "1.4.1.8",
+  "number": "1.4.8",
   "title": "",
   "body": "  Write a negation of each of the following.   Gravity is not a force.  City has a population of at least 10 million.  Harold ate a burger and fries for lunch.  There is at least one penguin that has never seen Antarctica.  Everyone on campus is a student or a staff-member.  No beverage is hot and sweet.    "
 },
 {
-  "id": "logic-problems-2-9",
+  "id": "logic-problems-10",
   "level": "2",
-  "url": "test-5.html#logic-problems-2-9",
+  "url": "test-5.html#logic-problems-10",
   "type": "Exercise",
-  "number": "1.4.1.9",
+  "number": "1.4.9",
   "title": "",
   "body": "  For each of the following statements, give a logically equivalent statement with the same domain.   Peter is not unhappy.  Not all books are informative or interesting.  All sculptures are not made of marble.  No film has sound.   Some buses have 4 tires.    "
 },
 {
-  "id": "logic-problems-2-10",
+  "id": "logic-problems-11",
   "level": "2",
-  "url": "test-5.html#logic-problems-2-10",
+  "url": "test-5.html#logic-problems-11",
   "type": "Exercise",
-  "number": "1.4.1.10",
+  "number": "1.4.10",
   "title": "",
   "body": "  Draw (and label) a Venn diagram to illustrate each of the following quantified statements.   All parrots are birds.  Some widgets are gizmos.  No mountains are volcanoes.  Songs are not all classical.  At least one article has no sources.  Not all athletes have strict diets and exercise every day.  Some vegans eat honey, but no vegans eat chicken.  All mammals breathe oxygen, but not all oxygen-breathers are mammals.    "
 },
 {
-  "id": "logic-problems-2-11",
+  "id": "logic-problems-12",
   "level": "2",
-  "url": "test-5.html#logic-problems-2-11",
+  "url": "test-5.html#logic-problems-12",
   "type": "Exercise",
-  "number": "1.4.1.11",
+  "number": "1.4.11",
   "title": "",
   "body": "  Please note: a compound statement made up of three statements (P, Q, R) has a truth table of the following form:   P Q R  T T T  F T T  T F T  F F T  T T F  F T F  T F F  F F F    How many rows would be required to construct a truth table for \"(P and Q) or (R or S)\"?  Construct a truth table for \"(P or Q) and R.\"  Is \"(P or R) and Q\" logically equivalent to \"(P or Q) and R\"? Why or why not?    "
 },
 {
-  "id": "conditional-problems-2-1",
+  "id": "conditional-problems-2",
   "level": "2",
-  "url": "test-5.html#conditional-problems-2-1",
+  "url": "test-5.html#conditional-problems-2",
   "type": "Exercise",
-  "number": "1.4.2.1",
+  "number": "1.4.12",
   "title": "",
   "body": "  Which of the following are conditional statements?   When it rains, it pours.  If you have any snacks left over, can I have them?  If the stock market crashes, the economy will enter a recession.  is even if and are both multiples of 3.  Let someone else hold your phone if you're scared of dropping it.  If you want to cross the street, then make sure to look both ways for traffic first.    "
 },
 {
-  "id": "conditional-problems-2-2",
+  "id": "conditional-problems-3",
   "level": "2",
-  "url": "test-5.html#conditional-problems-2-2",
+  "url": "test-5.html#conditional-problems-3",
   "type": "Exercise",
-  "number": "1.4.2.2",
+  "number": "1.4.13",
   "title": "",
-  "body": "  Is the following a valid direct proof of “if is even then is even”? How do you know?  Assume . Then, . Since 2 and 8 are even, we have shown “if is even then is even” to be true.   "
+  "body": "  Is the following a valid direct proof of if is even then is even ? How do you know?  Assume .  Then, .  Since 2 and 8 are even, we have shown if is even then is even to be true.   "
 },
 {
-  "id": "conditional-problems-2-3",
+  "id": "conditional-problems-4",
   "level": "2",
-  "url": "test-5.html#conditional-problems-2-3",
+  "url": "test-5.html#conditional-problems-4",
   "type": "Exercise",
-  "number": "1.4.2.3",
+  "number": "1.4.14",
   "title": "",
   "body": "  For each of the following conditional statements, write a contrapositive.   If the Blue Jays win the World Series, I will eat my hat.  Sharks die if they stop moving.  When the weather is cold, the roads are slippery.  If is odd, then it can be written as the sum of an even number and an odd number.    "
 },
 {
-  "id": "conditional-problems-2-4",
+  "id": "conditional-problems-5",
   "level": "2",
-  "url": "test-5.html#conditional-problems-2-4",
+  "url": "test-5.html#conditional-problems-5",
   "type": "Exercise",
-  "number": "1.4.2.4",
+  "number": "1.4.15",
   "title": "",
   "body": "  For each of the following conditional statements, determine its truth value. If it is false, make it true by limiting its domain.   If is prime, then is odd.  If is a polygon, then the sum of its interior angles is at least .  If person speaks both official languages of Canada, then they are bilingual.    "
 },
 {
-  "id": "conditional-problems-2-5",
+  "id": "conditional-problems-6",
   "level": "2",
-  "url": "test-5.html#conditional-problems-2-5",
+  "url": "test-5.html#conditional-problems-6",
   "type": "Exercise",
-  "number": "1.4.2.5",
+  "number": "1.4.16",
   "title": "",
   "body": "  Prove that if are all odd, then their sum or their product is odd.   "
 },
 {
-  "id": "conditional-problems-2-6",
+  "id": "conditional-problems-7",
   "level": "2",
-  "url": "test-5.html#conditional-problems-2-6",
+  "url": "test-5.html#conditional-problems-7",
   "type": "Exercise",
-  "number": "1.4.2.6",
+  "number": "1.4.17",
   "title": "",
   "body": "  Which of the following are biconditional statements?   If the sky is clear at night, you can see the stars.  You will excel academically if and only if you study diligently.  is even exactly when is an integer.  If is an integer, then is as well.  If an animal is a bird then it has feathers, and if an animal has feathers then it is a bird.    "
 },
 {
-  "id": "sets-problems-2-1",
+  "id": "sets-problems-2",
   "level": "2",
-  "url": "test-5.html#sets-problems-2-1",
+  "url": "test-5.html#sets-problems-2",
   "type": "Exercise",
-  "number": "1.4.3.1",
+  "number": "1.4.18",
   "title": "",
   "body": "  For each of the following sets, state a possible universe.   {a, b, c, d, e, f}   {Cats, dogs, parrots, goldfish, snakes}   {I want to go to the park.}    "
 },
 {
-  "id": "sets-problems-2-2",
+  "id": "sets-problems-3",
   "level": "2",
-  "url": "test-5.html#sets-problems-2-2",
+  "url": "test-5.html#sets-problems-3",
   "type": "Exercise",
-  "number": "1.4.3.2",
+  "number": "1.4.19",
   "title": "",
   "body": "  Rewrite each of the following sets by listing their members.   {All egg-laying mammals}  {All Canadian provinces}   {All prime numbers between 10 and 30}   {Canadian NHL teams}    "
 },
 {
-  "id": "sets-problems-2-3",
+  "id": "sets-problems-4",
   "level": "2",
-  "url": "test-5.html#sets-problems-2-3",
+  "url": "test-5.html#sets-problems-4",
   "type": "Exercise",
-  "number": "1.4.3.3",
+  "number": "1.4.20",
   "title": "",
   "body": "  Using the following sets, write the resulting set of each of the set operations below:             "
 },
 {
-  "id": "sets-problems-2-4",
+  "id": "sets-problems-5",
   "level": "2",
-  "url": "test-5.html#sets-problems-2-4",
+  "url": "test-5.html#sets-problems-5",
   "type": "Exercise",
-  "number": "1.4.3.4",
+  "number": "1.4.21",
   "title": "",
   "body": "  Create a set with cardinality 20 in the universe .   "
 },
 {
-  "id": "sets-problems-2-5",
+  "id": "sets-problems-6",
   "level": "2",
-  "url": "test-5.html#sets-problems-2-5",
+  "url": "test-5.html#sets-problems-6",
   "type": "Exercise",
-  "number": "1.4.3.5",
+  "number": "1.4.22",
   "title": "",
   "body": "  Within the universe , find .   "
 },
 {
-  "id": "sets-problems-2-6",
+  "id": "sets-problems-7",
   "level": "2",
-  "url": "test-5.html#sets-problems-2-6",
+  "url": "test-5.html#sets-problems-7",
   "type": "Exercise",
-  "number": "1.4.3.6",
+  "number": "1.4.23",
   "title": "",
   "body": "  Prove that for any two sets , is a subset of both and . Is the same true of ? If so, prove it. If not, provide a counterexample.   "
 },
 {
-  "id": "sets-problems-2-7",
+  "id": "sets-problems-8",
   "level": "2",
-  "url": "test-5.html#sets-problems-2-7",
+  "url": "test-5.html#sets-problems-8",
   "type": "Exercise",
-  "number": "1.4.3.7",
+  "number": "1.4.24",
   "title": "",
-  "body": "  In the universe of integers, if , then for each of the following values of , find if possible.    …  …  …    "
+  "body": "  In the universe of integers, if , then for each of the following values of , find one possible set , if such a set exists.    …  …  …    "
 },
 {
-  "id": "sets-problems-2-8",
+  "id": "sets-problems-9",
   "level": "2",
-  "url": "test-5.html#sets-problems-2-8",
+  "url": "test-5.html#sets-problems-9",
   "type": "Exercise",
-  "number": "1.4.3.8",
+  "number": "1.4.25",
   "title": "",
   "body": "  What is the cardinality of each of the following sets?           "
 },
 {
-  "id": "explanatory-questions-2-1",
+  "id": "explanatory-questions-2",
   "level": "2",
-  "url": "test-5.html#explanatory-questions-2-1",
+  "url": "test-5.html#explanatory-questions-2",
   "type": "Exercise",
-  "number": "1.4.4.1",
+  "number": "1.4.26",
   "title": "",
-  "body": "  A student says: “The sentence ‘This statement is false’ must be false, because it says so.” Do you agree? Explain what makes this sentence different from other statements in logic.   "
+  "body": "  A student says: The sentence This statement is false must be false, because it says so. Do you agree? Explain what makes this sentence different from other statements in logic.   "
 },
 {
-  "id": "explanatory-questions-2-2",
+  "id": "explanatory-questions-3",
   "level": "2",
-  "url": "test-5.html#explanatory-questions-2-2",
+  "url": "test-5.html#explanatory-questions-3",
   "type": "Exercise",
-  "number": "1.4.4.2",
+  "number": "1.4.27",
   "title": "",
-  "body": "  Another student argues: “Questions and commands are not statements, because they don’t have truth values. But they are still useful in logic because we can always assign them ‘true’ or ‘false.’” Identify the flaw in this reasoning.   "
+  "body": "  Another student argues: Questions and commands are not statements, because they don't have truth values. But they are still useful in logic because we can always assign them true or false. Identify the flaw in this reasoning.   "
 },
 {
-  "id": "explanatory-questions-2-3",
+  "id": "explanatory-questions-4",
   "level": "2",
-  "url": "test-5.html#explanatory-questions-2-3",
+  "url": "test-5.html#explanatory-questions-4",
   "type": "Exercise",
-  "number": "1.4.4.3",
+  "number": "1.4.28",
   "title": "",
-  "body": "  A student claims: “The contrapositive of ‘If a shape is a square, then it has four sides’ is ‘If a shape is not a square, then it does not have four sides.’” Is this correct? If not, explain why and give the correct contrapositive.   "
+  "body": "  A student claims: The contrapositive of If a shape is a square, then it has four sides is If a shape is not a square, then it does not have four sides. Is this correct? If not, explain why and give the correct contrapositive.   "
 },
 {
-  "id": "explanatory-questions-2-4",
+  "id": "explanatory-questions-5",
   "level": "2",
-  "url": "test-5.html#explanatory-questions-2-4",
+  "url": "test-5.html#explanatory-questions-5",
   "type": "Exercise",
-  "number": "1.4.4.4",
+  "number": "1.4.29",
   "title": "",
-  "body": "  Consider the statement: “If n is even, then n² is divisible by 4.” A student says: “This is true because 2² = 4 and 4 is divisible by 4.” Critique the student’s reasoning. What mistake are they making, and how should the statement be proved?   "
+  "body": "  Consider the statement: If is even, then is divisible by 4. A student says: This is true because and 4 is divisible by 4. Critique the student's reasoning. What mistake are they making, and how should the statement be proved?   "
 },
 {
-  "id": "explanatory-questions-2-5",
+  "id": "explanatory-questions-6",
   "level": "2",
-  "url": "test-5.html#explanatory-questions-2-5",
+  "url": "test-5.html#explanatory-questions-6",
   "type": "Exercise",
-  "number": "1.4.4.5",
+  "number": "1.4.30",
   "title": "",
-  "body": "  A student writes: “The set {1, 2, 2, 3} has four elements.” Explain why this is incorrect, and clarify how sets treat repeated elements.   "
+  "body": "  A student writes: The set {1, 2, 2, 3} has four elements. Explain why this is incorrect, and clarify how sets treat repeated elements.   "
 },
 {
-  "id": "explanatory-questions-2-6",
+  "id": "explanatory-questions-7",
   "level": "2",
-  "url": "test-5.html#explanatory-questions-2-6",
+  "url": "test-5.html#explanatory-questions-7",
   "type": "Exercise",
-  "number": "1.4.4.6",
+  "number": "1.4.31",
   "title": "",
-  "body": "  Another student argues: “The empty set must contain something — otherwise, how would we know it exists?” Do you agree or disagree? Explain carefully.   "
+  "body": "  Another student argues: The empty set must contain something otherwise, how would we know it exists? Do you agree or disagree? Explain carefully.   "
 },
 {
-  "id": "explanatory-questions-2-7",
+  "id": "explanatory-questions-8",
   "level": "2",
-  "url": "test-5.html#explanatory-questions-2-7",
+  "url": "test-5.html#explanatory-questions-8",
   "type": "Exercise",
-  "number": "1.4.4.7",
+  "number": "1.4.32",
   "title": "",
-  "body": "  Suppose a student claims: “Since A ∩ B is always a subset of A and B, then A ∪ B must always be a subset of both as well.” Explain why this reasoning is flawed, and give a counterexample.   "
+  "body": "  Suppose a student claims: Since is always a subset of and , then must always be a subset of both as well. Explain why this reasoning is flawed, and give a counterexample.   "
 },
 {
   "id": "sec-Equality",
@@ -1006,7 +1033,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "2.1",
   "title": "Equality",
-  "body": " Equality   Equality   This section develops a formal understanding of equality and its role in solving equations.    define equality of numbers as identity of quantity, regardless of form; interpret the equals sign as a statement that two expressions represent the same value  state and apply the reflexive, symmetric, and transitive properties of equality; recognize these as defining features of an equivalence relation  use the substitution property to replace equal expressions within equations and expressions, including in algebraic contexts  apply arithmetic operations (addition, subtraction, multiplication, division) to both sides of an equation while preserving equality, with attention to domain restrictions  solve contextual problems by setting up and solving equations using the above properties, including translating verbal relationships into algebraic equalities    By the end of this section, students will interpret, manipulate, and solve equalities using formal properties and reasoning grounded in substitution and arithmetic operations.     Intro To Equality  In our mathematical career we have used the equals symbol \"=\" countless times. In this section, we talk about what it actually means and its implications. We'll focus on equality of numbers, but know that equality is a concept that is used in many different concepts in mathematics; for example, two sets can be equal.    We say that two numbers and are equal , and write , if and only if they are the same quantity. Note that they may be expressed in different ways.     Here are a few examples stating what we mean.    . This means that these two expressions are the same number (in this case ) written in different ways.    Another important and common example is equality of fractions. We will explore this more later in the book, but we know that .    If we write , this means that whenever we see the quantity again in our problem, we can say that it is the same as the number . Thus we can \"substitute\" for whenever we like.      A good idea is to think of equality as a balance. If both sides are equal, then the balance will be balanced; neither side will be heavier than the other.    A balance showing equality and both sides of the balance at the same height    If one side of the equation is larger than the other, then we have an inequality since the two sides do not equal each other. If the left hand side (LHS) is the heavier side then we say that the LHS is greater than the right hand side (RHS). If the RHS is larger, then we say that the LHS is less than the RHS. Note that the symbol to denote either greater than and less than has the more open side toward the larger quantity, somewhat matching up with the idea of the balance.  Using the balance analogy greater than looks like:  Greater than balance model  and less than looks like:  Less than balance model      Properties Of Equality  There are a few properties of equality that are important and intuitive, but for completeness we write them down here:   Properties of Equality     Reflexivity: for all numbers ,     Symmetry: if then     Transitivity: if and then        Notes for Additional Understanding  Note that the three properties above are used to define another, more general, concept in mathematics called an equivalence relation . Informally, this is a type of relation, but it calls objects equivalent if they behave the same way in only ways that you are interested in working with. For more information, see any discrete mathematics textbook.   The most important property of equality when doing mathematics is that you can always substitute one expression for another equal to it. In fact, this is how many algebraic equations are solved, and arithmetic expressions simplified. We regularly do this whenever we simplify an arithmetic expression, but many of us do not realize we are doing a substitution when we do it! For example, if we are calculating the expression , we know that . Since these two quantities equal each other, we can substitute any time we see the expression . Doing this, we get , and we know that So, putting it all together we have that . We can view this idea using the balance model described above:    Balance model of 4*7-3=25    We use this idea when solving equations as well. Suppose we know that and we're asked to calculate . Since and are indeed equal we can substitute a wherever we see the variable . Doing so we obtain . Similarly to above we can simplify this to . And thus when . Again, we can use a balance model to show this process:    Balance model of 3x-16=11 when x=9    Another important property to equality is that two expressions remain equal when we do the same arithmetic operations to them. For example, if we know we can subtract 5 from both of these and the resulting expressions equal: .    Balance model of a-5=b-5 when a=b    Or for another example, we could divide both sides by 2, and then .   Balance model of a\/2=b\/2 when a=b   This is an incredibly powerful idea that allows us to solve equations for unknown quantities.  Let's define these more precisely so we can refer to them later.       Let and be expressions with . For any expression with a single placeholder “ ”, write for the result of uniformly replacing every free occurrence of the placeholder by , and similarly for . Then provided that the resulting expressions make sense. For example, if , then where .    If is an equation, and is any number (or variable that represents a number) then                   as long as    We call this the property of arithmetic equality.    Be careful with multiplying by zero; this indeed preserves equality, but destroys information and thus changes the solution set; that is, we can't do an operation to reverse multiplication by 0.    The next example will talk about how the above properties of equality allow us to solve equations using two methods, which are based on the properties above.   Suppose we know that Angela is thirty years younger than her father. Also, that in ten years, Angela will be half the age of her father at that time. Let's determine Angela's current age, and her father's current age.  First, we ask \"what quantities are we interested in, but are unknown?\". In this example, we are interested in Angela's current age and her father's current age. To help us write these algebraically, let's give these quantities variable names (and we need to be specific about what these variables stand for, so that readers, and ourselves, do not get confused.)  Let Angela's current age (in years), and let Angela's father's current age (in years).  Since Angela is thirty years younger than her father, we need to think about how to translate this to an algebraic statement. We can think of trying to reword this sentence to have the concept of equality in it. For example, we could say \"Angela's age plus thirty years is the same age as her father\" or \"If you subtract thirty years from her father's age, it will be Angela's age\" or something else. Using the first rewording, we can make the algebraic equation   For the second sentence, we need to be careful; remember that this holds in ten years' time. So Angela's age in ten years is and her father's is . Now we know that in ten years, Angela will be half the age of her father, which means if you double her age then, it will be equal to her father's age. So we can write   Now, in our problem both equations are things that are true, so we can use both at the same time. Here we can use substitution to replace the in the second equation with since these quantities equal in the first equation. This way, we will end up with an equation with only one unknown\/variable, which we can solve using the properties of arithmetic of equal expressions.   Expanding the bracket on the left hand side:   Subtracting and from both sides (this will have our variable only on one side and our constants only on the other)   So we know that Angela's current age is years old. We can then use the first equation to find her father's current age using substitution again:    and thus Angela's father's current age is years old.    "
+  "body": " Equality   Equality   This section develops a formal understanding of equality and its role in solving equations.    define equality of numbers as identity of quantity, regardless of form; interpret the equals sign as a statement that two expressions represent the same value  state and apply the reflexive, symmetric, and transitive properties of equality; recognize these as defining features of an equivalence relation  use the substitution property to replace equal expressions within equations and expressions, including in algebraic contexts  apply arithmetic operations (addition, subtraction, multiplication, division) to both sides of an equation while preserving equality, with attention to domain restrictions  solve contextual problems by setting up and solving equations using the above properties, including translating verbal relationships into algebraic equalities    By the end of this section, students will interpret, manipulate, and solve equalities using formal properties and reasoning grounded in substitution and arithmetic operations.     Intro To Equality  In our mathematical career we have used the equals symbol \"=\" countless times. In this section, we talk about what it actually means and its implications. We'll focus on equality of numbers, but know that equality is a concept that is used in many different concepts in mathematics; for example, two sets can be equal.    We say that two numbers and are equal , and write , if and only if they are the same quantity. Note that they may be expressed in different ways.     Here are a few examples stating what we mean.    . This means that these two expressions are the same number (in this case ) written in different ways.    Another important and common example is equality of fractions. We will explore this more later in the book, but we know that .    If we write , this means that whenever we see the quantity again in our problem, we can say that it is the same as the number . Thus we can \"substitute\" for whenever we like.      A good idea is to think of equality as a balance. If both sides are equal, then the balance will be balanced; neither side will be heavier than the other.   A balance showing equality and both sides of the balance at the same height   If one side of the equation is larger than the other, then we have an inequality since the two sides do not equal each other. If the left hand side (LHS) is the heavier side then we say that the LHS is greater than the right hand side (RHS). If the RHS is larger, then we say that the LHS is less than the RHS. Note that the symbol to denote either greater than and less than has the more open side toward the larger quantity, somewhat matching up with the idea of the balance.  Using the balance analogy greater than looks like:   Greater than balance model   and less than looks like:   Less than balance model     Properties Of Equality  There are a few properties of equality that are important and intuitive, but for completeness we write them down here:   Properties of Equality     Reflexivity: for all numbers ,     Symmetry: if then     Transitivity: if and then        Notes for Additional Understanding  Note that the three properties above are used to define another, more general, concept in mathematics called an equivalence relation . Informally, this is a type of relation, but it calls objects equivalent if they behave the same way in only ways that you are interested in working with. For more information, see any discrete mathematics textbook.   The most important property of equality when doing mathematics is that you can always substitute one expression for another equal to it. In fact, this is how many algebraic equations are solved, and arithmetic expressions simplified. We regularly do this whenever we simplify an arithmetic expression, but many of us do not realize we are doing a substitution when we do it! For example, if we are calculating the expression , we know that . Since these two quantities equal each other, we can substitute any time we see the expression . Doing this, we get , and we know that So, putting it all together we have that . We can view this idea using the balance model described above:   Balance model of 4*7-3=25   We use this idea when solving equations as well. Suppose we know that and we're asked to calculate . Since and are indeed equal we can substitute a wherever we see the variable . Doing so we obtain . Similarly to above we can simplify this to . And thus when . Again, we can use a balance model to show this process:   Balance model of 3x-16=11 when x=9   Another important property to equality is that two expressions remain equal when we do the same arithmetic operations to them. For example, if we know we can subtract 5 from both of these and the resulting expressions equal: .   Balance model of a-5=b-5 when a=b   Or for another example, we could divide both sides by 2, and then .   Balance model of a\/2=b\/2 when a=b   This is an incredibly powerful idea that allows us to solve equations for unknown quantities.  Let's define these more precisely so we can refer to them later.       Let and be expressions with . For any expression with a single placeholder , write for the result of uniformly replacing every free occurrence of the placeholder by , and similarly for . Then provided that the resulting expressions make sense. For example, if , then where .    If is an equation, and is any number (or variable that represents a number) then                   as long as    We call this the property of arithmetic equality.    Be careful with multiplying by zero; this indeed preserves equality, but destroys information and can change the solution set; that is, we can't do an operation to reverse multiplication by 0.    The next example will talk about how the above properties of equality allow us to solve equations using two methods, which are based on the properties above.   Suppose we know that Angela is thirty years younger than her father. Also, that in ten years, Angela will be half the age of her father at that time. Let's determine Angela's current age, and her father's current age.  First, we ask \"what quantities are we interested in, but are unknown?\". In this example, we are interested in Angela's current age and her father's current age. To help us write these algebraically, let's give these quantities variable names (and we need to be specific about what these variables stand for, so that readers, and ourselves, do not get confused.)  Let Angela's current age (in years), and let Angela's father's current age (in years).  Since Angela is thirty years younger than her father, we need to think about how to translate this to an algebraic statement. We can think of trying to reword this sentence to have the concept of equality in it. For example, we could say \"Angela's age plus thirty years is the same age as her father\" or \"If you subtract thirty years from her father's age, it will be Angela's age\" or something else. Using the first rewording, we can make the algebraic equation   For the second sentence, we need to be careful; remember that this holds in ten years' time. So Angela's age in ten years is and her father's is . Now we know that in ten years, Angela will be half the age of her father, which means if you double her age then, it will be equal to her father's age. So we can write   Now, in our problem both equations are things that are true, so we can use both at the same time. Here we can use substitution to replace the in the second equation with since these quantities equal in the first equation. This way, we will end up with an equation with only one unknown\/variable, which we can solve using the properties of arithmetic of equal expressions.   Expanding the bracket on the left hand side:   Subtracting and from both sides (this will have our variable only on one side and our constants only on the other)   So we know that Angela's current age is years old. We can then use the first equation to find her father's current age using substitution again:    and thus Angela's father's current age is years old.    "
 },
 {
   "id": "objectives-Equality",
@@ -1069,7 +1096,7 @@ var ptx_lunr_docs = [
   "type": "Definition",
   "number": "2.1.3",
   "title": "",
-  "body": "     Let and be expressions with . For any expression with a single placeholder “ ”, write for the result of uniformly replacing every free occurrence of the placeholder by , and similarly for . Then provided that the resulting expressions make sense. For example, if , then where .    If is an equation, and is any number (or variable that represents a number) then                   as long as    We call this the property of arithmetic equality.    Be careful with multiplying by zero; this indeed preserves equality, but destroys information and thus changes the solution set; that is, we can't do an operation to reverse multiplication by 0.   "
+  "body": "     Let and be expressions with . For any expression with a single placeholder , write for the result of uniformly replacing every free occurrence of the placeholder by , and similarly for . Then provided that the resulting expressions make sense. For example, if , then where .    If is an equation, and is any number (or variable that represents a number) then                   as long as    We call this the property of arithmetic equality.    Be careful with multiplying by zero; this indeed preserves equality, but destroys information and can change the solution set; that is, we can't do an operation to reverse multiplication by 0.   "
 },
 {
   "id": "subsec-PropertiesOfEquality-17",
@@ -1087,7 +1114,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "2.2",
   "title": "Solving Equations",
-  "body": " Solving Equations   Solving Equations   This section introduces linear equations and systems of equations, along with formal methods for solving them using algebraic reasoning grounded in equality.    define expressions, terms, coefficients, constants, and linear equations; distinguish linear from non-linear equations using structure  solve linear equations in one variable using arithmetic operations and properties of equality; verify solutions by substitution  define a system of equations as a collection of simultaneous equalities and solve 2-by-2 linear systems using substitution and elimination methods  explain why the substitution and elimination methods preserve equality using the substitution and arithmetic properties of equality  determine the number of solutions to a system (none, one, or infinitely many) based on the resulting equations during solving    By the end of this section, students will solve and interpret linear equations and systems using formal reasoning, substitution, elimination, and analysis of solution types.     In order to solve problems, it helps to be comfortable solving algebraic equations. In this section we will first talk about solving algebraic equations of a certain type (called linear equations), solving multiple linear equations at the same time, and then talking about some problem solving strategies that you can use to try and get a handle on a problem where the answer and\/or approach isn't immediately obvious.  First, let's give somewhat careful definitions of the objects we care about in equations, and the types of equations we wish to solve. For this section, all coefficients of variables will be integers (that is, positive or negative whole numbers along with zero) but some of the solutions to our equations may be rational numbers. In general, these techniques will work with any real numbers in most situations.    An expression is a combination of mathematical symbols without a relational symbol (e.g. ) relating it to another combination of mathematical symbols. A term is an expression that does not include an addition or subtraction operation (outside of necessary brackets). A coefficient of a term that includes a variable is the number that variable is multiplied by. Terms only containing numbers are called constants.  An equation is two equal expressions with an equal sign between them, which asserts that both expressions are equal. To solve an equation for a variable means to perform arithmetic operations on both sides of the equation (while maintaining equality) so that the equation is now in the form . Note that if there is only one variable, specifying the variable is usually omitted.    Consider the equation which is made of two expressions, and . In the term on the left hand side (or LHS) the coefficient is , and in the term on the right hand side (or RHS) of the equation the coefficient is (here, we are viewing as . We will be more precise about this later in the book.)  Sometimes we can have unknown coefficients even in terms with variables, but we specify that these are indeed coefficients. For example, we could have the expression where we are thinking of as our variables and as our coefficients.      An equation over one (or more) variables is called a linear equation exactly when every term of the equation has at most one variable in it, that variable has an exponent of , and the only operations in the equation are addition, subtraction, and multiplication.     is a linear equation since each term has (at most) one copy of .  Similarly, is another linear equation since both and have exactly one factor of in them, and has no 's or 's.  Now a non-example: is *not* a linear equation. Here there are two problems (note that just one is enough to disqualify it from being a linear equation): the first term has two variables in it, and . Also the second term has two copies of multiplied together, since by the definition of exponents       Solving One Equation  Before we get into the idea of translating a \"real world\" problem into the language of mathematics, we'll go over some very important skills to solve many of these problems, which is solving linear equations (or systems of equations). Let's start with the simplest of cases: solving one equation with one variable.  Let be the symbol for our variable, and let be our coefficients. After collecting like terms, any linear equation can be written in the form . As long as we can follow these steps (called an algorithm) to solve for our variable .    Subtract and from both sides of the equation. This gives us       Divide everything on both sides by the coefficient . This gives us   Cancelling out the we have     We could just memorize the formula above, but there are so many different situations that arise in mathematics that it isn't feasible to remember everything. However, if you have a strong knowledge of the ideas behind equality and arithmetic of equations, you can recreate this when the need arises.    What number can we substitute in for to solve the equation ?    Let's solve . The easiest way to view this is asking \"what number can I add to 5 to get 8\". We can formally solve for here by subtracting 5 from both sides:  We can solve this using the general algorithm above by viewing the equation as . Then      What number can we substitute in for to solve the equation ?    We can solve by first expanding out the brackets and then combining like terms so that the equation is in the standard form given in the algorithm:  Noting that we can view the RHS of the equation as , we can now use our algorithm above, giving us   We can check our answers by substituting our solution for the variable and making sure that equality holds. For the second equation we have    Since we do indeed have equality our solution is correct.     Solve the following linear equations. Check your work by substituting your answer into the original equation and checking that equality holds.                                                     Intro to Systems Of Equations  In many scenarios, we are given two (or more) relationships between two (or more) unknown quantities and we need to use these to find the unknown quantities that satisfy these relationships.   A typical problem might look like this:  On Monday, you spend to buy two medium coffees and one pizza burger. On Tuesday, you spend to buy three medium coffees and two pizza burgers. How much is one medium coffee, and how much is one pizza burger?  Let's define the price of a medium coffee (dollars) and the price of a pizza burger (dollars). We can translate the two sentences above to the equations    Here, we can check that if a medium coffee is $2.50 and a pizza burger is $4, that is and , both equations are satisfied, and thus both of the sentences above are true:     In this section, we will learn some methods of solving problems like finding these quantities in the example above. Note that we will limit our study to situations with linear equations and variables (which we call \"2 by 2 systems of equations\") but these methods can be expanded to solve larger systems.  First of all, let's define a system of equations. Note that unless otherwise stated, all equations are linear equations.    A system of equations is a set of equations where equality holds in each of these simultaneously; that is, all equations are true at the same time. A solution to a system of equations is values for each variable in the system that make each equation true simultaneously.    The two equations in the previous example are a system of equations. We know that two coffees and one pizza burger coming to $9 is true, and we also know that similarly for the other equation. So both equations are true simultaneously.      Substitution  We can use the ideas of equality to help us solve systems of equations. Remember from , when two expressions equal, we can substitute one for the other whenever it is convenient. The idea is that since we know how to solve one equation with one variable, so we want to convert a 2 by 2 system of equations into one equation with one variable via substitution. Let's look at in the previous section:    We have the system    Notice that both equations have the variables and in them. If we could \"substitute out\" one of the variables in terms of the other by first solving one of the equations for one of the variables, then we would be in a familiar situation with one equation and one variable. This will be our goal.  There isn't a \"correct\" choice of variable to solve for (any will indeed do!) we notice it seems easiest to solve for in the first equation, as it has a coefficient of , so we do not have to divide at the end to solve for . Solving for in the first equation we have   Now any time we see a in an equation we can replace, or \"substitute\" it with . Let's do this substitution in the second equation:   Here we have one equation with the one variable , so we can use the steps to solve this from the previous section:       Describe the steps in each line of the previous part of this example.   Now that we know we can substitute this in to either equation to solve for our other unknown, We will substitute this into the first equation:      Describe the steps in each line of the previous part of this example.   Now that we have values for all of our variables, we have solved this system of equations. We can check our work by substituting both values into the other equation to make sure equality does indeed hold (as we want both equations to be true simultaneously.)     Since we do indeed achieve equality in both equations, we have our solution.  Let's write these steps as an algorithm:    Choose one of the variables in one of the equations.    Solve the equation for this variable.    Substitute this into the second equation for the solved variable  Simplify this equation. You now have one equation with at most one variable. If you have no variables left, you either have infinitely many solutions or no solutions (we will be able to tell which later in the chapter) and you are done.    If it still exists, solve this equation for the variable. You should have some number.    Substitute this number into either equation and solve for the remaining variable.    Check your work by substituting the solved values for both variables into the equation not used in the previous step. If you do indeed have equality, your solution is a solution for the system of equations.     Solve the following systems of equations. Check your work to make sure the solution is correct:               Elimination  There is another method for solving systems of equations that involves cleverly adding or subtracting multiples of one equation from another. We will explore why this method works, but first we will see the method in action:   Let's look at the same example as in the previous sections; that is, the system of equations    Let's subtract two times the first equation from the second equation (we'll write this as II - 2I, where I is the first equation and II is the second) by performing the operations on either side of the equals sign separately; when we do that, we will \"eliminate\" the variable from the second equation, and then we'll be left with one equation with one variable:      Now that we know we can substitute that in to either equation and solve for , similarly to the previous example. Thus we have .   As you can see, both methods give the same answer (which is a good thing, of course!). But why does this method work? We will give an example in the case of subtraction, and we can show a similar argument for any other operation. Note that in practice, addition and subtraction are the most useful in these scenarios.  Imagine we had a system of two equations. We will call the left hand sides of the first and second equation and , respectively. Similarly, we will call the right hand sides and . (Note that in our previous example and ). We can view the system in general as  and  By the property of arithmetic equality, we can subtract from both sides of Equation I. Thus:   Now since we can use the property of substitution to substitute for in the right hand side: Now we can view our system as and , which will have the same solution(s) as our initial system.  Thus, we have subtracted Equation II from Equation I and showed that the idea of elimination makes sense.   Use the above explanation as a guide to justify that if and then .   A few notes:   The method of elimination is more useful when you have larger systems of equations with more equations and\/or more variables. In the case, substitution is generally easy enough to do. However, it is good practice to be able to use the elimination method, as it is often more efficient and useful than substitution in these larger systems.    You can eliminate any variable using any equation in your system that you want. It's usually a good idea to choose a variable with small\/easy-to-work-with (non-zero) coefficients, but if you choose another variable, you will still get the correct result.    Once you choose a variable to eliminate, a common and useful technique is to multiply each equation by the coefficient of the variable in the other equation, and then add or subtract to eliminate that variable.      Let's solve the system    We will eliminate the variable . Note that in Equation I the coefficient of is 3, and in Equation II it is -1. We want to eliminate this variable, so we need to multiply our equation by a number so that the coefficients of in both equations are equal in magnitude and of opposite sign. To make them opposites, we can multiply Equation II by 3:    Now Equation I is and our new equation is . If we add them, the -terms cancel:   Note that we need to add both the left hand sides and right hand sides together.    Now we can solve this equation using our usual methods for one equation and one variable.   Having found , we can now substitute into either original equation. Using Equation II:      Therefore, the solution is . Each step used only arithmetic operations on both sides of the equations and the fact that adding or subtracting equal quantities preserves equality—so the “elimination” of left us with a single-variable equation. We could have eliminated instead and we would, of course, find the same solution to this system.   Elimination also works for systems that have three or more equations and variables. By combining equations to remove one variable at a time, you can reduce a large system to a single-variable equation and then \"back-substitute\" one equation at a time to find the remaining unknowns. Those techniques are very powerful for handling larger systems, but we will not go further here.   How Many Solutions Does a System of Equations Have  In systems of linear equations, there are three possibilities of the number of solutions there are; either the system has exactly one solution, exactly zero solutions, or infinitely many solutions. We've seen what happens when a system has exactly one solution, so we will now look at cases where there are either no or infinitely many solutions.   Consider the following system:    Solve this system using either substitution or elimination. What do you notice?   Did you see that both of the variables are eliminated at the same time? In fact, you'll end up with some nonsense equation like or or some other obvious nonsense (depending on how you tried to solve the system). For what values of does your nonsense equation hold? None! So in this case there are exactly no solutions.  In fact, you may have noticed that if we divided Equation II by -2 we obtain the system  There is no way that can equal both 7 and -2 at the same time.     Make two different systems of two equations with two variables that have no solutions. Try to solve them using both substitution and elimination to see what happens.  Consider the following system:    Solve this system using either substitution or elimination. What do you notice?   Like the previous example, both variables are eliminated at the same time. However, unlike the example above, here we're left with an equation that is always true, like or or something similar. This means that introducing the second equation did not reduce the number of solutions for this system. In fact, we're free to choose one of or and then we can determine the other. For example if then you can check that . So we have infinitely many pairs of numbers that solve this system.  Can you find three other pairs of numbers that are solutions?  In fact, you may have noticed that if we divided Equation II by 2 we obtain the system  Of course, this is just two copies of the same equation!    Make two different systems of two equations with two variables that have infinitely many solutions. Try to solve them using both substitution and elimination to see what happens. Then find at least two different solutions for each system you made.  Putting this all together, a 2x2 system of linear equations has:  No solutions if, when solving the system, you obtain a \"nonsense\" equation without variables, for example .  Infinitely many solutions if, when solving the system, you obtain an equation without variables that is always true, for example , with another equation still remaining.  Exactly one solution in every other case.      "
+  "body": " Solving Equations   Solving Equations   This section introduces linear equations and systems of equations, along with formal methods for solving them using algebraic reasoning grounded in equality.    define expressions, terms, coefficients, constants, and linear equations; distinguish linear from non-linear equations using structure  solve linear equations in one variable using arithmetic operations and properties of equality; verify solutions by substitution  define a system of equations as a collection of simultaneous equalities and solve 2-by-2 linear systems using substitution and elimination methods  explain why the substitution and elimination methods preserve equality using the substitution and arithmetic properties of equality  determine the number of solutions to a system (none, one, or infinitely many) based on the resulting equations during solving    By the end of this section, students will solve and interpret linear equations and systems using formal reasoning, substitution, elimination, and analysis of solution types.     In order to solve problems, it helps to be comfortable solving algebraic equations. In this section we will first talk about solving algebraic equations of a certain type (called linear equations), solving multiple linear equations at the same time, and then talking about some problem solving strategies that you can use to try and get a handle on a problem where the answer and\/or approach isn't immediately obvious.  First, let's give somewhat careful definitions of the objects we care about in equations, and the types of equations we wish to solve. For this section, all coefficients of variables will be integers (that is, positive or negative whole numbers along with zero) but some of the solutions to our equations may be rational numbers. In general, these techniques will work with any real numbers in most situations.    An expression is a combination of mathematical symbols without a relational symbol (e.g. ) relating it to another combination of mathematical symbols. A term is an expression that does not include an addition or subtraction operation (outside of necessary brackets). A coefficient of a term that includes a variable is the number that variable is multiplied by. Terms only containing numbers are called constants.  An equation is two equal expressions with an equal sign between them, which asserts that both expressions are equal. To solve an equation for a variable means to perform arithmetic operations on both sides of the equation (while maintaining equality) so that the equation is now in the form . Note that if there is only one variable, specifying the variable is usually omitted.     Consider the equation which is made of two expressions, and . In the term on the left hand side (or LHS) the coefficient is , and in the term on the right hand side (or RHS) of the equation the coefficient is (here, we are viewing as . We will be more precise about this later in the book.)  Sometimes we can have unknown coefficients even in terms with variables, but we specify that these are indeed coefficients. For example, we could have the expression where we are thinking of as our variables and as our coefficients.     An equation over one (or more) variables is called a linear equation exactly when every term of the equation has at most one variable in it, that variable has an exponent of , and the only operations in the equation are addition, subtraction, multiplication, and division by a nonzero constant.      is a linear equation since each term has (at most) one copy of .  Similarly, is another linear equation since both and have exactly one factor of in them, and has no 's or 's.  Now a non-example: is *not* a linear equation. Here there are two problems (note that just one is enough to disqualify it from being a linear equation): the first term has two variables in it, and . Also the second term has two copies of multiplied together, since by the definition of exponents      Solving One Equation  Before we get into the idea of translating a \"real world\" problem into the language of mathematics, we'll go over some very important skills to solve many of these problems, which is solving linear equations (or systems of equations). Let's start with the simplest of cases: solving one equation with one variable.  Let be the symbol for our variable, and let be our coefficients. After collecting like terms, any linear equation can be written in the form . As long as we can follow these steps (called an algorithm) to solve for our variable .    Subtract and from both sides of the equation. This gives us       Divide everything on both sides by the coefficient . This gives us   Cancelling out the we have     We could just memorize the formula above, but there are so many different situations that arise in mathematics that it isn't feasible to remember everything. However, if you have a strong knowledge of the ideas behind equality and arithmetic of equations, you can recreate this when the need arises.    What number can we substitute in for to solve the equation ?    Let's solve . The easiest way to view this is asking \"what number can I add to 5 to get 8\". We can formally solve for here by subtracting 5 from both sides:  We can solve this using the general algorithm above by viewing the equation as . Then      What number can we substitute in for to solve the equation ?    We can solve by first expanding out the brackets and then combining like terms so that the equation is in the standard form given in the algorithm:  Noting that we can view the RHS of the equation as , we can now use our algorithm above, giving us   We can check our answers by substituting our solution for the variable and making sure that equality holds. For the second equation we have    Since we do indeed have equality our solution is correct.     Solve the following linear equations. Check your work by substituting your answer into the original equation and checking that equality holds.                                                     Intro to Systems Of Equations  In many scenarios, we are given two (or more) relationships between two (or more) unknown quantities and we need to use these to find the unknown quantities that satisfy these relationships.   A typical problem might look like this:  On Monday, you spend to buy two medium coffees and one pizza burger. On Tuesday, you spend to buy three medium coffees and two pizza burgers. How much is one medium coffee, and how much is one pizza burger?  Let's define the price of a medium coffee (dollars) and the price of a pizza burger (dollars). We can translate the two sentences above to the equations    Here, we can check that if a medium coffee is $2.50 and a pizza burger is $4, that is and , both equations are satisfied, and thus both of the sentences above are true:     In this section, we will learn some methods of solving problems like finding these quantities in the example above. Note that we will limit our study to situations with linear equations and variables (which we call \"2 by 2 systems of equations\") but these methods can be expanded to solve larger systems.  First of all, let's define a system of equations. Note that unless otherwise stated, all equations are linear equations.    A system of equations is a set of equations that we consider together. A solution to a system of equations is values for each variable in the system that make each equation true simultaneously.     The two equations in the previous example are a system of equations. We know that two coffees and one pizza burger coming to $9 is true, and we also know that similarly for the other equation. So both equations are true simultaneously.     Substitution  We can use the ideas of equality to help us solve systems of equations. Remember from , when two expressions equal, we can substitute one for the other whenever it is convenient. The idea is that since we know how to solve one equation with one variable, so we want to convert a 2 by 2 system of equations into one equation with one variable via substitution. Let's look at in the previous section:    We have the system    Notice that both equations have the variables and in them. If we could \"substitute out\" one of the variables in terms of the other by first solving one of the equations for one of the variables, then we would be in a familiar situation with one equation and one variable. This will be our goal.  There isn't a \"correct\" choice of variable to solve for (any will indeed do!) we notice it seems easiest to solve for in the first equation, as it has a coefficient of , so we do not have to divide at the end to solve for . Solving for in the first equation we have   Now any time we see a in an equation we can replace, or \"substitute\" it with . Let's do this substitution in the second equation:   Here we have one equation with the one variable , so we can use the steps to solve this from the previous section:       Describe the steps in each line of the previous part of this example.   Now that we know we can substitute this in to either equation to solve for our other unknown, We will substitute this into the first equation:      Describe the steps in each line of the previous part of this example.   Now that we have values for all of our variables, we have solved this system of equations. We can check our work by substituting both values into the other equation to make sure equality does indeed hold (as we want both equations to be true simultaneously.)     Since we do indeed achieve equality in both equations, we have our solution.  Let's write these steps as an algorithm:    Choose one of the variables in one of the equations.    Solve the equation for this variable.    Substitute this into the second equation for the solved variable  Simplify this equation. You now have one equation with at most one variable. If you have no variables left, you either have infinitely many solutions or no solutions (we will be able to tell which later in the chapter) and you are done.    If it still exists, solve this equation for the variable. You should have some number.    Substitute this number into either equation and solve for the remaining variable.    Check your work by substituting the solved values for both variables into the equation not used in the previous step. If you do indeed have equality, your solution is a solution for the system of equations.     Solve the following systems of equations. Check your work to make sure the solution is correct:               Elimination  There is another method for solving systems of equations that involves cleverly adding or subtracting multiples of one equation from another. We will explore why this method works, but first we will see the method in action:   Let's look at the same example as in the previous sections; that is, the system of equations    Let's subtract two times the first equation from the second equation (we'll write this as II - 2I, where I is the first equation and II is the second) by performing the operations on either side of the equals sign separately; when we do that, we will \"eliminate\" the variable from the second equation, and then we'll be left with one equation with one variable:      Now that we know we can substitute that in to either equation and solve for , similarly to the previous example. Thus we have .   As you can see, both methods give the same answer (which is a good thing, of course!). But why does this method work? We will give an example in the case of subtraction, and we can show a similar argument for any other operation. Note that in practice, addition and subtraction are the most useful in these scenarios.  Imagine we had a system of two equations. We will call the left hand sides of the first and second equation and , respectively. Similarly, we will call the right hand sides and . (Note that in our previous example and ). We can view the system in general as  and   By the property of arithmetic equality, we can subtract from both sides of Equation I. Thus:   Now since we can use the property of substitution to substitute for in the right hand side: Now we can view our system as and , which will have the same solution(s) as our initial system.  Thus, we have subtracted Equation II from Equation I and showed that the idea of elimination makes sense.   Use the above explanation as a guide to justify that if and then .   A few notes:   The method of elimination is more useful when you have larger systems of equations with more equations and\/or more variables. In the case, substitution is generally easy enough to do. However, it is good practice to be able to use the elimination method, as it is often more efficient and useful than substitution in these larger systems.    If a variable appears in both equations, you can eliminate it by combining the equations. It's usually a good idea to choose a variable with small\/easy-to-work-with (non-zero) coefficients, but if you choose another variable, you will still get the correct result.    Once you choose a variable to eliminate, a common and useful technique is to multiply each equation by the coefficient of the variable in the other equation, and then add or subtract to eliminate that variable.      Let's solve the system    We will eliminate the variable . Note that in Equation I the coefficient of is 3, and in Equation II it is -1. We want to eliminate this variable, so we need to multiply our equation by a number so that the coefficients of in both equations are equal in magnitude and of opposite sign. To make them opposites, we can multiply Equation II by 3:    Now Equation I is and our new equation is . If we add them, the -terms cancel:   Note that we need to add both the left hand sides and right hand sides together.    Now we can solve this equation using our usual methods for one equation and one variable.   Having found , we can now substitute into either original equation. Using Equation II:      Therefore, the solution is . Each step used only arithmetic operations on both sides of the equations and the fact that adding or subtracting equal quantities preserves equality so the elimination of left us with a single-variable equation. We could have eliminated instead and we would, of course, find the same solution to this system.   Elimination also works for systems that have three or more equations and variables. By combining equations to remove one variable at a time, you can reduce a large system to a single-variable equation and then \"back-substitute\" one equation at a time to find the remaining unknowns. Those techniques are very powerful for handling larger systems, but we will not go further here.   How Many Solutions Does a System of Equations Have  In systems of linear equations, there are three possibilities of the number of solutions there are; either the system has exactly one solution, exactly zero solutions, or infinitely many solutions. We've seen what happens when a system has exactly one solution, so we will now look at cases where there are either no or infinitely many solutions.    Consider the following system:    Solve this system using either substitution or elimination. What do you notice?    Did you see that both of the variables are eliminated at the same time? For example, adding twice the first equation to the second gives . For what values of does your nonsense equation hold? None! So in this case there are exactly no solutions.  In fact, you may have noticed that if we divided Equation II by -2 we obtain the system  There is no way that can equal both 7 and -2 at the same time.     Make two different systems of two equations with two variables that have no solutions. Try to solve them using both substitution and elimination to see what happens.   Consider the following system:    Solve this system using either substitution or elimination. What do you notice?    Like the previous example, both variables are eliminated at the same time. However, unlike the example above, here we're left with an equation that is always true, like or or something similar. This means that introducing the second equation did not reduce the number of solutions for this system. In fact, we're free to choose one of or and then we can determine the other. For example if then you can check that . So we have infinitely many pairs of numbers that solve this system.  Can you find three other pairs of numbers that are solutions?  In fact, you may have noticed that if we divided Equation II by 2 we obtain the system  Of course, this is just two copies of the same equation!    Make two different systems of two equations with two variables that have infinitely many solutions. Try to solve them using both substitution and elimination to see what happens. Then find at least two different solutions for each system you made.  Putting this all together, a 2x2 system of linear equations has:  No solutions if, when solving the system, you obtain a \"nonsense\" equation without variables, for example .  Infinitely many solutions if, when solving the system, you obtain an equation without variables that is always true, for example , with another equation still remaining.  Exactly one solution in every other case.      "
 },
 {
   "id": "objectives-SolvingEquations",
@@ -1105,7 +1132,16 @@ var ptx_lunr_docs = [
   "type": "Definition",
   "number": "2.2.1",
   "title": "",
-  "body": "  An expression is a combination of mathematical symbols without a relational symbol (e.g. ) relating it to another combination of mathematical symbols. A term is an expression that does not include an addition or subtraction operation (outside of necessary brackets). A coefficient of a term that includes a variable is the number that variable is multiplied by. Terms only containing numbers are called constants.  An equation is two equal expressions with an equal sign between them, which asserts that both expressions are equal. To solve an equation for a variable means to perform arithmetic operations on both sides of the equation (while maintaining equality) so that the equation is now in the form . Note that if there is only one variable, specifying the variable is usually omitted.    Consider the equation which is made of two expressions, and . In the term on the left hand side (or LHS) the coefficient is , and in the term on the right hand side (or RHS) of the equation the coefficient is (here, we are viewing as . We will be more precise about this later in the book.)  Sometimes we can have unknown coefficients even in terms with variables, but we specify that these are indeed coefficients. For example, we could have the expression where we are thinking of as our variables and as our coefficients.   "
+  "body": "  An expression is a combination of mathematical symbols without a relational symbol (e.g. ) relating it to another combination of mathematical symbols. A term is an expression that does not include an addition or subtraction operation (outside of necessary brackets). A coefficient of a term that includes a variable is the number that variable is multiplied by. Terms only containing numbers are called constants.  An equation is two equal expressions with an equal sign between them, which asserts that both expressions are equal. To solve an equation for a variable means to perform arithmetic operations on both sides of the equation (while maintaining equality) so that the equation is now in the form . Note that if there is only one variable, specifying the variable is usually omitted.   "
+},
+{
+  "id": "sec-SolvingEquations-3-4",
+  "level": "2",
+  "url": "sec-SolvingEquations.html#sec-SolvingEquations-3-4",
+  "type": "Example",
+  "number": "2.2.2",
+  "title": "",
+  "body": " Consider the equation which is made of two expressions, and . In the term on the left hand side (or LHS) the coefficient is , and in the term on the right hand side (or RHS) of the equation the coefficient is (here, we are viewing as . We will be more precise about this later in the book.)  Sometimes we can have unknown coefficients even in terms with variables, but we specify that these are indeed coefficients. For example, we could have the expression where we are thinking of as our variables and as our coefficients.  "
 },
 {
   "id": "def-LinearEquation",
@@ -1114,7 +1150,16 @@ var ptx_lunr_docs = [
   "type": "Definition",
   "number": "2.2.3",
   "title": "",
-  "body": "  An equation over one (or more) variables is called a linear equation exactly when every term of the equation has at most one variable in it, that variable has an exponent of , and the only operations in the equation are addition, subtraction, and multiplication.     is a linear equation since each term has (at most) one copy of .  Similarly, is another linear equation since both and have exactly one factor of in them, and has no 's or 's.  Now a non-example: is *not* a linear equation. Here there are two problems (note that just one is enough to disqualify it from being a linear equation): the first term has two variables in it, and . Also the second term has two copies of multiplied together, since by the definition of exponents    "
+  "body": "  An equation over one (or more) variables is called a linear equation exactly when every term of the equation has at most one variable in it, that variable has an exponent of , and the only operations in the equation are addition, subtraction, multiplication, and division by a nonzero constant.   "
+},
+{
+  "id": "sec-SolvingEquations-3-6",
+  "level": "2",
+  "url": "sec-SolvingEquations.html#sec-SolvingEquations-3-6",
+  "type": "Example",
+  "number": "2.2.4",
+  "title": "",
+  "body": "  is a linear equation since each term has (at most) one copy of .  Similarly, is another linear equation since both and have exactly one factor of in them, and has no 's or 's.  Now a non-example: is *not* a linear equation. Here there are two problems (note that just one is enough to disqualify it from being a linear equation): the first term has two variables in it, and . Also the second term has two copies of multiplied together, since by the definition of exponents   "
 },
 {
   "id": "subsec-SolvingOneEquation-6",
@@ -1159,7 +1204,16 @@ var ptx_lunr_docs = [
   "type": "Definition",
   "number": "2.2.9",
   "title": "",
-  "body": "  A system of equations is a set of equations where equality holds in each of these simultaneously; that is, all equations are true at the same time. A solution to a system of equations is values for each variable in the system that make each equation true simultaneously.    The two equations in the previous example are a system of equations. We know that two coffees and one pizza burger coming to $9 is true, and we also know that similarly for the other equation. So both equations are true simultaneously.   "
+  "body": "  A system of equations is a set of equations that we consider together. A solution to a system of equations is values for each variable in the system that make each equation true simultaneously.   "
+},
+{
+  "id": "subsec-SystemsOfEquations-7",
+  "level": "2",
+  "url": "sec-SolvingEquations.html#subsec-SystemsOfEquations-7",
+  "type": "Example",
+  "number": "2.2.10",
+  "title": "",
+  "body": " The two equations in the previous example are a system of equations. We know that two coffees and one pizza burger coming to $9 is true, and we also know that similarly for the other equation. So both equations are true simultaneously.  "
 },
 {
   "id": "subsec-Substitution-2",
@@ -1222,7 +1276,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "2.2.16",
   "title": "",
-  "body": " Let's solve the system    We will eliminate the variable . Note that in Equation I the coefficient of is 3, and in Equation II it is -1. We want to eliminate this variable, so we need to multiply our equation by a number so that the coefficients of in both equations are equal in magnitude and of opposite sign. To make them opposites, we can multiply Equation II by 3:    Now Equation I is and our new equation is . If we add them, the -terms cancel:   Note that we need to add both the left hand sides and right hand sides together.    Now we can solve this equation using our usual methods for one equation and one variable.   Having found , we can now substitute into either original equation. Using Equation II:      Therefore, the solution is . Each step used only arithmetic operations on both sides of the equations and the fact that adding or subtracting equal quantities preserves equality—so the “elimination” of left us with a single-variable equation. We could have eliminated instead and we would, of course, find the same solution to this system.  "
+  "body": " Let's solve the system    We will eliminate the variable . Note that in Equation I the coefficient of is 3, and in Equation II it is -1. We want to eliminate this variable, so we need to multiply our equation by a number so that the coefficients of in both equations are equal in magnitude and of opposite sign. To make them opposites, we can multiply Equation II by 3:    Now Equation I is and our new equation is . If we add them, the -terms cancel:   Note that we need to add both the left hand sides and right hand sides together.    Now we can solve this equation using our usual methods for one equation and one variable.   Having found , we can now substitute into either original equation. Using Equation II:      Therefore, the solution is . Each step used only arithmetic operations on both sides of the equations and the fact that adding or subtracting equal quantities preserves equality so the elimination of left us with a single-variable equation. We could have eliminated instead and we would, of course, find the same solution to this system.  "
 },
 {
   "id": "sec-SolvingEquations-8-3",
@@ -1231,7 +1285,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "2.2.17",
   "title": "",
-  "body": " Consider the following system:    Solve this system using either substitution or elimination. What do you notice?   Did you see that both of the variables are eliminated at the same time? In fact, you'll end up with some nonsense equation like or or some other obvious nonsense (depending on how you tried to solve the system). For what values of does your nonsense equation hold? None! So in this case there are exactly no solutions.  In fact, you may have noticed that if we divided Equation II by -2 we obtain the system  There is no way that can equal both 7 and -2 at the same time.   "
+  "body": "  Consider the following system:    Solve this system using either substitution or elimination. What do you notice?    Did you see that both of the variables are eliminated at the same time? For example, adding twice the first equation to the second gives . For what values of does your nonsense equation hold? None! So in this case there are exactly no solutions.  In fact, you may have noticed that if we divided Equation II by -2 we obtain the system  There is no way that can equal both 7 and -2 at the same time.   "
 },
 {
   "id": "sec-SolvingEquations-8-4",
@@ -1249,7 +1303,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "2.2.19",
   "title": "",
-  "body": "Consider the following system:    Solve this system using either substitution or elimination. What do you notice?   Like the previous example, both variables are eliminated at the same time. However, unlike the example above, here we're left with an equation that is always true, like or or something similar. This means that introducing the second equation did not reduce the number of solutions for this system. In fact, we're free to choose one of or and then we can determine the other. For example if then you can check that . So we have infinitely many pairs of numbers that solve this system.  Can you find three other pairs of numbers that are solutions?  In fact, you may have noticed that if we divided Equation II by 2 we obtain the system  Of course, this is just two copies of the same equation!  "
+  "body": " Consider the following system:    Solve this system using either substitution or elimination. What do you notice?    Like the previous example, both variables are eliminated at the same time. However, unlike the example above, here we're left with an equation that is always true, like or or something similar. This means that introducing the second equation did not reduce the number of solutions for this system. In fact, we're free to choose one of or and then we can determine the other. For example if then you can check that . So we have infinitely many pairs of numbers that solve this system.  Can you find three other pairs of numbers that are solutions?  In fact, you may have noticed that if we divided Equation II by 2 we obtain the system  Of course, this is just two copies of the same equation!  "
 },
 {
   "id": "sec-SolvingEquations-8-6",
@@ -1261,301 +1315,292 @@ var ptx_lunr_docs = [
   "body": " Make two different systems of two equations with two variables that have infinitely many solutions. Try to solve them using both substitution and elimination to see what happens. Then find at least two different solutions for each system you made. "
 },
 {
-  "id": "FutureIdeas",
+  "id": "EquationsAndProblemSolving-4",
   "level": "1",
-  "url": "FutureIdeas.html",
-  "type": "Section",
+  "url": "EquationsAndProblemSolving-4.html",
+  "type": "Exercises",
   "number": "2.3",
-  "title": "Future Section Ideas",
-  "body": " Future Section Ideas  What if the equation is more complicated? Ideas? Trial and error\/factoring\/etc.  Using technology.  The \"work\" in solving a problem is setting it up correctly (usually in the language of algebra, but other ways too)    Some problem solving strategies and techniques. Try to find something \"better\" than Polya. Include some problems to solve, of course, and try to include problems of a similar difficulty throughout. Discussion on patterns (with reference to if-then statements). INCLUDE EXPLORATION, TRANSLATING INTO ALGEBRA, SHOWING MULTIPLE METHODS.  Translating. Focus on testing with simple examples, defining your variables. Using equality to substitute. Exploration to find formula for situation.  Open ended problems: going from examples to conjecture to \"proof\". HIGHLIGHT MANY WAYS OF PROVING!  "
-},
-{
-  "id": "EquationsAndProblemSolving-5",
-  "level": "1",
-  "url": "EquationsAndProblemSolving-5.html",
-  "type": "Section",
-  "number": "2.4",
   "title": "Supplementary Exercises",
-  "body": " Supplementary Exercises   Equality Questions     Is the equality true? Explain.         For the next two questions, consider the following relationships: let , , .      In the following process, label each step with the property of equality or arithmetic rule used to reach it.         If , , , find as defined above.      Prove that all three properties of equality hold for the biconditional statement \" if and only if .\"      Prove that set equality is reflexive, transitive, and symmetric.      Which properties (of reflexive, transitive, symmetric) hold for the following relations? Do they always hold, never hold, or only hold for some inputs? Show they always hold with a proof, or show a counterexample if they do not always hold.            Formulate a relationship that exhibits the given property, but neither of the other two.   Reflexivity.  Transitivity.  Symmetry.       Determine whether each set equality is true or not.                Problem Solving Questions    Solving a system by graphing  One way to solve systems of equations is to graph each equation on the same axes; their intersection point(s) are common solutions to the system. The following example illustrates this approach.  Consider the system , . We first solve each equation for the same variable (here, ) to make graphing straightforward.         The graphs of and .    From the graph, the lines intersect at , so the solution is , . You can verify by substitution into the original equations. The choice to solve for was arbitrary—solving for would lead to the same intersection point.  Conceptually, solving a system means finding values that satisfy all equations simultaneously. Points on a graph represent solutions to their respective equations; intersections represent common solutions. While graphing gives geometric insight, algebraic methods (substitution or elimination) are usually faster, especially for systems with more than two variables.      For the following four questions, use the following equations (with constants and variables ):         Identify the terms in each equation.      For each term involving a variable, identify the variable(s) and coefficient.      For each equation, identify the constant(s).      For each equation, determine whether it is linear or not. Justify briefly.      Define any necessary variables and write an equation to represent each word problem.   Henry started with 7 barrels of maple syrup and receives 4 more every week. How many weeks until he has 63 barrels?  Zach spent \\$219.80 on frozen pizzas; each costs \\$7.85. How many pizzas did he buy?  Harris buys Rory’s (380 g, 47 pretzels per bag) and Pete’s (400 g, 39 pretzels per bag). He has 493 pretzels totaling 4240 g. How many bags of each?       Blueberry muffins cost \\$2 and chocolate chip muffins cost \\$3 at Jolene’s bakery. Chris spent \\$27 buying only these muffins. How many different ordered pairs of blueberry\/chocolate chip muffin counts are possible? How do you know you found them all?      For each equation\/system, write a word problem that would be solved by it.     ,       Solve each system by elimination.   ,  ,  ,  ,       By which process is the following system being solved? How do you know?             Determine whether each equation\/system can be solved over the reals. If so, describe the solution set’s form (unique, none, or infinitely many). Explain how you know.   ,  ,  ,       Jonah solved , and found , . How could he check his answer? Check it, and if incorrect, find the correct solution.      Identify the errors (if any) in each solution and find the correct solution.    System: ,       System: ,           The system , has no solutions. Explain graphically why.       Explanatory and Critical Thinking Questions     A student says: “Graphing is always the best way to solve systems of equations, because you can see the answer directly.” Do you agree or disagree? Explain when graphing is helpful, and when other methods (substitution, elimination) are more practical.      Another student claims: “If two equations look different, then they must have different solution sets.” Give a counterexample, and explain why equations can look different but still represent the same line or same set of solutions.      Consider the system , . A student concludes that there is exactly one solution because the equations are not identical. Explain the flaw in this reasoning, and describe the actual solution set.      A student is solving by elimination and subtracts one equation from another incorrectly, losing a variable in the process. How can you recognize when an algebraic error has happened, and how does checking with substitution into the original system help?      Explain the difference between “an equation has no solution,” “a system has infinitely many solutions,” and “a system has exactly one solution.” Give an example of each, and explain how you would recognize it graphically and algebraically.      Consider the equation . A student says: “We can solve this and find .” Explain why this equation cannot be solved for a single , and describe what it means for a system or equation to be inconsistent.      Word problems require translating between language and algebra. Take the sentence: “The sum of two numbers is 30, and one number is 4 greater than the other.” Explain how to define variables, write equations, and check that the system models the words correctly.      "
+  "body": " Supplementary Exercises   Equality Questions    Is the equality true? Explain.         For the next two questions, consider the following relationships: let , , .      In the following process, label each step with the property of equality or arithmetic rule used to reach it.         If , , , find as defined above.      Prove that all three properties of equality hold for the biconditional statement \" if and only if .\"      Prove that set equality is reflexive, transitive, and symmetric.      Which properties (of reflexive, transitive, symmetric) hold for the following relations? Do they always hold, never hold, or only hold for some inputs? Show they always hold with a proof, or show a counterexample if they do not always hold.            Formulate a relationship that exhibits the given property, but neither of the other two.   Reflexivity.  Transitivity.  Symmetry.       Determine whether each set equality is true or not.               Problem Solving Questions     Solving a system by graphing  One way to solve systems of equations is to graph each equation on the same axes; their intersection point(s) are common solutions to the system. The following example illustrates this approach.  Consider the system , . We first solve each equation for the same variable (here, ) to make graphing straightforward.         The graphs of and .    From the graph, the lines intersect at , so the solution is , . You can verify by substitution into the original equations. The choice to solve for was arbitrary solving for would lead to the same intersection point.  Conceptually, solving a system means finding values that satisfy all equations simultaneously. Points on a graph represent solutions to their respective equations; intersections represent common solutions. While graphing gives geometric insight, algebraic methods (substitution or elimination) are usually faster, especially for systems with more than two variables.      For the following four questions, use the following equations (with constants and variables ):         Identify the terms in each equation.      For each term involving a variable, identify the variable(s) and coefficient.      For each equation, identify the constant(s).      For each equation, determine whether it is linear or not. Justify briefly.      Define any necessary variables and write an equation to represent each word problem.   Henry started with 7 barrels of maple syrup and receives 4 more every week. How many weeks until he has 63 barrels?  Zach spent $219.80 on frozen pizzas; each costs $7.85. How many pizzas did he buy?  Harris buys Rory's (380 g, 47 pretzels per bag) and Pete's (400 g, 39 pretzels per bag). He has 493 pretzels totaling 4240 g. How many bags of each?       Blueberry muffins cost $2 and chocolate chip muffins cost $3 at Jolene's bakery. Chris spent $27 buying only these muffins. How many different ordered pairs of blueberry\/chocolate chip muffin counts are possible? How do you know you found them all?      For each equation\/system, write a word problem that would be solved by it.     ,       Solve each system by elimination.   ,  ,  ,  ,       By which process is the following system being solved? How do you know?             Determine whether each equation\/system can be solved over the reals. If so, describe the solution set's form (unique, none, or infinitely many). Explain how you know.   ,  ,  ,       Jonah solved , and found , . How could he check his answer? Check it, and if incorrect, find the correct solution.      Identify the errors (if any) in each solution and find the correct solution.    System: ,       System: ,           The system , has no solutions. Explain graphically why.      Explanatory and Critical Thinking Questions    A student says: Graphing is always the best way to solve systems of equations, because you can see the answer directly. Do you agree or disagree? Explain when graphing is helpful, and when other methods (substitution, elimination) are more practical.      Another student claims: If two equations look different, then they must have different solution sets. Give a counterexample, and explain why equations can look different but still represent the same line or same set of solutions.      Consider the system , . A student concludes that there is exactly one solution because the equations are not identical. Explain the flaw in this reasoning, and describe the actual solution set.      A student is solving by elimination and subtracts one equation from another incorrectly, losing a variable in the process. How can you recognize when an algebraic error has happened, and how does checking with substitution into the original system help?      Explain the difference between an equation has no solution,  a system has infinitely many solutions, and a system has exactly one solution. Give an example of each, and explain how you would recognize it graphically and algebraically.      Consider the equation . A student says: We can solve this and find . Explain why this equation cannot be solved for a single , and describe what it means for a system or equation to be inconsistent.      Word problems require translating between language and algebra. Take the sentence: The sum of two numbers is 30, and one number is 4 greater than the other. Explain how to define variables, write equations, and check that the system models the words correctly.     "
 },
 {
-  "id": "equality-problems-2-1",
+  "id": "equality-problems-2",
   "level": "2",
-  "url": "EquationsAndProblemSolving-5.html#equality-problems-2-1",
+  "url": "EquationsAndProblemSolving-4.html#equality-problems-2",
   "type": "Exercise",
-  "number": "2.4.1.1",
+  "number": "2.3.1",
   "title": "",
   "body": "  Is the equality true? Explain.      "
 },
 {
-  "id": "equality-problems-2-2",
+  "id": "equality-problems-3",
   "level": "2",
-  "url": "EquationsAndProblemSolving-5.html#equality-problems-2-2",
+  "url": "EquationsAndProblemSolving-4.html#equality-problems-3",
   "type": "Exercise",
-  "number": "2.4.1.2",
+  "number": "2.3.2",
   "title": "",
   "body": "  For the next two questions, consider the following relationships: let , , .   "
 },
 {
-  "id": "equality-problems-2-3",
+  "id": "equality-problems-4",
   "level": "2",
-  "url": "EquationsAndProblemSolving-5.html#equality-problems-2-3",
+  "url": "EquationsAndProblemSolving-4.html#equality-problems-4",
   "type": "Exercise",
-  "number": "2.4.1.3",
+  "number": "2.3.3",
   "title": "",
   "body": "  In the following process, label each step with the property of equality or arithmetic rule used to reach it.      "
 },
 {
-  "id": "equality-problems-2-4",
+  "id": "equality-problems-5",
   "level": "2",
-  "url": "EquationsAndProblemSolving-5.html#equality-problems-2-4",
+  "url": "EquationsAndProblemSolving-4.html#equality-problems-5",
   "type": "Exercise",
-  "number": "2.4.1.4",
+  "number": "2.3.4",
   "title": "",
   "body": "  If , , , find as defined above.   "
 },
 {
-  "id": "equality-problems-2-5",
+  "id": "equality-problems-6",
   "level": "2",
-  "url": "EquationsAndProblemSolving-5.html#equality-problems-2-5",
+  "url": "EquationsAndProblemSolving-4.html#equality-problems-6",
   "type": "Exercise",
-  "number": "2.4.1.5",
+  "number": "2.3.5",
   "title": "",
   "body": "  Prove that all three properties of equality hold for the biconditional statement \" if and only if .\"   "
 },
 {
-  "id": "equality-problems-2-6",
+  "id": "equality-problems-7",
   "level": "2",
-  "url": "EquationsAndProblemSolving-5.html#equality-problems-2-6",
+  "url": "EquationsAndProblemSolving-4.html#equality-problems-7",
   "type": "Exercise",
-  "number": "2.4.1.6",
+  "number": "2.3.6",
   "title": "",
   "body": "  Prove that set equality is reflexive, transitive, and symmetric.   "
 },
 {
-  "id": "equality-problems-2-7",
+  "id": "equality-problems-8",
   "level": "2",
-  "url": "EquationsAndProblemSolving-5.html#equality-problems-2-7",
+  "url": "EquationsAndProblemSolving-4.html#equality-problems-8",
   "type": "Exercise",
-  "number": "2.4.1.7",
+  "number": "2.3.7",
   "title": "",
   "body": "  Which properties (of reflexive, transitive, symmetric) hold for the following relations? Do they always hold, never hold, or only hold for some inputs? Show they always hold with a proof, or show a counterexample if they do not always hold.         "
 },
 {
-  "id": "equality-problems-2-8",
+  "id": "equality-problems-9",
   "level": "2",
-  "url": "EquationsAndProblemSolving-5.html#equality-problems-2-8",
+  "url": "EquationsAndProblemSolving-4.html#equality-problems-9",
   "type": "Exercise",
-  "number": "2.4.1.8",
+  "number": "2.3.8",
   "title": "",
   "body": "  Formulate a relationship that exhibits the given property, but neither of the other two.   Reflexivity.  Transitivity.  Symmetry.    "
 },
 {
-  "id": "equality-problems-2-9",
+  "id": "equality-problems-10",
   "level": "2",
-  "url": "EquationsAndProblemSolving-5.html#equality-problems-2-9",
+  "url": "EquationsAndProblemSolving-4.html#equality-problems-10",
   "type": "Exercise",
-  "number": "2.4.1.9",
+  "number": "2.3.9",
   "title": "",
   "body": "  Determine whether each set equality is true or not.            "
 },
 {
   "id": "ex-probsolv-graphing",
   "level": "2",
-  "url": "EquationsAndProblemSolving-5.html#ex-probsolv-graphing",
+  "url": "EquationsAndProblemSolving-4.html#ex-probsolv-graphing",
   "type": "Example",
-  "number": "2.4.1",
+  "number": "2.3.1",
   "title": "Solving a system by graphing.",
-  "body": " Solving a system by graphing  One way to solve systems of equations is to graph each equation on the same axes; their intersection point(s) are common solutions to the system. The following example illustrates this approach.  Consider the system , . We first solve each equation for the same variable (here, ) to make graphing straightforward.         The graphs of and .    From the graph, the lines intersect at , so the solution is , . You can verify by substitution into the original equations. The choice to solve for was arbitrary—solving for would lead to the same intersection point.  Conceptually, solving a system means finding values that satisfy all equations simultaneously. Points on a graph represent solutions to their respective equations; intersections represent common solutions. While graphing gives geometric insight, algebraic methods (substitution or elimination) are usually faster, especially for systems with more than two variables.  "
+  "body": " Solving a system by graphing  One way to solve systems of equations is to graph each equation on the same axes; their intersection point(s) are common solutions to the system. The following example illustrates this approach.  Consider the system , . We first solve each equation for the same variable (here, ) to make graphing straightforward.         The graphs of and .    From the graph, the lines intersect at , so the solution is , . You can verify by substitution into the original equations. The choice to solve for was arbitrary solving for would lead to the same intersection point.  Conceptually, solving a system means finding values that satisfy all equations simultaneously. Points on a graph represent solutions to their respective equations; intersections represent common solutions. While graphing gives geometric insight, algebraic methods (substitution or elimination) are usually faster, especially for systems with more than two variables.  "
 },
 {
   "id": "ps-given-list",
   "level": "2",
-  "url": "EquationsAndProblemSolving-5.html#ps-given-list",
+  "url": "EquationsAndProblemSolving-4.html#ps-given-list",
   "type": "Exercise",
-  "number": "2.4.2.1",
+  "number": "2.3.10",
   "title": "",
   "body": "  For the following four questions, use the following equations (with constants and variables ):      "
 },
 {
   "id": "ps-identify-terms",
   "level": "2",
-  "url": "EquationsAndProblemSolving-5.html#ps-identify-terms",
+  "url": "EquationsAndProblemSolving-4.html#ps-identify-terms",
   "type": "Exercise",
-  "number": "2.4.2.2",
+  "number": "2.3.11",
   "title": "",
   "body": "  Identify the terms in each equation.   "
 },
 {
   "id": "ps-identify-coeffs",
   "level": "2",
-  "url": "EquationsAndProblemSolving-5.html#ps-identify-coeffs",
+  "url": "EquationsAndProblemSolving-4.html#ps-identify-coeffs",
   "type": "Exercise",
-  "number": "2.4.2.3",
+  "number": "2.3.12",
   "title": "",
   "body": "  For each term involving a variable, identify the variable(s) and coefficient.   "
 },
 {
   "id": "ps-identify-consts",
   "level": "2",
-  "url": "EquationsAndProblemSolving-5.html#ps-identify-consts",
+  "url": "EquationsAndProblemSolving-4.html#ps-identify-consts",
   "type": "Exercise",
-  "number": "2.4.2.4",
+  "number": "2.3.13",
   "title": "",
   "body": "  For each equation, identify the constant(s).   "
 },
 {
   "id": "ps-linear-or-not",
   "level": "2",
-  "url": "EquationsAndProblemSolving-5.html#ps-linear-or-not",
+  "url": "EquationsAndProblemSolving-4.html#ps-linear-or-not",
   "type": "Exercise",
-  "number": "2.4.2.5",
+  "number": "2.3.14",
   "title": "",
   "body": "  For each equation, determine whether it is linear or not. Justify briefly.   "
 },
 {
   "id": "ps-write-equations-from-words",
   "level": "2",
-  "url": "EquationsAndProblemSolving-5.html#ps-write-equations-from-words",
+  "url": "EquationsAndProblemSolving-4.html#ps-write-equations-from-words",
   "type": "Exercise",
-  "number": "2.4.2.6",
+  "number": "2.3.15",
   "title": "",
-  "body": "  Define any necessary variables and write an equation to represent each word problem.   Henry started with 7 barrels of maple syrup and receives 4 more every week. How many weeks until he has 63 barrels?  Zach spent \\$219.80 on frozen pizzas; each costs \\$7.85. How many pizzas did he buy?  Harris buys Rory’s (380 g, 47 pretzels per bag) and Pete’s (400 g, 39 pretzels per bag). He has 493 pretzels totaling 4240 g. How many bags of each?    "
+  "body": "  Define any necessary variables and write an equation to represent each word problem.   Henry started with 7 barrels of maple syrup and receives 4 more every week. How many weeks until he has 63 barrels?  Zach spent $219.80 on frozen pizzas; each costs $7.85. How many pizzas did he buy?  Harris buys Rory's (380 g, 47 pretzels per bag) and Pete's (400 g, 39 pretzels per bag). He has 493 pretzels totaling 4240 g. How many bags of each?    "
 },
 {
   "id": "ps-coin-combos",
   "level": "2",
-  "url": "EquationsAndProblemSolving-5.html#ps-coin-combos",
+  "url": "EquationsAndProblemSolving-4.html#ps-coin-combos",
   "type": "Exercise",
-  "number": "2.4.2.7",
+  "number": "2.3.16",
   "title": "",
-  "body": "  Blueberry muffins cost \\$2 and chocolate chip muffins cost \\$3 at Jolene’s bakery. Chris spent \\$27 buying only these muffins. How many different ordered pairs of blueberry\/chocolate chip muffin counts are possible? How do you know you found them all?   "
+  "body": "  Blueberry muffins cost $2 and chocolate chip muffins cost $3 at Jolene's bakery. Chris spent $27 buying only these muffins. How many different ordered pairs of blueberry\/chocolate chip muffin counts are possible? How do you know you found them all?   "
 },
 {
   "id": "ps-make-word-problems",
   "level": "2",
-  "url": "EquationsAndProblemSolving-5.html#ps-make-word-problems",
+  "url": "EquationsAndProblemSolving-4.html#ps-make-word-problems",
   "type": "Exercise",
-  "number": "2.4.2.8",
+  "number": "2.3.17",
   "title": "",
   "body": "  For each equation\/system, write a word problem that would be solved by it.     ,    "
 },
 {
   "id": "ps-elimination-solve",
   "level": "2",
-  "url": "EquationsAndProblemSolving-5.html#ps-elimination-solve",
+  "url": "EquationsAndProblemSolving-4.html#ps-elimination-solve",
   "type": "Exercise",
-  "number": "2.4.2.9",
+  "number": "2.3.18",
   "title": "",
   "body": "  Solve each system by elimination.   ,  ,  ,  ,    "
 },
 {
   "id": "ps-identify-method",
   "level": "2",
-  "url": "EquationsAndProblemSolving-5.html#ps-identify-method",
+  "url": "EquationsAndProblemSolving-4.html#ps-identify-method",
   "type": "Exercise",
-  "number": "2.4.2.10",
+  "number": "2.3.19",
   "title": "",
   "body": "  By which process is the following system being solved? How do you know?          "
 },
 {
   "id": "ps-solvability",
   "level": "2",
-  "url": "EquationsAndProblemSolving-5.html#ps-solvability",
+  "url": "EquationsAndProblemSolving-4.html#ps-solvability",
   "type": "Exercise",
-  "number": "2.4.2.11",
+  "number": "2.3.20",
   "title": "",
-  "body": "  Determine whether each equation\/system can be solved over the reals. If so, describe the solution set’s form (unique, none, or infinitely many). Explain how you know.   ,  ,  ,    "
+  "body": "  Determine whether each equation\/system can be solved over the reals. If so, describe the solution set's form (unique, none, or infinitely many). Explain how you know.   ,  ,  ,    "
 },
 {
   "id": "ps-check-solution",
   "level": "2",
-  "url": "EquationsAndProblemSolving-5.html#ps-check-solution",
+  "url": "EquationsAndProblemSolving-4.html#ps-check-solution",
   "type": "Exercise",
-  "number": "2.4.2.12",
+  "number": "2.3.21",
   "title": "",
   "body": "  Jonah solved , and found , . How could he check his answer? Check it, and if incorrect, find the correct solution.   "
 },
 {
   "id": "ps-find-errors",
   "level": "2",
-  "url": "EquationsAndProblemSolving-5.html#ps-find-errors",
+  "url": "EquationsAndProblemSolving-4.html#ps-find-errors",
   "type": "Exercise",
-  "number": "2.4.2.13",
+  "number": "2.3.22",
   "title": "",
   "body": "  Identify the errors (if any) in each solution and find the correct solution.    System: ,       System: ,        "
 },
 {
   "id": "ps-no-solution-graph",
   "level": "2",
-  "url": "EquationsAndProblemSolving-5.html#ps-no-solution-graph",
+  "url": "EquationsAndProblemSolving-4.html#ps-no-solution-graph",
   "type": "Exercise",
-  "number": "2.4.2.14",
+  "number": "2.3.23",
   "title": "",
   "body": "  The system , has no solutions. Explain graphically why.   "
 },
 {
-  "id": "problem-solving-explanatory-2-1",
+  "id": "problem-solving-explanatory-2",
   "level": "2",
-  "url": "EquationsAndProblemSolving-5.html#problem-solving-explanatory-2-1",
+  "url": "EquationsAndProblemSolving-4.html#problem-solving-explanatory-2",
   "type": "Exercise",
-  "number": "2.4.3.1",
+  "number": "2.3.24",
   "title": "",
-  "body": "  A student says: “Graphing is always the best way to solve systems of equations, because you can see the answer directly.” Do you agree or disagree? Explain when graphing is helpful, and when other methods (substitution, elimination) are more practical.   "
+  "body": "  A student says: Graphing is always the best way to solve systems of equations, because you can see the answer directly. Do you agree or disagree? Explain when graphing is helpful, and when other methods (substitution, elimination) are more practical.   "
 },
 {
-  "id": "problem-solving-explanatory-2-2",
+  "id": "problem-solving-explanatory-3",
   "level": "2",
-  "url": "EquationsAndProblemSolving-5.html#problem-solving-explanatory-2-2",
+  "url": "EquationsAndProblemSolving-4.html#problem-solving-explanatory-3",
   "type": "Exercise",
-  "number": "2.4.3.2",
+  "number": "2.3.25",
   "title": "",
-  "body": "  Another student claims: “If two equations look different, then they must have different solution sets.” Give a counterexample, and explain why equations can look different but still represent the same line or same set of solutions.   "
+  "body": "  Another student claims: If two equations look different, then they must have different solution sets. Give a counterexample, and explain why equations can look different but still represent the same line or same set of solutions.   "
 },
 {
-  "id": "problem-solving-explanatory-2-3",
+  "id": "problem-solving-explanatory-4",
   "level": "2",
-  "url": "EquationsAndProblemSolving-5.html#problem-solving-explanatory-2-3",
+  "url": "EquationsAndProblemSolving-4.html#problem-solving-explanatory-4",
   "type": "Exercise",
-  "number": "2.4.3.3",
+  "number": "2.3.26",
   "title": "",
   "body": "  Consider the system , . A student concludes that there is exactly one solution because the equations are not identical. Explain the flaw in this reasoning, and describe the actual solution set.   "
 },
 {
-  "id": "problem-solving-explanatory-2-4",
+  "id": "problem-solving-explanatory-5",
   "level": "2",
-  "url": "EquationsAndProblemSolving-5.html#problem-solving-explanatory-2-4",
+  "url": "EquationsAndProblemSolving-4.html#problem-solving-explanatory-5",
   "type": "Exercise",
-  "number": "2.4.3.4",
+  "number": "2.3.27",
   "title": "",
   "body": "  A student is solving by elimination and subtracts one equation from another incorrectly, losing a variable in the process. How can you recognize when an algebraic error has happened, and how does checking with substitution into the original system help?   "
 },
 {
-  "id": "problem-solving-explanatory-2-5",
+  "id": "problem-solving-explanatory-6",
   "level": "2",
-  "url": "EquationsAndProblemSolving-5.html#problem-solving-explanatory-2-5",
+  "url": "EquationsAndProblemSolving-4.html#problem-solving-explanatory-6",
   "type": "Exercise",
-  "number": "2.4.3.5",
+  "number": "2.3.28",
   "title": "",
-  "body": "  Explain the difference between “an equation has no solution,” “a system has infinitely many solutions,” and “a system has exactly one solution.” Give an example of each, and explain how you would recognize it graphically and algebraically.   "
+  "body": "  Explain the difference between an equation has no solution,  a system has infinitely many solutions, and a system has exactly one solution. Give an example of each, and explain how you would recognize it graphically and algebraically.   "
 },
 {
-  "id": "problem-solving-explanatory-2-6",
+  "id": "problem-solving-explanatory-7",
   "level": "2",
-  "url": "EquationsAndProblemSolving-5.html#problem-solving-explanatory-2-6",
+  "url": "EquationsAndProblemSolving-4.html#problem-solving-explanatory-7",
   "type": "Exercise",
-  "number": "2.4.3.6",
+  "number": "2.3.29",
   "title": "",
-  "body": "  Consider the equation . A student says: “We can solve this and find .” Explain why this equation cannot be solved for a single , and describe what it means for a system or equation to be inconsistent.   "
+  "body": "  Consider the equation . A student says: We can solve this and find . Explain why this equation cannot be solved for a single , and describe what it means for a system or equation to be inconsistent.   "
 },
 {
-  "id": "problem-solving-explanatory-2-7",
+  "id": "problem-solving-explanatory-8",
   "level": "2",
-  "url": "EquationsAndProblemSolving-5.html#problem-solving-explanatory-2-7",
+  "url": "EquationsAndProblemSolving-4.html#problem-solving-explanatory-8",
   "type": "Exercise",
-  "number": "2.4.3.7",
+  "number": "2.3.30",
   "title": "",
-  "body": "  Word problems require translating between language and algebra. Take the sentence: “The sum of two numbers is 30, and one number is 4 greater than the other.” Explain how to define variables, write equations, and check that the system models the words correctly.   "
+  "body": "  Word problems require translating between language and algebra. Take the sentence: The sum of two numbers is 30, and one number is 4 greater than the other. Explain how to define variables, write equations, and check that the system models the words correctly.   "
 },
 {
   "id": "sec-2_1NumberSystemsAndPlaceValue",
@@ -1564,7 +1609,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "3.1",
   "title": "Number Systems And Place Value",
-  "body": " Number Systems And Place Value   Learning Objectives   In this section, you will explore how different number systems represent quantities and how place value enables efficient computation and understanding of large and small numbers.    Explain the role of numerals, digits, and place value in representing quantities.  Describe how base systems work, including regrouping in different bases.  Convert numbers between base ten and other bases.  Express numbers in expanded form using powers of the base.  Understand the historical development and choices behind different numeration systems.    Place value is a very important concept that allows us to write down very large (and very small) numbers in a small amount of space. If we didn't have the concept of place value, we could simply (but not usefully) use the number of \"ticks\" we wanted to write down to represent that number. For example, if we wanted to write down \"twenty\" we would do something like the following:    20 tick marks    And if we want to represent the number \"one hundred and twelve\" we would write:    112 tick marks    You can see how difficult it would be to write down and understand large numbers, or to easily do operations with them, like addition, subtraction, multiplication, and division.  The idea of place value is incredibly powerful. It allows us to represent quantities with something more compact and useful than \"a bunch of ticks\". For example, the number ten is (usually) represented by 10, which is really a 1 followed by a 0. In this chapter, we'll talk about the concept of place value, what we need in order to be able to express any number using the idea of place value (called a numeration system), and how we can use the ideas of place value to easily add, subtract, multiply, and divide whole numbers.   Introduction to Number Systems  Consider the following objects:    5 tick marks    In order to work with the idea of quantities, we want some symbol to represent this number of quantities, and other numbers of quantities too. In the Western world (and much of the rest of the world too) we've chosen the symbol \"5\" to represent these quantities. Note that it doesn't mean these particular five things, but simply the idea of having that many of anything.    A numeral is a representation of a quantity of some type.    Note the difference between a numeral and a number: a number is the actual amount, whereas a numeral is some symbol that represents this amount.  Numerals, however important as they are to being able to work with and understand quantities, aren't enough. Just imagine if we had a completely unique symbol for every whole number there is, and there are infinitely many so this is impossible anyway. So, we use the idea of place to represent any number we like using a finite (and usually small) amount of symbols.  Think about why we write the number \"eleven\" with the numerals 11. What does this actually mean? We have two 1's, but they're playing different roles solely due to their location in the numeral. The leftmost 1 means \"one ten\" and the rightmost 1 means \"one one\". So, really, we read that number as \"one ten and one one,\" whose number happens to have the name \"eleven\".  For a number system using place value to indicate a number, we need to have a few necessary things:   A symbol for indicating zero and a symbol for indicating one    A set of unique numeral symbols, digits for representing consecutive numbers (beginning with zero and one) without the concept of place value.     Note that is called the base of our number system. For example, our base ten number system has the digits and any number larger than nine we can represent using the place of digits.  Note that in base , and So, for example, in base the digit set is . Note that these are all the possible remainders when dividing whole numbers by 7.  How does place value work? Let's see what happens as we count up from one to twelve:    Counting from 1 to 12 using counting blocks    The idea is that once we reach nine ticks, we \"run out\" of digits to express any larger numbers with their own symbol. So, we group ten of these together to make one \"ten\" and we express this as a digit to the left of the ones place.  Similarly, let's count from ninety-seven to one hundred-three:    Counting from 97 to 103 using counting blocks    You can see once we add an additional tick (or one) to ninety-nine, we then have ten ones. So we regroup those ones to one ten. Now this gives us ten tens, and since we have ten of those, we need to regroup them into a new place, called the hundreds place.  We'll look at models of multiplication and exponents in a later place in the book, but we will rely on our intuition about multiplication and our knowledge of exponents to help us talk about place value. We know that in our base ten number system, we group ten of one place to make one of the next place. We start with the ones place, which we can express as , as any non-zero number to the power of is (we will see why later.) So we know that we can express the tens place as 10 ones (remembering that an exponent of 1 is the same as having no exponent). We can also think of a \"long\" as being a one-dimensional object; that dimension being length.  Similarly we group 10 tens to make one hundred: . Similarly to a \"long\" we can view the hundred \"square\" as a two dimensional object, with length and width. Hopefully you are noticing the relationship to the exponent of the place.  We group 10 hundreds to make one thousand: . Similarly to a \"long\" and \"square\" we can view the thousand \"cube\" as a three dimensional object, with length, width, and depth.  As we can really only think in three dimensions well (some mathematicians can visualize some higher dimensions, but not too many!), we can't think of a ten-thousand as a four-dimensional object. However, we can \"reunitize\" and think of the thousand as a new type of unit. Then, one ten-thousand can be visualized as a \"long\" made up of ten thousands, a hundred-thousand can be viewed as a square made up of ten ten-thousands, or equivalently one hundred thousand cubes. We \"reunitize\" again when we hit one million, and reunitize after every three places. This may be why we decided to express places in \"name\", \"ten-name\", and \"hundred-name\".  This idea of expressing a number in its places will be very helpful later on. For example we can write   We call this the expanded place form of a number. Note that we write as and as to highlight the pattern of decreasing exponents as you move from left to right.  A good question is \"is there anything special about regrouping in units of ten ?\" or in the language of number systems \"why do we use base ten?\" The answer to this is no! We can indeed have a base of any counting number we like (say in base ) and then regroup once we have of any place. Note that base one is a little different than the others and not very useful so we usually require that .  Let's try writing \"thirteen\" in a few different bases so that you get a feel for what is happening:    Counting blocks of thirteen in different bases    We can write these as the following numerals (note that the base is written as a subscript so that you know what base each number is in. We'll keep this practice up when needed.)   We'll explore different bases as this chapter progresses. To have a solid understanding of place value, you should be able to understand numbers written in any base, and be able to work with other bases when doing arithmetic.  Note that in our examples, we group ones into \"long\" pieces (1-dimensional), then group those longs into squares (2-dimensional), and then group squares into cubes (3-dimensional). In base ten the longs are tens, the squares are hundreds, and the cubes are thousands. A thousand can be thought of as a new kind of \"one\" in three dimensions—one cube of size ten. This helps explain why our place-value language repeats terms like ten, hundred, and thousand as we move up: ten thousand (a line of thousands), hundred thousand (a square of thousands), and million (a cube of thousands), and so on.  The idea of expanded place form extends to any base too. For example, we can write in its expanded place form: . Remember we are thinking in base eight, so is the number in base ten, is the number in base ten, and so on. To avoid any confusion, we'll only use the words \"tens\", \"hundreds\", etc to refer to base ten, and block names like \"longs\", \"squares\", etc to refer to places in any base.  As our number system is base ten, we almost have too much \"muscle memory\" to be able to think about how place value works, and how our algorithms for doing arithmetic work. So we'll frequently change to other bases for this chapter.     Converting From Base Ten  Let's think about how to change from one base to another.   Let's start in base ten. Suppose we wanted to write the base ten number 25 in base four. We can start by thinking to breaking up all of the base ten groupings into single ones:    Expressing 2 tens and 5 ones as 25 ones in base ten blocks    Then, we can make as many groups of four ones (longs) as possible (we'll regroup those later):  There! We've made six longs, and we have 1 one left over. Now we have more than four longs so let's regroup four of them into one sixteen (square):    Regrouping 25 ones into 6 longs and 1 one in base four    Now, we have 1 square, 2 longs, and 1 one. So we can write this number as .    Regrouping 6 longs and 1 one as 1 square 2 longs and 1 one in base four     Let's do one more example:   Let's write the number 77 in base five. First, we make as many groups of five as we can:    Regrouping 77 ones into longs in base five    We have divided the 77 ones into 15 groups of five (longs) with 2 remaining.  Now we group our 15 longs into groups of five, giving us groups of twenty-five, or squares:    Regrouping longs as squares in base five    Now we have 3 squares, and 2 ones. Can we write this as ? No! Be careful here. We are missing a place; we have no fives, so we need to indicate that with the digit 0: so we should write . Note that is 3 fives and 2 ones, which is 17 (in base ten). This is why that 0 digit is important!   Let's analyze the examples above to come up with a procedure to convert any base ten number into a different base.    Divide our base into the number of ones. The remainder is our ones digit.    Take the quotient of the step above and divide our base into that. The remainder is the next digit to the left.    Repeat the previous step until we have a quotient of 0. Then you have your number in the desired base.    Let's view the previous example in terms of division:    Long division of 77 by 5 and relation to base five blocks    Long division of 15 by 5 and relation to base five blocks     Convert the following numbers from base ten to the indicated base:    45 (to base seven)    465 (to base three)    1377 (to base five)    54054 (to base nine)     DO SOLUTIONS FOR THESE      Converting To Base Ten  How can we convert in the other direction? If we have a number in, for example, base six, how can we determine which number it is base ten? Let's look at an example:   Let's look at . What does this mean? Reading from right to left, we have 4 ones, 1 long, 5 squares, and 2 cubes. Longs are 6 ones, squares are ones, and cubes are ones. We can now add all of the ones and group in our usual base ten:   Converting cubes and squares to ones in base six    Converting our base six number to base ten     Let's do one more example:   Let's look at . Here we have 1 one, 0 longs of size , 1 square of size , and similarly 0 , 1 , 0 , 0 , and 1 . So we have:     Just like before, let's determine a method for converting from any base to base ten:   1. Multiply the digits in the place value spot by the value of the place.    Sum these together in usual base ten arithmetic.       Base Twelve  So far, we've only dealt with bases of ten or less. But there's nothing stopping us from dealing with bases larger than ten. The only thing is that we, so far, only have digits for numbers from 0 to 9. If we're not allowed to regroup until we have twelve things (ones, longs, etc) we need new digits to represent the numbers \"ten\" and \"eleven\". There aren't any really standard choices for these digits, but let's choose \"A\" to mean \"ten\" and \"B\" to mean \"eleven\".  To get a feel for base twelve, let's count in base twelve, starting at one, and going to fifteen.    Counting to fifteen in base twelve blocks    It might take a while to wrap your head around not regrouping when you have ten things, but in base twelve we do not.   Let's convert a base ten number to base twelve to get a feel for it. Let's start with 155 and use our algorithm above.   So 155 in base twelve is . Note that since we have eleven ones remaining, we write that in base twelve as .    Long division of 77 by 5 and relation to base five blocks      Now let's convert a base twelve number to base ten. Let's try . Using the algorithm above:       "
+  "body": " Number Systems And Place Value   Learning Objectives   In this section, you will explore how different number systems represent quantities and how place value enables efficient computation and understanding of large and small numbers.    Explain the role of numerals, digits, and place value in representing quantities.  Describe how base systems work, including regrouping in different bases.  Convert numbers between base ten and other bases.  Express numbers in expanded form using powers of the base.  Understand the historical development and choices behind different numeration systems.     Place value is a very important concept that allows us to write down very large (and very small) numbers in a small amount of space. If we didn't have the concept of place value, we could simply (but not usefully) use the number of \"ticks\" we wanted to write down to represent that number. For example, if we wanted to write down \"twenty\" we would do something like the following:   20 tick marks   And if we want to represent the number \"one hundred and twelve\" we would write:   112 tick marks   You can see how difficult it would be to write down and understand large numbers, or to easily do operations with them, like addition, subtraction, multiplication, and division.  The idea of place value is incredibly powerful. It allows us to represent quantities with something more compact and useful than \"a bunch of ticks\". For example, the number ten is (usually) represented by 10, which is really a 1 followed by a 0. In this chapter, we'll talk about the concept of place value, what we need in order to be able to express any number using the idea of place value (called a numeration system), and how we can use the ideas of place value to easily add, subtract, multiply, and divide whole numbers.    Introduction to Number Systems  Consider the following objects:   5 tick marks   In order to work with the idea of quantities, we want some symbol to represent this number of quantities, and other numbers of quantities too. In the Western world (and much of the rest of the world too) we've chosen the symbol \"5\" to represent these quantities. Note that it doesn't mean these particular five things, but simply the idea of having that many of anything.    A numeral is a representation of a quantity of some type.    Note the difference between a numeral and a number: a number is the actual amount, whereas a numeral is some symbol that represents this amount.  Numerals, however important as they are to being able to work with and understand quantities, aren't enough. Just imagine if we had a completely unique symbol for every whole number there is, and there are infinitely many so this is impossible anyway. So, we use the idea of place to represent any number we like using a finite (and usually small) amount of symbols.  Think about why we write the number \"eleven\" with the numerals 11. What does this actually mean? We have two 1's, but they're playing different roles solely due to their location in the numeral. The leftmost 1 means \"one ten\" and the rightmost 1 means \"one one\". So, really, we read that number as \"one ten and one one,\" whose number happens to have the name \"eleven\".  For a number system using place value to indicate a number, we need to have a few necessary things:   A symbol for indicating zero and a symbol for indicating one    A set of unique numeral symbols, digits for representing consecutive numbers (beginning with zero and one) without the concept of place value.     Note that is called the base of our number system. For example, our base ten number system has the digits and any number larger than nine we can represent using the place of digits.  Note that in base , and So, for example, in base the digit set is . Note that these are all the possible remainders when dividing whole numbers by 7.  How does place value work? Let's see what happens as we count up from one to twelve:   Counting from 1 to 12 using counting blocks   The idea is that once we reach nine ticks, we \"run out\" of digits to express any larger numbers with their own symbol. So, we group ten of these together to make one \"ten\" and we express this as a digit to the left of the ones place.  Similarly, let's count from ninety-seven to one hundred and three:   Counting from 97 to 103 using counting blocks   You can see once we add an additional tick (or one) to ninety-nine, we then have ten ones. So we regroup those ones to one ten. Now this gives us ten tens, and since we have ten of those, we need to regroup them into a new place, called the hundreds place.  We'll look at models of multiplication and exponents in a later place in the book, but we will rely on our intuition about multiplication and our knowledge of exponents to help us talk about place value. We know that in our base ten number system, we group ten of one place to make one of the next place. We start with the ones place, which we can express as , as any non-zero number to the power of is (we will see why later.) So we know that we can express the tens place as 10 ones (remembering that an exponent of 1 is the same as having no exponent). We can also think of a \"long\" as being a one-dimensional object; that dimension being length.  Similarly we group 10 tens to make one hundred: . Similarly to a \"long\" we can view the hundred \"square\" as a two dimensional object, with length and width. Hopefully you are noticing the relationship to the exponent of the place.  We group 10 hundreds to make one thousand: . Similarly to a \"long\" and \"square\" we can view the thousand \"cube\" as a three dimensional object, with length, width, and depth.  As we can really only think in three dimensions well (some mathematicians can visualize some higher dimensions, but not too many!), we can't think of a ten-thousand as a four-dimensional object. However, we can \"reunitize\" and think of the thousand as a new type of unit. Then, one ten-thousand can be visualized as a \"long\" made up of ten thousands, a hundred-thousand can be viewed as a square made up of ten ten-thousands, or equivalently one hundred thousand cubes. We \"reunitize\" again when we hit one million, and reunitize after every three places. This may be why we decided to express places in \"name\", \"ten-name\", and \"hundred-name\".  This idea of expressing a number in its places will be very helpful later on. For example we can write   We call this the expanded place form of a number. Note that we write as and as to highlight the pattern of decreasing exponents as you move from left to right.  A good question is \"is there anything special about regrouping in units of ten ?\" or in the language of number systems \"why do we use base ten?\" The answer to this is no! We can indeed have a base of any counting number we like (say in base ) and then regroup once we have of any place. Note that base one is a little different than the others and not very useful so we usually require that .  Let's try writing \"thirteen\" in a few different bases so that you get a feel for what is happening:   Counting blocks of thirteen in different bases   We can write these as the following numerals (note that the base is written as a subscript so that you know what base each number is in. We'll keep this practice up when needed.)   We'll explore different bases as this chapter progresses. To have a solid understanding of place value, you should be able to understand numbers written in any base, and be able to work with other bases when doing arithmetic.  Note that in our examples, we group ones into \"long\" pieces (1-dimensional), then group those longs into squares (2-dimensional), and then group squares into cubes (3-dimensional). In base ten the longs are tens, the squares are hundreds, and the cubes are thousands. A thousand can be thought of as a new kind of \"one\" in three dimensions—one cube of size ten. This helps explain why our place-value language repeats terms like ten, hundred, and thousand as we move up: ten thousand (a line of thousands), hundred thousand (a square of thousands), and million (a cube of thousands), and so on.  The idea of expanded place form extends to any base too. For example, we can write in its expanded place form: . Remember we are thinking in base eight, so is the number in base ten, is the number in base ten, and so on. To avoid any confusion, we'll only use the words \"tens\", \"hundreds\", etc to refer to base ten, and block names like \"longs\", \"squares\", etc to refer to places in any base.  As our number system is base ten, we almost have too much \"muscle memory\" to be able to think about how place value works, and how our algorithms for doing arithmetic work. So we'll frequently change to other bases for this chapter.     Converting From Base Ten  Let's think about how to change from one base to another.   Let's start in base ten. Suppose we wanted to write the base ten number 25 in base four. We can start by thinking of breaking up all of the base ten groupings into single ones:   Expressing 2 tens and 5 ones as 25 ones in base ten blocks   Then, we can make as many groups of four ones (longs) as possible (we'll regroup those later):  There! We've made six longs, and we have 1 one left over. Now we have more than four longs so let's regroup four of them into one sixteen (square):   Regrouping 25 ones into 6 longs and 1 one in base four   Now, we have 1 square, 2 longs, and 1 one. So we can write this number as .   Regrouping 6 longs and 1 one as 1 square 2 longs and 1 one in base four    Let's do one more example:   Let's write the number 77 in base five. First, we make as many groups of five as we can:   Regrouping 77 ones into longs in base five   We have divided the 77 ones into 15 groups of five (longs) with 2 remaining.  Now we group our 15 longs into groups of five, giving us groups of twenty-five, or squares:   Regrouping longs as squares in base five   Now we have 3 squares, and 2 ones. Can we write this as ? No! Be careful here. We are missing a place; we have no fives, so we need to indicate that with the digit 0: so we should write . Note that is 3 fives and 2 ones, which is 17 (in base ten). This is why that 0 digit is important!   Let's analyze the examples above to come up with a procedure to convert any base ten number into a different base.    Divide our base into the number of ones. The remainder is our ones digit.    Take the quotient of the step above and divide our base into that. The remainder is the next digit to the left.    Repeat the previous step until we have a quotient of 0. Then you have your number in the desired base.    Let's view the previous example in terms of division:   Long division of 77 by 5 and relation to base five blocks    Long division of 15 by 5 and relation to base five blocks    Convert the following numbers from base ten to the indicated base:    45 (to base seven)    465 (to base three)    1377 (to base five)    54054 (to base nine)        Converting To Base Ten  How can we convert in the other direction? If we have a number in, for example, base six, how can we determine which number it is base ten? Let's look at an example:   Let's look at . What does this mean? Reading from right to left, we have 4 ones, 1 long, 5 squares, and 2 cubes. Longs are 6 ones, squares are ones, and cubes are ones. We can now add all of the ones and group in our usual base ten:    Converting cubes and squares to ones in base six    Converting our base six number to base ten    Let's do one more example:   Let's look at . Here we have 1 one, 0 longs of size , 1 square of size , and similarly 0 , 1 , 0 , 0 , and 1 . So we have:     Just like before, let's determine a method for converting from any base to base ten:   Multiply the digits in the place value spot by the value of the place.    Sum these together in usual base ten arithmetic.       Base Twelve  So far, we've only dealt with bases of ten or less. But there's nothing stopping us from dealing with bases larger than ten. The only thing is that we, so far, only have digits for numbers from 0 to 9. If we're not allowed to regroup until we have twelve things (ones, longs, etc) we need new digits to represent the numbers \"ten\" and \"eleven\". There aren't any really standard choices for these digits, but let's choose \"A\" to mean \"ten\" and \"B\" to mean \"eleven\".  To get a feel for base twelve, let's count in base twelve, starting at one, and going to fifteen.   Counting to fifteen in base twelve blocks   It might take a while to wrap your head around not regrouping when you have ten things, but in base twelve we do not.   Let's convert a base ten number to base twelve to get a feel for it. Let's start with 155 and use our algorithm above.   So 155 in base twelve is . Note that since we have eleven ones remaining, we write that in base twelve as .   Long division of 77 by 5 and relation to base five blocks     Now let's convert a base twelve number to base ten. Let's try . Using the algorithm above:       "
 },
 {
   "id": "objectives-number-systems",
@@ -1585,27 +1630,27 @@ var ptx_lunr_docs = [
   "body": "  A numeral is a representation of a quantity of some type.   "
 },
 {
-  "id": "sec-2_1NumberSystemsAndPlaceValue-9-9",
+  "id": "sec-2_1NumberSystemsAndPlaceValue-4-9",
   "level": "2",
-  "url": "sec-2_1NumberSystemsAndPlaceValue.html#sec-2_1NumberSystemsAndPlaceValue-9-9",
+  "url": "sec-2_1NumberSystemsAndPlaceValue.html#sec-2_1NumberSystemsAndPlaceValue-4-9",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
   "body": "digits "
 },
 {
-  "id": "sec-2_1NumberSystemsAndPlaceValue-9-10",
+  "id": "sec-2_1NumberSystemsAndPlaceValue-4-10",
   "level": "2",
-  "url": "sec-2_1NumberSystemsAndPlaceValue.html#sec-2_1NumberSystemsAndPlaceValue-9-10",
+  "url": "sec-2_1NumberSystemsAndPlaceValue.html#sec-2_1NumberSystemsAndPlaceValue-4-10",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
   "body": "base "
 },
 {
-  "id": "sec-2_1NumberSystemsAndPlaceValue-9-24",
+  "id": "sec-2_1NumberSystemsAndPlaceValue-4-24",
   "level": "2",
-  "url": "sec-2_1NumberSystemsAndPlaceValue.html#sec-2_1NumberSystemsAndPlaceValue-9-24",
+  "url": "sec-2_1NumberSystemsAndPlaceValue.html#sec-2_1NumberSystemsAndPlaceValue-4-24",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1618,7 +1663,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "3.1.2",
   "title": "",
-  "body": " Let's start in base ten. Suppose we wanted to write the base ten number 25 in base four. We can start by thinking to breaking up all of the base ten groupings into single ones:    Expressing 2 tens and 5 ones as 25 ones in base ten blocks    Then, we can make as many groups of four ones (longs) as possible (we'll regroup those later):  There! We've made six longs, and we have 1 one left over. Now we have more than four longs so let's regroup four of them into one sixteen (square):    Regrouping 25 ones into 6 longs and 1 one in base four    Now, we have 1 square, 2 longs, and 1 one. So we can write this number as .    Regrouping 6 longs and 1 one as 1 square 2 longs and 1 one in base four    "
+  "body": " Let's start in base ten. Suppose we wanted to write the base ten number 25 in base four. We can start by thinking of breaking up all of the base ten groupings into single ones:   Expressing 2 tens and 5 ones as 25 ones in base ten blocks   Then, we can make as many groups of four ones (longs) as possible (we'll regroup those later):  There! We've made six longs, and we have 1 one left over. Now we have more than four longs so let's regroup four of them into one sixteen (square):   Regrouping 25 ones into 6 longs and 1 one in base four   Now, we have 1 square, 2 longs, and 1 one. So we can write this number as .   Regrouping 6 longs and 1 one as 1 square 2 longs and 1 one in base four   "
 },
 {
   "id": "subsec-ConvertingFromBaseTen-5",
@@ -1627,16 +1672,16 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "3.1.3",
   "title": "",
-  "body": " Let's write the number 77 in base five. First, we make as many groups of five as we can:    Regrouping 77 ones into longs in base five    We have divided the 77 ones into 15 groups of five (longs) with 2 remaining.  Now we group our 15 longs into groups of five, giving us groups of twenty-five, or squares:    Regrouping longs as squares in base five    Now we have 3 squares, and 2 ones. Can we write this as ? No! Be careful here. We are missing a place; we have no fives, so we need to indicate that with the digit 0: so we should write . Note that is 3 fives and 2 ones, which is 17 (in base ten). This is why that 0 digit is important!  "
+  "body": " Let's write the number 77 in base five. First, we make as many groups of five as we can:   Regrouping 77 ones into longs in base five   We have divided the 77 ones into 15 groups of five (longs) with 2 remaining.  Now we group our 15 longs into groups of five, giving us groups of twenty-five, or squares:   Regrouping longs as squares in base five   Now we have 3 squares, and 2 ones. Can we write this as ? No! Be careful here. We are missing a place; we have no fives, so we need to indicate that with the digit 0: so we should write . Note that is 3 fives and 2 ones, which is 17 (in base ten). This is why that 0 digit is important!  "
 },
 {
-  "id": "subsec-ConvertingFromBaseTen-10",
+  "id": "subsec-ConvertingFromBaseTen-11",
   "level": "2",
-  "url": "sec-2_1NumberSystemsAndPlaceValue.html#subsec-ConvertingFromBaseTen-10",
+  "url": "sec-2_1NumberSystemsAndPlaceValue.html#subsec-ConvertingFromBaseTen-11",
   "type": "Checkpoint",
   "number": "3.1.4",
   "title": "",
-  "body": " Convert the following numbers from base ten to the indicated base:    45 (to base seven)    465 (to base three)    1377 (to base five)    54054 (to base nine)     DO SOLUTIONS FOR THESE   "
+  "body": " Convert the following numbers from base ten to the indicated base:    45 (to base seven)    465 (to base three)    1377 (to base five)    54054 (to base nine)     "
 },
 {
   "id": "subsec-ConvertingToBaseTen-3",
@@ -1645,7 +1690,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "3.1.5",
   "title": "",
-  "body": " Let's look at . What does this mean? Reading from right to left, we have 4 ones, 1 long, 5 squares, and 2 cubes. Longs are 6 ones, squares are ones, and cubes are ones. We can now add all of the ones and group in our usual base ten:   Converting cubes and squares to ones in base six    Converting our base six number to base ten    "
+  "body": " Let's look at . What does this mean? Reading from right to left, we have 4 ones, 1 long, 5 squares, and 2 cubes. Longs are 6 ones, squares are ones, and cubes are ones. We can now add all of the ones and group in our usual base ten:    Converting cubes and squares to ones in base six    Converting our base six number to base ten   "
 },
 {
   "id": "subsec-ConvertingToBaseTen-5",
@@ -1663,7 +1708,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "3.1.7",
   "title": "",
-  "body": " Let's convert a base ten number to base twelve to get a feel for it. Let's start with 155 and use our algorithm above.   So 155 in base twelve is . Note that since we have eleven ones remaining, we write that in base twelve as .    Long division of 77 by 5 and relation to base five blocks    "
+  "body": " Let's convert a base ten number to base twelve to get a feel for it. Let's start with 155 and use our algorithm above.   So 155 in base twelve is . Note that since we have eleven ones remaining, we write that in base twelve as .   Long division of 77 by 5 and relation to base five blocks   "
 },
 {
   "id": "subsec-BaseTwelve-7",
@@ -1681,7 +1726,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "3.2",
   "title": "Arithmetic Operations",
-  "body": " Arithmetic Operations   Learning Objectives   In this section, you will study the four fundamental operations on whole numbers—addition, subtraction, multiplication, and division—by defining each in terms of simpler operations, exploring multiple representations, and examining their mathematical properties.    Understand addition as a foundational operation, including set and number line models.  Define subtraction in terms of addition and use this to develop inequality and comparison statements.  Interpret multiplication as repeated addition and model it using arrays and number lines.  Define division in terms of multiplication and addition, and distinguish between measurement and partitive models.  Recognize the limitations of each operation in the whole number system and the rationale for extending the number system.     In this section, we will talk about the four main operations of arithmetic of whole numbers; addition, subtraction, multiplication, and division. The idea is that we will start with the idea of addition, and \"build\" the others from that. Indeed, mathematicians like to start with as little as possible, and making as many results and ideas out of this starting place as we can.  Once we talk about these operations, we can then talk about some nice properties that (some of) these operations have, which allows us to rearrange and regroup numbers so we can easily perform operations. Then, we'll talk about common (and uncommon!) rules, called algorithms, that we use to do arithmetic. We'll learn the steps in the algorithms, and why these algorithms work!  A reminder; we use the notation to mean the set of whole numbers .    Addition  Addition is an operation that we usually have an intuitive grasp of. There are two common ways of viewing addition (called addition models); the \"set model,\" where we combine two sets (with no elements in common; that is, an empty intersection) into one set, and the \"number line model\", where we start at one number on the number line, and add additional spaces according to the number we're adding to the first one.  Here is the set model:  Set Model for 7+4    Here is the number line model:  Number Line Model for 7+4    As addition is quite intuitive, we'll take the ability to add numbers as a given (in math we call this an axiom ).    Let . We say is the sum of the addends  and and we write .    Be careful when adding numbers representing objects or units; if you have different objects or units you cannot simply add the two numbers.   Of course 3 apples + 4 apples = 7 apples, but if we are adding different objects we cannot add the numbers representing them; if we have 3 apples and 4 oranges, we cannot say we have 7 since we're treating apples and oranges as different objects.  However, if we wanted to add up the amount of pieces of fruit we had without making a distinction between apples and oranges, we would have 7 pieces of fruit. In short, in real world applications, your choice of units matters.    Notes for Additional Understanding  Though we're taking addition to be our \"axiom\" that we are using to define all other operations, mathematicians usually build up the ideas of whole numbers and addition from sets themselves. This approach, while more fundamental, is a bit beyond the scope of what teachers need to understand.     Inequality and Subtraction  Before we talk about subtraction, let's talk about how to compare numbers; that is, how to tell if one number is larger than another. We want to \"build\" all ideas from addition, so let's see if we can come up with a way of describing this using only addition and whole numbers.     Draw some sort of diagram showing that 11 is greater than 7.    Using only addition and other whole numbers, try to explain why 11 is greater than 7. Referring to the diagram you made above may help.    Do the same thing to show that 15 is greater than 3.    Can we generalize this? If , how do we know if ? Try and write this as a conditional statement: \"If then ...\"     You probably drew a diagram that shows either the set model of addition or the number line model, maybe something like the following if :    Greater than Seven on Number Line      The key to this is realizing I can add a (non-zero) counting number to 7 to get 11. In our case it is 4. So we can say that since we found the number 4 such that .    We can apply the exact same logic to this problem; the only thing different are the numbers! So we can say since there is a number (12) where .    The key thing to realize is that all that matters is the *existence* of a number, say , such that . Thus we can write this as a conditional statement:   exactly when there is a such that .     In the previous exercise, we developed a definition for \"greater than\". Modify this definition to define   \"greater than or equal to\"    \"less than\"    \"less than or equal to\"      Now that we have the idea of comparing numbers, we can develop a definition of subtraction of whole numbers. Before looking at the definition, see if you can take the \"greater than or equal to\" definition and modify it to a definition for subtraction.    Let where . Then we define the subtraction to be the unique such that .    Note that this is the same number in the definition for \"greater than or equal to\". And we wanted the set to include zero since we want to be able to subtract 0, or have an answer of 0. We will get into subtraction with negative answers when we talk about integers in a later section.   Let's let and . Since we can talk about using our definition. We know since is the unique number such that . So in the definition above, we have that We can view this subtraction via the following diagram.    Seven subtract two on a number line    It's important to note that we cannot talk about the problem using our definition above, since . We will have to modify our definition later, once we introduce negative numbers.    Now let's let and . Then since . So in the definition above .    Related Subtraction Problems  Subtraction problems are often connected in useful ways. For example, if we know that , then we can also conclude that . In fact, these two statements are logically equivalent. That is,  if and only if  .  This biconditional tells us that a single subtraction fact always gives us a second, related subtraction fact. For example, if , then we also know that . Thinking in this way can make subtraction facts easier to remember, since each one automatically provides a pair.  Both of these subtraction facts are also tied to the corresponding addition fact . In general, if , then the associated addition problem is . The two subtractions and the addition all express the same relationship among the three numbers, just in different ways.  Notice that this relationship is different from addition facts, where one equation such as already contains its “partner” fact . Subtraction requires us to be more careful, and the biconditional if and only if makes the connection precise, while the related addition fact ties them all together.  How can you express the two related subtraction problems above in terms of inequalities?       Multiplication   There are many ways to think about multiplication, but one of the most common is to think of it as repeated addition. That way, we can define multiplication in a way that uses a concept that we have already talked about, namely addition.    Let . We define to be copies of added together. In the case where either or we define to be .   We can view this repeated addition. Consider the example in the following diagram.    A number line model of 4 times 3     Another way of viewing the multiplication is as an area or array. Really, this idea is very similar to the number line model, except each group of is directly to the right of the first group. Later, we will see that this model is an excellent one for thinking about multiplication of fractions and decimals too.  Again, let's model :  Area model for 4 times 3      Exponents  MOVE SECTION TO AFTER PROPERTIES OF ARITHMETIC Just like how multiplication is a nice way of writing repeated addition, it's very useful to be able to have the idea of repeated multiplication. To write , where is a product of itself times, we write , where we call the base and the exponent.    We can write as since is multiplied by itself times.   It's clear that for any positive whole number we have . Also, for any whole number we say and if we say . Note that we leave undefined; as this causes a lot of trouble if we try and give this meaning. We will see why later.  Let's try and come up with some rules for multiplying exponents. What if we wanted to multiply We could write       Division with Remainders   Introduction To Division  Now that we have the idea of multiplication as repeated addition, we can view its inverse operation, division, as repeated subtraction.  First, an example to see what we mean:   Let's say we wanted to do the division problem We can view this as counting the number of times we can subtract 5 from 21 until we're unable to anymore (without going in to negative numbers). We know    and since 1 is less than 5 we cannot subtract 5 from 1 using our definition of subtraction. We were able to subtract 5 four times from 21, so we say that since there is 1 remaining at the end of this repeated subtraction. Let's look at this in general:    Number line model of 21 divided by 5       Let with . Then we say that if and only if there are unique numbers and where and .    We call the dividend , the divisor , the quotient , and the remainder. As is part of this definition, we say the expression is undefined ; that is, the concept of division isn't defined when .  Note just like us defining subtraction in terms of something we already knew, we defined division in terms of multiplication and addition. So we're on solid footing here; if we ever forget what division means, we just look up this definition which is in terms of multiplication and addition, which, if we forget, we can look up the definition of those too. This seems like it's overkill for such simple concepts (and it is in a way) but this is how mathematicians think about concepts so it's good practice to do this for easy and intuitive ideas like arithmetic.  We can also view the division as the number of groups with elements you can make out of objects. This is called the measurement model of division. Let's look at .    Dividing 21 into groups of size 5    The division can be viewed in another way as well; we can ask if we wish to partition objects into groups, how many objects are in each group? This is called the partitive model of division (the word \"partitive\" being related to the idea of a partition). Again, we look at using this model    21 divided into 5 equal groups     Which of the following is viewing division using the measurement model, and which is viewing division using the partitive model?    You wish to divide students into equal sized groups? How many students are in each group, and how many students are left over?    You wish to divide students into groups of size . How many groups can you make, and how many students are left over?     This is partitive, since the size of the groups is unknown, but the number of groups is fixed.    This is measurement, since the size of the groups is fixed, but the number of groups is unknown.     Notes for Additional Understanding  It's intuitive that every division problem of whole numbers has one answer, that is one quotient and remainder that make the equation true. However, this is something that really needs to be proved before we can say it for sure. We will revisit this in the section where we talk about divisibility of numbers.      "
+  "body": " Arithmetic Operations   Learning Objectives   In this section, you will study the four fundamental operations on whole numbers—addition, subtraction, multiplication, and division—by defining each in terms of simpler operations, exploring multiple representations, and examining their mathematical properties.    Understand addition as a foundational operation, including set and number line models.  Define subtraction in terms of addition and use this to develop inequality and comparison statements.  Interpret multiplication as repeated addition and model it using arrays and number lines.  Define division in terms of multiplication and addition, and distinguish between measurement and partitive models.  Recognize the limitations of each operation in the whole number system and the rationale for extending the number system.     In this section, we will talk about the four main operations of arithmetic of whole numbers; addition, subtraction, multiplication, and division. The idea is that we will start with the idea of addition, and \"build\" the others from that. Indeed, mathematicians like to start with as little as possible, and making as many results and ideas out of this starting place as we can.  Once we talk about these operations, we can then talk about some nice properties that (some of) these operations have, which allows us to rearrange and regroup numbers so we can easily perform operations. Then, we'll talk about common (and uncommon!) rules, called algorithms, that we use to do arithmetic. We'll learn the steps in the algorithms, and why these algorithms work!  A reminder; we use the notation to mean the set of whole numbers .    Addition  Addition is an operation that we usually have an intuitive grasp of. There are two common ways of viewing addition (called addition models); the \"set model,\" where we combine two sets (with no elements in common; that is, an empty intersection) into one set, and the \"number line model\", where we start at one number on the number line, and add additional spaces according to the number we're adding to the first one.  Here is the set model:   Set Model for 7+4   Here is the number line model:   Number Line Model for 7+4   As addition is quite intuitive, we'll take the ability to add numbers as a given (in math we call this an axiom ).    Let . We say is the sum of the addends  and and we write .    Be careful when adding numbers representing objects or units; if you have different objects or units you cannot simply add the two numbers.   Of course 3 apples + 4 apples = 7 apples, but if we are adding different objects we cannot add the numbers representing them; if we have 3 apples and 4 oranges, we cannot say we have 7 since we're treating apples and oranges as different objects.  However, if we wanted to add up the amount of pieces of fruit we had without making a distinction between apples and oranges, we would have 7 pieces of fruit. In short, in real world applications, your choice of units matters.    Notes for Additional Understanding  Though we're taking addition to be our \"axiom\" that we are using to define all other operations, mathematicians usually build up the ideas of whole numbers and addition from sets themselves. This approach, while more fundamental, is a bit beyond the scope of what teachers need to understand.     Inequality and Subtraction   Before we talk about subtraction, let's talk about how to compare numbers; that is, how to tell if one number is larger than another. We want to \"build\" all ideas from addition, so let's see if we can come up with a way of describing this using only addition and whole numbers.      Draw some sort of diagram showing that 11 is greater than 7.    Using only addition and other whole numbers, try to explain why 11 is greater than 7. Referring to the diagram you made above may help.    Do the same thing to show that 15 is greater than 3.    Can we generalize this? If , how do we know if ? Try and write this as a conditional statement: \"If then ...\"      You probably drew a diagram that shows either the set model of addition or the number line model, maybe something like the following if :   Greater than Seven on Number Line     The key to this is realizing I can add a (non-zero) counting number to 7 to get 11. In our case it is 4. So we can say that since we found the number 4 such that .    We can apply the exact same logic to this problem; the only thing different are the numbers! So we can say since there is a number (12) where .    The key thing to realize is that all that matters is the *existence* of a number, say , such that . Thus we can write this as a conditional statement:   exactly when there is a such that .     In the previous exercise, we developed a definition for \"greater than\". Modify this definition to define   \"greater than or equal to\"    \"less than\"    \"less than or equal to\"      Now that we have the idea of comparing numbers, we can develop a definition of subtraction of whole numbers. Before looking at the definition, see if you can take the \"greater than or equal to\" definition and modify it to a definition for subtraction.    Let where . Then we define the subtraction to be the unique such that .    Note that this is the same number in the definition for \"greater than or equal to\". And we wanted the set to include zero since we want to be able to subtract 0, or have an answer of 0. We will get into subtraction with negative answers when we talk about integers in a later section.   Let's let and . Since we can talk about using our definition. We know since is the unique number such that . So in the definition above, we have that . We can view this subtraction via the following diagram.   Seven subtract two on a number line   It's important to note that we cannot talk about the problem using our definition above, since . We will have to modify our definition later, once we introduce negative numbers.    Now let's let and . Then since . So in the definition above .     Related Subtraction Problems  Subtraction problems are often connected in useful ways. For example, if we know that , then we can also conclude that . In fact, these two statements are logically equivalent. That is,  if and only if  .  This biconditional tells us that a single subtraction fact always gives us a second, related subtraction fact. For example, if , then we also know that . Thinking in this way can make subtraction facts easier to remember, since each one automatically provides a pair.  Both of these subtraction facts are also tied to the corresponding addition fact . In general, if , then the associated addition problem is . The two subtractions and the addition all express the same relationship among the three numbers, just in different ways.  Notice that this relationship is different from addition facts, where one equation such as already contains its “partner” fact . Subtraction requires us to be more careful, and the biconditional if and only if makes the connection precise, while the related addition fact ties them all together.  How can you express the two related subtraction problems above in terms of inequalities?       Multiplication   There are many ways to think about multiplication, but one of the most common is to think of it as repeated addition. That way, we can define multiplication in a way that uses a concept that we have already talked about, namely addition.    Let . We define to be copies of added together. In the case where either or we define to be .    We can view this repeated addition. Consider the example in the following diagram.   A number line model of 4 times 3   Another way of viewing the multiplication is as an area or array. Really, this idea is very similar to the number line model, except each group of is directly to the right of the first group. Later, we will see that this model is an excellent one for thinking about multiplication of fractions and decimals too.  Again, let's model :   Area model for 4 times 3     Exponents   Just like how multiplication is a nice way of writing repeated addition, it's very useful to be able to have the idea of repeated multiplication. To write , with factors of , we write , where we call the base and the exponent.    We can write as since there are factors of .   It's clear that for any positive whole number we have . Also, for any whole number we say and if we say . Note that we leave undefined; as this causes a lot of trouble if we try and give this meaning. We will see why later.  Let's try and come up with some rules for multiplying powers with the same base. What if we wanted to multiply We could write       Division with Remainders   Introduction To Division  Now that we have the idea of multiplication as repeated addition, we can view its inverse operation, division, as repeated subtraction.  First, an example to see what we mean:   Let's say we wanted to do the division problem We can view this as counting the number of times we can subtract 5 from 21 until we're unable to anymore (without going in to negative numbers). We know    and since 1 is less than 5 we cannot subtract 5 from 1 using our definition of subtraction. We were able to subtract 5 four times from 21, so we say that since there is 1 remaining at the end of this repeated subtraction. Let's look at this in general:   Number line model of 21 divided by 5      Let with . Then we say that if and only if there are unique whole numbers and where and .    We call the dividend , the divisor , the quotient , and the remainder. As is part of this definition, we say the expression is undefined ; that is, the concept of division isn't defined when .  Note just like us defining subtraction in terms of something we already knew, we defined division in terms of multiplication and addition. So we're on solid footing here; if we ever forget what division means, we just look up this definition which is in terms of multiplication and addition, which, if we forget, we can look up the definition of those too. This seems like it's overkill for such simple concepts (and it is in a way) but this is how mathematicians think about concepts so it's good practice to do this for easy and intuitive ideas like arithmetic.  We can also view the division as the number of groups with elements you can make out of objects. This is called the measurement model of division. Let's look at .   Dividing 21 into groups of size 5   The division can be viewed in another way as well; we can ask if we wish to partition objects into groups, how many objects are in each group? This is called the partitive model of division (the word \"partitive\" being related to the idea of a partition). Again, we look at using this model   21 divided into 5 equal groups     Which of the following is viewing division using the measurement model, and which is viewing division using the partitive model?    You wish to divide students into equal-sized groups. How many students are in each group, and how many students are left over?    You wish to divide students into groups of size . How many groups can you make, and how many students are left over?      This is partitive, since the size of the groups is unknown, but the number of groups is fixed.    This is measurement, since the size of the groups is fixed, but the number of groups is unknown.     Notes for Additional Understanding  It's intuitive that every division problem of whole numbers has one answer, that is one quotient and remainder that make the equation true. However, this is something that really needs to be proved before we can say it for sure. We will revisit this in the section where we talk about divisibility of numbers.      "
 },
 {
   "id": "objectives-arithmetic-operations",
@@ -1693,9 +1738,9 @@ var ptx_lunr_docs = [
   "body": " Learning Objectives   In this section, you will study the four fundamental operations on whole numbers—addition, subtraction, multiplication, and division—by defining each in terms of simpler operations, exploring multiple representations, and examining their mathematical properties.    Understand addition as a foundational operation, including set and number line models.  Define subtraction in terms of addition and use this to develop inequality and comparison statements.  Interpret multiplication as repeated addition and model it using arrays and number lines.  Define division in terms of multiplication and addition, and distinguish between measurement and partitive models.  Recognize the limitations of each operation in the whole number system and the rationale for extending the number system.   "
 },
 {
-  "id": "subsec-Addition-5",
+  "id": "subsec-Addition-7",
   "level": "2",
-  "url": "sec-ArithmeticOperations.html#subsec-Addition-5",
+  "url": "sec-ArithmeticOperations.html#subsec-Addition-7",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1711,29 +1756,29 @@ var ptx_lunr_docs = [
   "body": "  Let . We say is the sum of the addends  and and we write .   "
 },
 {
-  "id": "subsec-Addition-8",
+  "id": "subsec-Addition-10",
   "level": "2",
-  "url": "sec-ArithmeticOperations.html#subsec-Addition-8",
+  "url": "sec-ArithmeticOperations.html#subsec-Addition-10",
   "type": "Example",
   "number": "3.2.2",
   "title": "",
   "body": " Of course 3 apples + 4 apples = 7 apples, but if we are adding different objects we cannot add the numbers representing them; if we have 3 apples and 4 oranges, we cannot say we have 7 since we're treating apples and oranges as different objects.  However, if we wanted to add up the amount of pieces of fruit we had without making a distinction between apples and oranges, we would have 7 pieces of fruit. In short, in real world applications, your choice of units matters.  "
 },
 {
-  "id": "subsec-Subtraction-3",
+  "id": "subsec-Subtraction-2-2",
   "level": "2",
-  "url": "sec-ArithmeticOperations.html#subsec-Subtraction-3",
+  "url": "sec-ArithmeticOperations.html#subsec-Subtraction-2-2",
   "type": "Checkpoint",
-  "number": "3.2.3",
+  "number": "",
   "title": "",
-  "body": "   Draw some sort of diagram showing that 11 is greater than 7.    Using only addition and other whole numbers, try to explain why 11 is greater than 7. Referring to the diagram you made above may help.    Do the same thing to show that 15 is greater than 3.    Can we generalize this? If , how do we know if ? Try and write this as a conditional statement: \"If then ...\"     You probably drew a diagram that shows either the set model of addition or the number line model, maybe something like the following if :    Greater than Seven on Number Line      The key to this is realizing I can add a (non-zero) counting number to 7 to get 11. In our case it is 4. So we can say that since we found the number 4 such that .    We can apply the exact same logic to this problem; the only thing different are the numbers! So we can say since there is a number (12) where .    The key thing to realize is that all that matters is the *existence* of a number, say , such that . Thus we can write this as a conditional statement:   exactly when there is a such that .   "
+  "body": "    Draw some sort of diagram showing that 11 is greater than 7.    Using only addition and other whole numbers, try to explain why 11 is greater than 7. Referring to the diagram you made above may help.    Do the same thing to show that 15 is greater than 3.    Can we generalize this? If , how do we know if ? Try and write this as a conditional statement: \"If then ...\"      You probably drew a diagram that shows either the set model of addition or the number line model, maybe something like the following if :   Greater than Seven on Number Line     The key to this is realizing I can add a (non-zero) counting number to 7 to get 11. In our case it is 4. So we can say that since we found the number 4 such that .    We can apply the exact same logic to this problem; the only thing different are the numbers! So we can say since there is a number (12) where .    The key thing to realize is that all that matters is the *existence* of a number, say , such that . Thus we can write this as a conditional statement:   exactly when there is a such that .   "
 },
 {
-  "id": "subsec-Subtraction-4",
+  "id": "subsec-Subtraction-2-3",
   "level": "2",
-  "url": "sec-ArithmeticOperations.html#subsec-Subtraction-4",
+  "url": "sec-ArithmeticOperations.html#subsec-Subtraction-2-3",
   "type": "Checkpoint",
-  "number": "3.2.4",
+  "number": "",
   "title": "",
   "body": " In the previous exercise, we developed a definition for \"greater than\". Modify this definition to define   \"greater than or equal to\"    \"less than\"    \"less than or equal to\"     "
 },
@@ -1742,43 +1787,43 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-ArithmeticOperations.html#def-subtraction",
   "type": "Definition",
-  "number": "3.2.5",
+  "number": "3.2.3",
   "title": "",
   "body": "  Let where . Then we define the subtraction to be the unique such that .   "
 },
 {
-  "id": "subsec-Subtraction-8",
+  "id": "subsec-Subtraction-2-7",
   "level": "2",
-  "url": "sec-ArithmeticOperations.html#subsec-Subtraction-8",
+  "url": "sec-ArithmeticOperations.html#subsec-Subtraction-2-7",
   "type": "Example",
-  "number": "3.2.6",
+  "number": "3.2.4",
   "title": "",
-  "body": " Let's let and . Since we can talk about using our definition. We know since is the unique number such that . So in the definition above, we have that We can view this subtraction via the following diagram.    Seven subtract two on a number line    It's important to note that we cannot talk about the problem using our definition above, since . We will have to modify our definition later, once we introduce negative numbers.  "
+  "body": " Let's let and . Since we can talk about using our definition. We know since is the unique number such that . So in the definition above, we have that . We can view this subtraction via the following diagram.   Seven subtract two on a number line   It's important to note that we cannot talk about the problem using our definition above, since . We will have to modify our definition later, once we introduce negative numbers.  "
 },
 {
-  "id": "subsec-Subtraction-9",
+  "id": "subsec-Subtraction-2-8",
   "level": "2",
-  "url": "sec-ArithmeticOperations.html#subsec-Subtraction-9",
+  "url": "sec-ArithmeticOperations.html#subsec-Subtraction-2-8",
   "type": "Example",
-  "number": "3.2.7",
+  "number": "3.2.5",
   "title": "",
   "body": " Now let's let and . Then since . So in the definition above .  "
 },
 {
-  "id": "subsec-Subtraction-10-2",
+  "id": "subsec-Subtraction-3-2",
   "level": "2",
-  "url": "sec-ArithmeticOperations.html#subsec-Subtraction-10-2",
+  "url": "sec-ArithmeticOperations.html#subsec-Subtraction-3-2",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
   "body": "if and only if "
 },
 {
-  "id": "subsec-Subtraction-10-6",
+  "id": "subsec-Subtraction-3-6",
   "level": "2",
-  "url": "sec-ArithmeticOperations.html#subsec-Subtraction-10-6",
+  "url": "sec-ArithmeticOperations.html#subsec-Subtraction-3-6",
   "type": "Checkpoint",
-  "number": "3.2.8",
+  "number": "3.2.6",
   "title": "",
   "body": "How can you express the two related subtraction problems above in terms of inequalities?  "
 },
@@ -1787,9 +1832,9 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-ArithmeticOperations.html#def-Multiplication",
   "type": "Definition",
-  "number": "3.2.9",
+  "number": "3.2.7",
   "title": "",
-  "body": "  Let . We define to be copies of added together. In the case where either or we define to be .   We can view this repeated addition. Consider the example in the following diagram.    A number line model of 4 times 3    "
+  "body": "  Let . We define to be copies of added together. In the case where either or we define to be .   "
 },
 {
   "id": "subsubsec-Exponents-2",
@@ -1805,27 +1850,27 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-ArithmeticOperations.html#subsubsec-Exponents-3",
   "type": "Example",
-  "number": "3.2.10",
+  "number": "3.2.8",
   "title": "",
-  "body": " We can write as since is multiplied by itself times.  "
+  "body": " We can write as since there are factors of .  "
 },
 {
   "id": "subsubsec-IntroductionToDivision-4",
   "level": "2",
   "url": "sec-ArithmeticOperations.html#subsubsec-IntroductionToDivision-4",
   "type": "Example",
-  "number": "3.2.11",
+  "number": "3.2.9",
   "title": "",
-  "body": " Let's say we wanted to do the division problem We can view this as counting the number of times we can subtract 5 from 21 until we're unable to anymore (without going in to negative numbers). We know    and since 1 is less than 5 we cannot subtract 5 from 1 using our definition of subtraction. We were able to subtract 5 four times from 21, so we say that since there is 1 remaining at the end of this repeated subtraction. Let's look at this in general:    Number line model of 21 divided by 5    "
+  "body": " Let's say we wanted to do the division problem We can view this as counting the number of times we can subtract 5 from 21 until we're unable to anymore (without going in to negative numbers). We know    and since 1 is less than 5 we cannot subtract 5 from 1 using our definition of subtraction. We were able to subtract 5 four times from 21, so we say that since there is 1 remaining at the end of this repeated subtraction. Let's look at this in general:   Number line model of 21 divided by 5   "
 },
 {
   "id": "def-Division",
   "level": "2",
   "url": "sec-ArithmeticOperations.html#def-Division",
   "type": "Definition",
-  "number": "3.2.12",
+  "number": "3.2.10",
   "title": "",
-  "body": "  Let with . Then we say that if and only if there are unique numbers and where and .   "
+  "body": "  Let with . Then we say that if and only if there are unique whole numbers and where and .   "
 },
 {
   "id": "subsubsec-IntroductionToDivision-6",
@@ -1859,9 +1904,9 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-ArithmeticOperations.html#subsubsec-IntroductionToDivision-12",
   "type": "Checkpoint",
-  "number": "3.2.13",
+  "number": "3.2.11",
   "title": "",
-  "body": " Which of the following is viewing division using the measurement model, and which is viewing division using the partitive model?    You wish to divide students into equal sized groups? How many students are in each group, and how many students are left over?    You wish to divide students into groups of size . How many groups can you make, and how many students are left over?     This is partitive, since the size of the groups is unknown, but the number of groups is fixed.    This is measurement, since the size of the groups is fixed, but the number of groups is unknown.   "
+  "body": "  Which of the following is viewing division using the measurement model, and which is viewing division using the partitive model?    You wish to divide students into equal-sized groups. How many students are in each group, and how many students are left over?    You wish to divide students into groups of size . How many groups can you make, and how many students are left over?      This is partitive, since the size of the groups is unknown, but the number of groups is fixed.    This is measurement, since the size of the groups is fixed, but the number of groups is unknown.   "
 },
 {
   "id": "sec-PropertiesOfArithmeticOperations",
@@ -1870,7 +1915,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "3.3",
   "title": "Properties Of Arithmetic Operations",
-  "body": " Properties Of Arithmetic Operations   Learning Objectives   In this section, you will study the structural properties of arithmetic operations and understand how they support efficient computation and deeper mathematical reasoning.    Recall and apply the conventional order of operations when evaluating expressions.  Identify whether an operation is closed, commutative, or associative over a given set.  Understand the roles of identity and inverse elements in addition and multiplication, and recognize when inverses do or do not exist.  Use the distributive property to break apart or simplify arithmetic expressions and multiplication problems.  Analyze and prove consequences of arithmetic properties, including multiplication by zero, division by zero, and relationships between related subtraction and division problems.     Order Of Operations  A quick reminder about the order of operations that occur in an expression. These have been universally agreed upon over time, so we should make sure we're comfortable with this.   Perform operations inside of brackets (using the ordering we are listing) in the order they occur, left to right. Note there might be brackets inside brackets, so in practice you would work from the innermost brackets outwards.    Perform exponential and root operations in the order they occur.    Perform divisions and multiplications in the order they occur, left to right.    Perform addition and subtraction in the order they occur, left to right.   You have probably heard the expression BEDMAS as a reminder of the order. More precisely, it should read BE(DM)(AS), as we think of division and multiplication, and addition and subtraction, as pairs of the same operations (as each member of the pair is the inverse operation of the other member.)   Be careful when you see expressions like . It is a very common error to add the first, which is incorrect as it does not follow our order of operations. Of course, we should have      Properties Of Arithmetic  There are some important properties of arithmetic operations that are worth pointing out and discussing. We use them regularly, and we will rely on them especially in the coming section on algorithms for arithmetic. Let's use the symbol to mean any one of our arithmetic operations. Note that we can think of all of our operations *combining* two numbers to make another number.    Closure - We say a set is closed under the operation  exactly when it's the case that if both then .    Since addition of two whole numbers gives us another whole number, we have that the set is closed under . Similarly, is closed under as well. However, is *not* closed under subtraction, since (as a counterexample to the if-then statement in the definition of closure) . We know that (so the if part of the definition is true) but (so the then part of the definition is false).      We say an operation is commutative exactly when it's the case that when then ; that is, (order of performing the operation doesn't matter).    In , addition and multiplication are commutative. For example, and . We can view these pictorially:    4+11 and 11+4 on a number line    3x7 and 7x3 using area model    Let's move to the set so that subtraction is closed and our subtractions make sense. Subtraction is *not* a commutative operation since, as a counterexample, but . Similarly, division in the set is not commutative.      We say an operation is associative exactly when for all in our set it's the case that when then ; that is, (grouping performing the operation doesn't matter).    In , addition and multiplication are associative. For example, and . We can view these pictorially:    3+7+4 on number line showing associativity    3x2x4 prism showing associativity    Now in subtraction is *not* associative. As a counterexample, we have but .    Using associativity and commutativity can help us do arithmetic more quickly and easily. For example, if we were to add we can look for pairs (or triples, etc) of numbers that sum to a multiple of ten. Using associativity and commutativity we can rearrange the above to   Similarly for multiplication, we can look for number that multiply together to give multiples of a power of ten. This will make our multiplication much easier. For example, if we were to multiply we could use associativity and commutativity to rearrange to above to     Now we talk about properties specific to addition\/subtraction and multiplication\/division.    We call 0 the additive identity since for any number .      We call 1 the multiplicative identity since for any number .    Using the idea of identities, we can talk about inverse elements for each pair of related operations. In later sections when we discuss integers and rational numbers, we will talk about how we can turn every subtraction problem into an addition problem, and (almost) every division problem into a multiplication problem. In this sense, we can think of subtraction as being the \"same\" operation as addition, and division being the \"same\" operation as multiplication.    Let be a number. Then is the additive inverse or negative of if and only if .    In the set of integers, is the negative of since . This also means that is the negative of .    However, has no negative in the set of whole numbers, since there is no such that . So depending on the set you are working with, negatives may or may not exist.      Let be a number. Then is the multiplicative inverse or reciprocal of if and only if .    In the set of rational numbers, or fractions, is the reciprocal of since . This also means that is the reciprocal of .    Note that in any set, does not have a reciprocal, since there is no number such that since we know that for any choice of (of course, we know this fact is true, but we will carefully show *why* it is true later in this section.)    The last property we will discuss involves how multiplication and addition \"play\" together.    Let be numbers. Then we call the property that the distributive property .    The easiest way to view why distributivity holds is via a picture using the array model of multiplication. Consider a chocolate bar that measures blocks vertically and blocks horizontally. In total, the chocolate bar has blocks:    A 6x8 rectangle    Now, let's \"break\" this chocolate bar between the 3rd and 4th horizontal block thus giving us 3 blocks horizontally in the first section and 5 in the second (of course, we still have the same amount of chocolate). So we can view this now as . But we could calculate the number of blocks separately in each of the two sections, and then add them together. Obviously we would still have the same amount of chocolate. So there are blocks of chocolate.    Showing distributivity by breaking a 6x8 rectangle into a 6x3 and a 6x5 rectangle.    This idea represents the idea behind distributivity. Note that distributivity is *very* important when we start discussing methods for multiplying in a later section.    Note that we can extend the idea in the previous example to any number of \"cuts\" in our chocolate bar. We could show this more formally, but the following examples should give an idea of how this works   Let's look at again. We can break into , and into . Thus we can view as . Viewed as a chocolate bar as in the previous example:    Distributivity of (2+4)x(3+5)    We can now multiply the constituent parts and the add them together to obtain the final answer. Note that we multiply each number in the first bracket by each number in the second. So   .   There is nothing special about the numbers in the previous example. In fact, we can do this for any numbers. In fact, if are numbers then .   Distributivity of (a+b)x(c+d)      Let's use the same idea to multiply . We can split each number in terms of its place values: . Using the same idea as the previous examples we can view this as           Notes For Additional Understanding  It is just beyond the scope of this textbook, but we could show that the above properties *must* hold for addition and multiplication using a proving technique called mathematical induction for many of these. We will eventually prove that for all numbers which is usually called the property of multiplication by zero .   We can use these properties to carefully show some results about arithmetic. We will do one, and leave the others as an exercise for you.    Consequences of Properties   Related Subtraction and Division Problems  Using the definitions of subtraction and division (in terms of addition and multiplication, respectively) and the property of commutativity, if we know the answer to one subtraction or division problem (with a remainder of ), we know the answer to another related subtraction or division problem.  Let's explore this with a few examples first (which is always a good idea), and then we can think about what is happening in general.   Consider the subtraction problem . Intuitively, we are taking away from to leave . However, there is no real difference between the ideas of \"taking away\" and \"leaving\". We're simply separating into two groups; one of size and one of size .    11-4 dots    11-7 dots    So and are playing similar roles here. We can see this in the definition of addition: we know since is the number such that . However, we can use the idea of commutativity to swap the and : and thus can be viewed as the number, when added to , to have a sum of . This is the definition of the subtraction problem So we have two related subtraction problems, and .    Now consider the division problem . This means that is the number such that (note there is no remainder here so we don't have to worry about that part of division). Like the previous example, we can use commutativity to swap the and : Thus we can view as the number, when multiplied by , to give you a product of and thus   Here is a picture of the measurement model of division on both related division problems. First :  15 divided by 5 in dots  and now :  15 divided by 3 in dots    Thus we have two related division problems: and .   If we look (somewhat) carefully at the last two examples, we notice that there is nothing special about any of the numbers in the examples; the important part in the first example is splitting the top number of the subtraction into two parts, and in the second example it's grouping our dividend horizontally and vertically (in the area model of division). We can generalize this idea to any numbers being subtracted or divided (in the case of division, with remainder of 0) using the exact logic of above. Let's write these out as theorems below. It's a good idea to try and prove these ourselves before looking at the proof given.    Let . If then .    Let's assume the if-part of the conditional statement is true. Assume that . Using the definition of subtraction, this means that .  We wish to show that . Let's keep that in our mind so that we know where we are working to.  Since we know that , using commutativity of addition we have that . By the definition of subtraction, this means that . Thus we have shown what we wanted to show.    The proof for division is very similar to the subtraction proof. If you have looked at the proof for subtraction, see if you can modify it to be a proof for the division result.    Let . If (with a remainder of ) then .    Let's assume the if-part of the conditional statement is true. Assume that . Using the definition of division, this means that .  We wish to show that . Let's keep that in our mind so that we know where we are working to.  Since we know that , using commutativity of multiplication we have that . By the definition of division, this means that . Thus we have shown what we wanted to show.     The previous theorem had the condition that we had a remainder of . Show that this need not hold with a non-zero remainder; that is, find a counterexample to:  \"If , where then \".  Try a few examples with non-zero remainder. Is it true for other remainders besides zero? Compare the size of the remainder to both and . What needs to be true about the remainder for the above conditional statement to be true? Write down a modified conditional statement that is always true. Prove that you are correct.     Multiplication By Zero  Does it have to be the case that multiplication by zero always gives and answer of zero, or is that something we just decided because it works (more specifically, do we need to make an axiom covering multiplication by zero)? In fact, it's something that *must* follow from previous properties we've discussed. An important result that can be proved from axioms or previous results is called a theorem . Let's write this as a theorem, and then prove it. We have to be careful here, since we may be tempted to simplify , but we need to put ourselves in the mindset of the first person ever to think about this; we have no idea what it could equal, so we need to solve for it using some properties that we know.     If is a number then     Let be a number and let's consider , which is our unknown expression; this is what we need to solve for. Remember, we *cannot* simplify this. The key to this is trying to come up with a way of finding something equal to and then using some algebra to solve for our unknown expression.  One way of doing this is remembering the multiplicative identity and additive identity properties. Let's be very precise here, and make sure we label all of the properties we are using. By the multiplicative identity property we know and by the additive identity property we know . Using substitution of equal expressions we can write . Now using distributivity we can say that . Again, by multiplicative identity we can simplify this to . Finally, by arithmetic of equal expressions we can subtract from both sides to have .    Keep in mind what this is saying; if we want 1 to be the multiplicative identity, 0 to be the additive identity, and the properties of equality and distributivity to hold, it *must* be the case that . So this is a consequence of these properties; if we want to live in a mathematical world where these properties hold, then multiplying by zero *must* give you an answer of zero.     Division By Zero  Why did we have the condition that our divisor ? That is, why can't we divide by ? Let's see if we can show why that's the case.   Let and , so is some whole number. For now, let's assume that there is no condition on the size of the remainder . If does make sense, this means there is some unique quotient and remainder such that . Thus , but can be any number and this will still hold. Since we require that quotients are unique, this does not make sense.       "
+  "body": " Properties Of Arithmetic Operations   Learning Objectives   In this section, you will study the structural properties of arithmetic operations and understand how they support efficient computation and deeper mathematical reasoning.    Recall and apply the conventional order of operations when evaluating expressions.  Identify whether an operation is closed, commutative, or associative over a given set.  Understand the roles of identity and inverse elements in addition and multiplication, and recognize when inverses do or do not exist.  Use the distributive property to break apart or simplify arithmetic expressions and multiplication problems.  Analyze and prove consequences of arithmetic properties, including multiplication by zero, division by zero, and relationships between related subtraction and division problems.     Order Of Operations  A quick reminder about the order of operations that occur in an expression. These have been universally agreed upon over time, so we should make sure we're comfortable with this.   Perform operations inside of brackets (using the ordering we are listing) in the order they occur, left to right. Note there might be brackets inside brackets, so in practice you would work from the innermost brackets outwards.    Perform exponential and root operations in the order they occur.    Perform divisions and multiplications in the order they occur, left to right.    Perform addition and subtraction in the order they occur, left to right.   You have probably heard the expression BEDMAS as a reminder of the order. More precisely, it should read BE(DM)(AS), as we think of division and multiplication, and addition and subtraction, as pairs of the same operations (as each member of the pair is the inverse operation of the other member.)   Be careful when you see expressions like . It is a very common error to add the first, which is incorrect as it does not follow our order of operations. Of course, we should have      Properties Of Arithmetic  There are some important properties of arithmetic operations that are worth pointing out and discussing. We use them regularly, and we will rely on them especially in the coming section on algorithms for arithmetic. Let's use the symbol to mean any one of our arithmetic operations. Note that we can think of all of our operations *combining* two numbers to make another number.    Closure - We say a set is closed under the operation  exactly when it's the case that if both then .     Since addition of two whole numbers gives us another whole number, we have that the set is closed under . Similarly, is closed under as well. However, is *not* closed under subtraction, since (as a counterexample to the if-then statement in the definition of closure) . We know that (so the if part of the definition is true) but (so the then part of the definition is false).     We say an operation is commutative exactly when it's the case that when then ; that is, (order of performing the operation doesn't matter).     In , addition and multiplication are commutative. For example, and . We can view these pictorially:   4+11 and 11+4 on a number line    3x7 and 7x3 using area model   Let's move to the set so that subtraction is closed and our subtractions make sense. Subtraction is *not* a commutative operation since, as a counterexample, but . Similarly, division in the set is not commutative.     We say an operation is associative exactly when for all in our set it's the case that when then ; that is, (the grouping doesn't matter).     In , addition and multiplication are associative. For example, and . We can view these pictorially:   3+7+4 on number line showing associativity    3x2x4 prism showing associativity   Now in subtraction is *not* associative. As a counterexample, we have but .   Using associativity and commutativity can help us do arithmetic more quickly and easily. For example, if we were to add we can look for pairs (or triples, etc) of numbers that sum to a multiple of ten. Using associativity and commutativity we can rearrange the above to   Similarly for multiplication, we can look for numbers that multiply together to give multiples of a power of ten. This will make our multiplication much easier. For example, if we were to multiply we could use associativity and commutativity to rearrange the above to     Now we talk about properties specific to addition\/subtraction and multiplication\/division.    We call 0 the additive identity since for any number .      We call 1 the multiplicative identity since for any number .    Using the idea of identities, we can talk about inverse elements for each pair of related operations. In later sections when we discuss integers and rational numbers, we will talk about how we can turn every subtraction problem into an addition problem, and (almost) every division problem into a multiplication problem. In this sense, we can think of subtraction as being the \"same\" operation as addition, and division being the \"same\" operation as multiplication.    Let be a number. Then is the additive inverse or negative of if and only if .     In the set of integers, is the negative of since . This also means that is the negative of .    However, has no negative in the set of whole numbers, since there is no such that . So depending on the set you are working with, negatives may or may not exist.     Let be a number. Then is the multiplicative inverse or reciprocal of if and only if .     In the set of rational numbers, or fractions, is the reciprocal of since . This also means that is the reciprocal of .    Note that in any set, does not have a reciprocal, since there is no number such that since we know that for any choice of (of course, we know this fact is true, but we will carefully show *why* it is true later in this section.)   The last property we will discuss involves how multiplication and addition \"play\" together.    Let be numbers. Then we call the property that the distributive property .     The easiest way to view why distributivity holds is via a picture using the array model of multiplication. Consider a chocolate bar that measures blocks vertically and blocks horizontally. In total, the chocolate bar has blocks:   A 6x8 rectangle   Now, let's \"break\" this chocolate bar between the 3rd and 4th horizontal block thus giving us 3 blocks horizontally in the first section and 5 in the second (of course, we still have the same amount of chocolate). So we can view this now as . But we could calculate the number of blocks separately in each of the two sections, and then add them together. Obviously we would still have the same amount of chocolate. So there are blocks of chocolate.   Showing distributivity by breaking a 6x8 rectangle into a 6x3 and a 6x5 rectangle.   This idea represents the idea behind distributivity. Note that distributivity is *very* important when we start discussing methods for multiplying in a later section.   Note that we can extend the idea in the previous example to any number of \"cuts\" in our chocolate bar. We could show this more formally, but the following examples should give an idea of how this works   Let's look at again. We can break into , and into . Thus we can view as . Viewed as a chocolate bar as in the previous example:   Distributivity of (2+4)x(3+5)   We can now multiply the constituent parts and then add them together to obtain the final answer. Note that we multiply each number in the first bracket by each number in the second. So   .    There is nothing special about the numbers in the previous example. In fact, we can do this for any numbers. In fact, if are numbers then .   Distributivity of (a+b)x(c+d)     Let's use the same idea to multiply . We can split each number in terms of its place values: . Using the same idea as the previous examples we can view this as           Notes For Additional Understanding  It is just beyond the scope of this textbook, but we could show that the above properties *must* hold for addition and multiplication using a proving technique called mathematical induction for many of these. We will eventually prove that for all numbers which is usually called the property of multiplication by zero .   We can use these properties to carefully show some results about arithmetic. We will do one, and leave the others as an exercise for you.    Consequences of Properties   Related Subtraction and Division Problems  Using the definitions of subtraction and division (in terms of addition and multiplication, respectively) and the property of commutativity, if we know the answer to one subtraction or division problem (for division, with a remainder of and a nonzero quotient), we know the answer to another related subtraction or division problem.  Let's explore this with a few examples first (which is always a good idea), and then we can think about what is happening in general.   Consider the subtraction problem . Intuitively, we are taking away from to leave . However, there is no real difference between the ideas of \"taking away\" and \"leaving\". We're simply separating into two groups; one of size and one of size .   11-4 dots    11-7 dots   So and are playing similar roles here. We can see this in the definition of subtraction: we know since is the number such that . However, we can use the idea of commutativity to swap the and : and thus can be viewed as the number, when added to , to have a sum of . This is the definition of the subtraction problem So we have two related subtraction problems, and .    Now consider the division problem . This means that is the number such that (note there is no remainder here so we don't have to worry about that part of division). Like the previous example, we can use commutativity to swap the and : Thus we can view as the number, when multiplied by , to give you a product of and thus   Here is a picture of the measurement model of division on both related division problems. First :   15 divided by 5 in dots   and now :   15 divided by 3 in dots   Thus we have two related division problems: and .   If we look (somewhat) carefully at the last two examples, we notice that there is nothing special about any of the numbers in the examples; the important part in the first example is splitting the top number of the subtraction into two parts, and in the second example it's grouping our dividend horizontally and vertically (in the area model of division). We can generalize this idea to any numbers being subtracted or divided (in the case of division, with remainder of 0 and a nonzero quotient) using the exact logic of above. Let's write these out as theorems below. It's a good idea to try and prove these ourselves before looking at the proof given.    Let . If then .    Let's assume the if-part of the conditional statement is true. Assume that . Using the definition of subtraction, this means that .  We wish to show that . Let's keep that in our mind so that we know where we are working to.  Since we know that , using commutativity of addition we have that . By the definition of subtraction, this means that . Thus we have shown what we wanted to show.    The proof for division is very similar to the subtraction proof. If you have looked at the proof for subtraction, see if you can modify it to be a proof for the division result.    Let with . If (with a remainder of ) then .    Let's assume the if-part of the conditional statement is true. Assume that . Using the definition of division, this means that .  We wish to show that . Let's keep that in our mind so that we know where we are working to.  Since we know that , using commutativity of multiplication we have that . By the definition of division, this means that . Thus we have shown what we wanted to show.     The previous theorem had the condition that we had a remainder of . Show that this need not hold with a non-zero remainder; that is, find a counterexample to:  \"If , where then \".  Try a few examples with non-zero remainder. Is it true for other remainders besides zero? Compare the size of the remainder to both and . What needs to be true about the remainder for the above conditional statement to be true? Write down a modified conditional statement that is always true. Prove that you are correct.     Multiplication By Zero  Does it have to be the case that multiplication by zero always gives an answer of zero, or is that something we just decided because it works (more specifically, do we need to make an axiom covering multiplication by zero)? In fact, it's something that *must* follow from previous properties we've discussed. An important result that can be proved from axioms or previous results is called a theorem . Let's write this as a theorem, and then prove it. We have to be careful here, since we may be tempted to simplify , but we need to put ourselves in the mindset of the first person ever to think about this; we have no idea what it could equal, so we need to solve for it using some properties that we know.    If is a number then     Let be a number and let's consider , which is our unknown expression; this is what we need to solve for. Remember, we *cannot* simplify this. The key to this is trying to come up with a way of finding something equal to and then using some algebra to solve for our unknown expression.  One way of doing this is remembering the multiplicative identity and additive identity properties. Let's be very precise here, and make sure we label all of the properties we are using. By the multiplicative identity property we know and by the additive identity property we know . Using substitution of equal expressions we can write . Now using distributivity we can say that . Again, by multiplicative identity we can simplify this to . Finally, by arithmetic of equal expressions we can subtract from both sides to have .    Keep in mind what this is saying; if we want 1 to be the multiplicative identity, 0 to be the additive identity, and the properties of equality and distributivity to hold, it *must* be the case that . So this is a consequence of these properties; if we want to live in a mathematical world where these properties hold, then multiplying by zero *must* give you an answer of zero.    Division By Zero  Why did we have the condition that our divisor ? That is, why can't we divide by ? Let's see if we can show why that's the case.   Let and , so is some whole number. For now, let's assume that there is no condition on the size of the remainder . If does make sense, this means there is some unique quotient and remainder such that . Thus , but can be any number and this will still hold. Since we require that quotients are unique, this does not make sense.       "
 },
 {
   "id": "objectives-properties-of-arithmetic",
@@ -1897,7 +1942,16 @@ var ptx_lunr_docs = [
   "type": "Definition",
   "number": "3.3.2",
   "title": "",
-  "body": "  Closure - We say a set is closed under the operation  exactly when it's the case that if both then .    Since addition of two whole numbers gives us another whole number, we have that the set is closed under . Similarly, is closed under as well. However, is *not* closed under subtraction, since (as a counterexample to the if-then statement in the definition of closure) . We know that (so the if part of the definition is true) but (so the then part of the definition is false).   "
+  "body": "  Closure - We say a set is closed under the operation  exactly when it's the case that if both then .   "
+},
+{
+  "id": "subsec-PropertiesOfArithmetic-4",
+  "level": "2",
+  "url": "sec-PropertiesOfArithmeticOperations.html#subsec-PropertiesOfArithmetic-4",
+  "type": "Example",
+  "number": "3.3.3",
+  "title": "",
+  "body": " Since addition of two whole numbers gives us another whole number, we have that the set is closed under . Similarly, is closed under as well. However, is *not* closed under subtraction, since (as a counterexample to the if-then statement in the definition of closure) . We know that (so the if part of the definition is true) but (so the then part of the definition is false).  "
 },
 {
   "id": "def-Commutativity",
@@ -1906,7 +1960,16 @@ var ptx_lunr_docs = [
   "type": "Definition",
   "number": "3.3.4",
   "title": "",
-  "body": "  We say an operation is commutative exactly when it's the case that when then ; that is, (order of performing the operation doesn't matter).    In , addition and multiplication are commutative. For example, and . We can view these pictorially:    4+11 and 11+4 on a number line    3x7 and 7x3 using area model    Let's move to the set so that subtraction is closed and our subtractions make sense. Subtraction is *not* a commutative operation since, as a counterexample, but . Similarly, division in the set is not commutative.   "
+  "body": "  We say an operation is commutative exactly when it's the case that when then ; that is, (order of performing the operation doesn't matter).   "
+},
+{
+  "id": "subsec-PropertiesOfArithmetic-6",
+  "level": "2",
+  "url": "sec-PropertiesOfArithmeticOperations.html#subsec-PropertiesOfArithmetic-6",
+  "type": "Example",
+  "number": "3.3.5",
+  "title": "",
+  "body": " In , addition and multiplication are commutative. For example, and . We can view these pictorially:   4+11 and 11+4 on a number line    3x7 and 7x3 using area model   Let's move to the set so that subtraction is closed and our subtractions make sense. Subtraction is *not* a commutative operation since, as a counterexample, but . Similarly, division in the set is not commutative.  "
 },
 {
   "id": "def-Associativity",
@@ -1915,7 +1978,16 @@ var ptx_lunr_docs = [
   "type": "Definition",
   "number": "3.3.6",
   "title": "",
-  "body": "  We say an operation is associative exactly when for all in our set it's the case that when then ; that is, (grouping performing the operation doesn't matter).    In , addition and multiplication are associative. For example, and . We can view these pictorially:    3+7+4 on number line showing associativity    3x2x4 prism showing associativity    Now in subtraction is *not* associative. As a counterexample, we have but .   "
+  "body": "  We say an operation is associative exactly when for all in our set it's the case that when then ; that is, (the grouping doesn't matter).   "
+},
+{
+  "id": "subsec-PropertiesOfArithmetic-8",
+  "level": "2",
+  "url": "sec-PropertiesOfArithmeticOperations.html#subsec-PropertiesOfArithmetic-8",
+  "type": "Example",
+  "number": "3.3.7",
+  "title": "",
+  "body": " In , addition and multiplication are associative. For example, and . We can view these pictorially:   3+7+4 on number line showing associativity    3x2x4 prism showing associativity   Now in subtraction is *not* associative. As a counterexample, we have but .  "
 },
 {
   "id": "def-AIdentity",
@@ -1942,7 +2014,25 @@ var ptx_lunr_docs = [
   "type": "Definition",
   "number": "3.3.10",
   "title": "",
-  "body": "  Let be a number. Then is the additive inverse or negative of if and only if .    In the set of integers, is the negative of since . This also means that is the negative of .    However, has no negative in the set of whole numbers, since there is no such that . So depending on the set you are working with, negatives may or may not exist.   "
+  "body": "  Let be a number. Then is the additive inverse or negative of if and only if .   "
+},
+{
+  "id": "subsec-PropertiesOfArithmetic-16",
+  "level": "2",
+  "url": "sec-PropertiesOfArithmeticOperations.html#subsec-PropertiesOfArithmetic-16",
+  "type": "Example",
+  "number": "3.3.11",
+  "title": "",
+  "body": " In the set of integers, is the negative of since . This also means that is the negative of .  "
+},
+{
+  "id": "subsec-PropertiesOfArithmetic-17",
+  "level": "2",
+  "url": "sec-PropertiesOfArithmeticOperations.html#subsec-PropertiesOfArithmetic-17",
+  "type": "Example",
+  "number": "3.3.12",
+  "title": "",
+  "body": " However, has no negative in the set of whole numbers, since there is no such that . So depending on the set you are working with, negatives may or may not exist.  "
 },
 {
   "id": "def-MultiplicativeInverse",
@@ -1951,7 +2041,25 @@ var ptx_lunr_docs = [
   "type": "Definition",
   "number": "3.3.13",
   "title": "",
-  "body": "  Let be a number. Then is the multiplicative inverse or reciprocal of if and only if .    In the set of rational numbers, or fractions, is the reciprocal of since . This also means that is the reciprocal of .    Note that in any set, does not have a reciprocal, since there is no number such that since we know that for any choice of (of course, we know this fact is true, but we will carefully show *why* it is true later in this section.)   "
+  "body": "  Let be a number. Then is the multiplicative inverse or reciprocal of if and only if .   "
+},
+{
+  "id": "subsec-PropertiesOfArithmetic-19",
+  "level": "2",
+  "url": "sec-PropertiesOfArithmeticOperations.html#subsec-PropertiesOfArithmetic-19",
+  "type": "Example",
+  "number": "3.3.14",
+  "title": "",
+  "body": " In the set of rational numbers, or fractions, is the reciprocal of since . This also means that is the reciprocal of .  "
+},
+{
+  "id": "subsec-PropertiesOfArithmetic-20",
+  "level": "2",
+  "url": "sec-PropertiesOfArithmeticOperations.html#subsec-PropertiesOfArithmetic-20",
+  "type": "Example",
+  "number": "3.3.15",
+  "title": "",
+  "body": " Note that in any set, does not have a reciprocal, since there is no number such that since we know that for any choice of (of course, we know this fact is true, but we will carefully show *why* it is true later in this section.)  "
 },
 {
   "id": "def-Distributivity",
@@ -1960,30 +2068,39 @@ var ptx_lunr_docs = [
   "type": "Definition",
   "number": "3.3.16",
   "title": "",
-  "body": "  Let be numbers. Then we call the property that the distributive property .    The easiest way to view why distributivity holds is via a picture using the array model of multiplication. Consider a chocolate bar that measures blocks vertically and blocks horizontally. In total, the chocolate bar has blocks:    A 6x8 rectangle    Now, let's \"break\" this chocolate bar between the 3rd and 4th horizontal block thus giving us 3 blocks horizontally in the first section and 5 in the second (of course, we still have the same amount of chocolate). So we can view this now as . But we could calculate the number of blocks separately in each of the two sections, and then add them together. Obviously we would still have the same amount of chocolate. So there are blocks of chocolate.    Showing distributivity by breaking a 6x8 rectangle into a 6x3 and a 6x5 rectangle.    This idea represents the idea behind distributivity. Note that distributivity is *very* important when we start discussing methods for multiplying in a later section.   "
+  "body": "  Let be numbers. Then we call the property that the distributive property .   "
 },
 {
-  "id": "subsec-PropertiesOfArithmetic-17",
+  "id": "subsec-PropertiesOfArithmetic-23",
   "level": "2",
-  "url": "sec-PropertiesOfArithmeticOperations.html#subsec-PropertiesOfArithmetic-17",
+  "url": "sec-PropertiesOfArithmeticOperations.html#subsec-PropertiesOfArithmetic-23",
+  "type": "Example",
+  "number": "3.3.17",
+  "title": "",
+  "body": " The easiest way to view why distributivity holds is via a picture using the array model of multiplication. Consider a chocolate bar that measures blocks vertically and blocks horizontally. In total, the chocolate bar has blocks:   A 6x8 rectangle   Now, let's \"break\" this chocolate bar between the 3rd and 4th horizontal block thus giving us 3 blocks horizontally in the first section and 5 in the second (of course, we still have the same amount of chocolate). So we can view this now as . But we could calculate the number of blocks separately in each of the two sections, and then add them together. Obviously we would still have the same amount of chocolate. So there are blocks of chocolate.   Showing distributivity by breaking a 6x8 rectangle into a 6x3 and a 6x5 rectangle.   This idea represents the idea behind distributivity. Note that distributivity is *very* important when we start discussing methods for multiplying in a later section.  "
+},
+{
+  "id": "subsec-PropertiesOfArithmetic-25",
+  "level": "2",
+  "url": "sec-PropertiesOfArithmeticOperations.html#subsec-PropertiesOfArithmetic-25",
   "type": "Example",
   "number": "3.3.18",
   "title": "",
-  "body": " Let's look at again. We can break into , and into . Thus we can view as . Viewed as a chocolate bar as in the previous example:    Distributivity of (2+4)x(3+5)    We can now multiply the constituent parts and the add them together to obtain the final answer. Note that we multiply each number in the first bracket by each number in the second. So   .  "
+  "body": " Let's look at again. We can break into , and into . Thus we can view as . Viewed as a chocolate bar as in the previous example:   Distributivity of (2+4)x(3+5)   We can now multiply the constituent parts and then add them together to obtain the final answer. Note that we multiply each number in the first bracket by each number in the second. So   .  "
 },
 {
-  "id": "subsec-PropertiesOfArithmetic-18",
+  "id": "subsec-PropertiesOfArithmetic-26",
   "level": "2",
-  "url": "sec-PropertiesOfArithmeticOperations.html#subsec-PropertiesOfArithmetic-18",
+  "url": "sec-PropertiesOfArithmeticOperations.html#subsec-PropertiesOfArithmetic-26",
   "type": "Example",
   "number": "3.3.19",
   "title": "",
-  "body": "There is nothing special about the numbers in the previous example. In fact, we can do this for any numbers. In fact, if are numbers then .   Distributivity of (a+b)x(c+d)    "
+  "body": " There is nothing special about the numbers in the previous example. In fact, we can do this for any numbers. In fact, if are numbers then .   Distributivity of (a+b)x(c+d)   "
 },
 {
-  "id": "subsec-PropertiesOfArithmetic-19",
+  "id": "subsec-PropertiesOfArithmetic-27",
   "level": "2",
-  "url": "sec-PropertiesOfArithmeticOperations.html#subsec-PropertiesOfArithmetic-19",
+  "url": "sec-PropertiesOfArithmeticOperations.html#subsec-PropertiesOfArithmetic-27",
   "type": "Example",
   "number": "3.3.20",
   "title": "",
@@ -2005,7 +2122,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "3.3.21",
   "title": "",
-  "body": " Consider the subtraction problem . Intuitively, we are taking away from to leave . However, there is no real difference between the ideas of \"taking away\" and \"leaving\". We're simply separating into two groups; one of size and one of size .    11-4 dots    11-7 dots    So and are playing similar roles here. We can see this in the definition of addition: we know since is the number such that . However, we can use the idea of commutativity to swap the and : and thus can be viewed as the number, when added to , to have a sum of . This is the definition of the subtraction problem So we have two related subtraction problems, and .  "
+  "body": " Consider the subtraction problem . Intuitively, we are taking away from to leave . However, there is no real difference between the ideas of \"taking away\" and \"leaving\". We're simply separating into two groups; one of size and one of size .   11-4 dots    11-7 dots   So and are playing similar roles here. We can see this in the definition of subtraction: we know since is the number such that . However, we can use the idea of commutativity to swap the and : and thus can be viewed as the number, when added to , to have a sum of . This is the definition of the subtraction problem So we have two related subtraction problems, and .  "
 },
 {
   "id": "subsubsec-RelatedSubtractionandDivisionProblems-5",
@@ -2014,7 +2131,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "3.3.22",
   "title": "",
-  "body": " Now consider the division problem . This means that is the number such that (note there is no remainder here so we don't have to worry about that part of division). Like the previous example, we can use commutativity to swap the and : Thus we can view as the number, when multiplied by , to give you a product of and thus   Here is a picture of the measurement model of division on both related division problems. First :  15 divided by 5 in dots  and now :  15 divided by 3 in dots    Thus we have two related division problems: and .  "
+  "body": " Now consider the division problem . This means that is the number such that (note there is no remainder here so we don't have to worry about that part of division). Like the previous example, we can use commutativity to swap the and : Thus we can view as the number, when multiplied by , to give you a product of and thus   Here is a picture of the measurement model of division on both related division problems. First :   15 divided by 5 in dots   and now :   15 divided by 3 in dots   Thus we have two related division problems: and .  "
 },
 {
   "id": "thm-RelatedSubtraction",
@@ -2032,7 +2149,7 @@ var ptx_lunr_docs = [
   "type": "Theorem",
   "number": "3.3.24",
   "title": "",
-  "body": "  Let . If (with a remainder of ) then .    Let's assume the if-part of the conditional statement is true. Assume that . Using the definition of division, this means that .  We wish to show that . Let's keep that in our mind so that we know where we are working to.  Since we know that , using commutativity of multiplication we have that . By the definition of division, this means that . Thus we have shown what we wanted to show.   "
+  "body": "  Let with . If (with a remainder of ) then .    Let's assume the if-part of the conditional statement is true. Assume that . Using the definition of division, this means that .  We wish to show that . Let's keep that in our mind so that we know where we are working to.  Since we know that , using commutativity of multiplication we have that . By the definition of division, this means that . Thus we have shown what we wanted to show.   "
 },
 {
   "id": "subsubsec-RelatedSubtractionandDivisionProblems-10",
@@ -2053,20 +2170,20 @@ var ptx_lunr_docs = [
   "body": "theorem "
 },
 {
-  "id": "subsubsec-MultiplicationandDivisionByZero-3",
+  "id": "thm-atimeszero",
   "level": "2",
-  "url": "sec-PropertiesOfArithmeticOperations.html#subsubsec-MultiplicationandDivisionByZero-3",
-  "type": "Example",
+  "url": "sec-PropertiesOfArithmeticOperations.html#thm-atimeszero",
+  "type": "Theorem",
   "number": "3.3.26",
   "title": "",
-  "body": "   If is a number then     Let be a number and let's consider , which is our unknown expression; this is what we need to solve for. Remember, we *cannot* simplify this. The key to this is trying to come up with a way of finding something equal to and then using some algebra to solve for our unknown expression.  One way of doing this is remembering the multiplicative identity and additive identity properties. Let's be very precise here, and make sure we label all of the properties we are using. By the multiplicative identity property we know and by the additive identity property we know . Using substitution of equal expressions we can write . Now using distributivity we can say that . Again, by multiplicative identity we can simplify this to . Finally, by arithmetic of equal expressions we can subtract from both sides to have .    Keep in mind what this is saying; if we want 1 to be the multiplicative identity, 0 to be the additive identity, and the properties of equality and distributivity to hold, it *must* be the case that . So this is a consequence of these properties; if we want to live in a mathematical world where these properties hold, then multiplying by zero *must* give you an answer of zero.  "
+  "body": "  If is a number then     Let be a number and let's consider , which is our unknown expression; this is what we need to solve for. Remember, we *cannot* simplify this. The key to this is trying to come up with a way of finding something equal to and then using some algebra to solve for our unknown expression.  One way of doing this is remembering the multiplicative identity and additive identity properties. Let's be very precise here, and make sure we label all of the properties we are using. By the multiplicative identity property we know and by the additive identity property we know . Using substitution of equal expressions we can write . Now using distributivity we can say that . Again, by multiplicative identity we can simplify this to . Finally, by arithmetic of equal expressions we can subtract from both sides to have .   "
 },
 {
   "id": "subsubsec-DivisionByZero-3",
   "level": "2",
   "url": "sec-PropertiesOfArithmeticOperations.html#subsubsec-DivisionByZero-3",
   "type": "Example",
-  "number": "3.3.28",
+  "number": "3.3.27",
   "title": "",
   "body": " Let and , so is some whole number. For now, let's assume that there is no condition on the size of the remainder . If does make sense, this means there is some unique quotient and remainder such that . Thus , but can be any number and this will still hold. Since we require that quotients are unique, this does not make sense.  "
 },
@@ -2236,629 +2353,629 @@ var ptx_lunr_docs = [
   "id": "WholeNumbers-6",
   "level": "1",
   "url": "WholeNumbers-6.html",
-  "type": "Section",
+  "type": "Exercises",
   "number": "3.5",
   "title": "Supplementary Exercises",
-  "body": "Supplementary Exercises   Number Systems Questions      What is the value (in base ten) of the underlined digit in the following numbers?               Roman numerals. The symbols I, V, X, L, C, D, M represent 1, 5, 10, 50, 100, 500, 1000. Numerals are written from highest to lowest (left to right) and summed, except when a smaller numeral precedes a larger one, indicating subtraction (e.g., IV = 5 − 1 = 4). Convert to base ten:   XV  CMLXXXVII  XXIX  XLIV  DCCLXVIII  MDCCCXII        Convert each of the following to base ten.                 In each of the following groupings of twenty-five ones, identify the base used and write the number using that base’s numerals. (Insert picture of groupings.)        Order each list from least to greatest.               Each list is ordered from least to greatest. Find a possible value for each missing base so the ordering is correct (bases are integers large enough to permit the shown digits).               Fill in the missing symbol ( , , or ) between each pair.               Identify the missing base in each equation.               Is a “base one” number system possible? If so, describe it. If not, which place-value rules does it violate, and how might you adjust them to make a unary system usable?       Consider the following (non-standard rectangular) place-value system (places increase from right to left) where the number regrouped increases by three every additional place value starting with regrouping 5 ones to make one long; that is:   1st place: ones;  2nd place: up to four 1st places (so one 2nd place = five 1st places);  3rd place: up to seven 2nd places (so one 3rd place = eight 2nd places);  4th place: up to ten 3rd places; and so on.   Digits beyond 9 use uppercase letters: , , , etc.    Convert to base ten:   23  5633  AB123  1B204     Convert the base-ten numbers to this system:   97  2021  5000          Do tally marks fit our definition of a place-value number system? Justify your answer.       Convert each number to the indicated base.   to base  to base  to base  to base  to base  to base        Create your own number system: specify the digit set, the place-value rule (fixed base or mixed-base), and demonstrate how to write and interpret at least five example numbers. Include one example of addition in your system.       Find so that the equality is true (specify in the named base).               Count on your fingers in base two. What is the largest number you can represent? What about base three? Base four?       Fill the blank with a number written in the indicated base so that the statement is true.               Arithmetic Operations: Practice      Compute mentally.            Compute each difference (you may use a “same-change” strategy).            Circle the larger value.   or  or  or        Compute using the distributive property (partial products).            Evaluate.          Compute.            Find the quotient and remainder (so with ).            A bus holds 42 students. A bus is filled with students before an additional bus is used.   There are 389 students. How many full buses are needed? How many students ride on the last bus?  Suppose you have 57 busses. What is the maximum and minimum number of students where all of the busses are required?        Compute using the distributive property.           Compute mentally.            Estimate, then compute exactly.            Compute.          Find the missing number.            For each pair with , find integers and such that and .            Properties of Arithmetic: Practice      Evaluate (use standard order of operations).             State whether the set is closed under the operation. If not, give a counterexample.   under subtraction  under division  under multiplication  under addition        Use commutativity to compute mentally.             Regroup using associativity to make the computation easier.             Name the property that justifies each equality (commutative, associative, distributive, identity, or zero property).          Expand using the distributive property and simplify.      (expand to four terms)        Factor using the distributive property.             For the indicated set, give the identity element for the operation and the inverse of the given element (if it exists in the set).   Set , operation: addition; inverse of  Set , operation: multiplication; inverse of  Set , operation: addition; inverse of  Set , operation: multiplication; inverse of        Compute.             Give whole-number examples showing that the property fails for the operation.   Subtraction is not commutative.  Division is not commutative.  Subtraction is not associative.  Division is not associative.        Fill in the blanks so the statements are true (whole numbers).             Write each as with .            Compute using distribution or regrouping for efficiency.             Mark each statement True or False (whole numbers). If false, give a counterexample.      is defined  for        Perform the indicated operation.   Expand:  Factor:  Evaluate:  Simplify:        Integers: Practice      Place on a number line and order from least to greatest.            Compute. You may use a number-line or counter model.             Rewrite each difference as a sum, then compute.             Fill in the integer that makes each true.             Compute.             Use the distributive property to expand or factor.     (factor)  (factor out a common integer)        Complete the steps to show .          Fill in the blanks to show .          Verify each by computing both sides (commutative\/associative\/distributive).          Compute the quotient (integers); if not an integer, write “not an integer.”             Answer each; show the integer arithmetic.   At 6 AM it is and the temperature rises by noon. What is the noon temperature?  A hiker is at m and ascends m. New elevation?  A company has a total loss of over 12 months. What is the average monthly loss?        Compute.             Whole Numbers: Explanatory Questions      A student says, “The digit always means the number eight.” Explain why this is not generally true by comparing , , and . In each case, state the value contributed by the 8 -digit (or explain why it is not a valid digit).      Explain why and represent different numbers. Describe a blocks\/regrouping picture that makes the difference unavoidable, and compute both values in base ten.      In base five, converting gives . Explain in words why the “repeated division by 5 with remainders” algorithm produces the same digits you see when you regroup ones → longs → squares in a blocks picture.       “Same-change” subtraction: A student claims because adding to both numbers doesn’t change the answer. Do you agree? Explain why this strategy works (or when it doesn’t), using an equation or number-line argument.      Two students compute in different ways:     Explain why both methods are valid and identify the properties used in each method.      Explain why doubling–halving keeps a product the same: show that whenever is even, and discuss what changes if is odd (give a specific example).       What is the difference between an identity and an inverse for an operation? Why does every integer have an additive inverse but not every integer has a multiplicative inverse (within the integers)? Give examples that include , , and .      Use an area\/array (“chocolate bar”) model to justify . Then extend your explanation to as “cuts” in two directions.      Consider and . Explain why the first is always (give a property or model) and the second is undefined (refer to what division would have to mean).       Two students disagree about . One says “subtract a negative means the answer is always negative,” the other says “subtract a negative means add the positive.” Who is right? Explain with a model (number line or chips) and compute the result.      Complete a proof that using distribution. Fill in the blanks and explain each step in words.         A classmate orders integers by absolute value and gets: “because is the smallest number.” Explain the mistake and give the correct ordering, justifying your answer.      "
+  "body": "Supplementary Exercises   Number Systems Questions     What is the value (in base ten) of the underlined digit in the following numbers?               Roman numerals. The symbols I, V, X, L, C, D, M represent 1, 5, 10, 50, 100, 500, 1000. Numerals are written from highest to lowest (left to right) and summed, except when a smaller numeral precedes a larger one, indicating subtraction (e.g., IV = 5 − 1 = 4). Convert to base ten:   XV  CMLXXXVII  XXIX  XLIV  DCCLXVIII  MDCCCXII        Convert each of the following to base ten.                 In each of the following groupings of twenty-five ones, identify the base used and write the number using that base’s numerals. (Insert picture of groupings.)        Order each list from least to greatest.               Each list is ordered from least to greatest. Find a possible value for each missing base so the ordering is correct (bases are integers large enough to permit the shown digits).               Fill in the missing symbol ( , , or ) between each pair.               Identify the missing base in each equation.               Is a “base one” number system possible? If so, describe it. If not, which place-value rules does it violate, and how might you adjust them to make a unary system usable?       Consider the following (non-standard rectangular) place-value system (places increase from right to left) where the number regrouped increases by three every additional place value starting with regrouping 5 ones to make one long; that is:   1st place: ones;  2nd place: up to four 1st places (so one 2nd place = five 1st places);  3rd place: up to seven 2nd places (so one 3rd place = eight 2nd places);  4th place: up to ten 3rd places; and so on.   Digits beyond 9 use uppercase letters: , , , etc.    Convert to base ten:   23  5633  AB123  1B204     Convert the base-ten numbers to this system:   97  2021  5000          Do tally marks fit our definition of a place-value number system? Justify your answer.       Convert each number to the indicated base.   to base  to base  to base  to base  to base  to base        Create your own number system: specify the digit set, the place-value rule (fixed base or mixed-base), and demonstrate how to write and interpret at least five example numbers. Include one example of addition in your system.       Find so that the equality is true (specify in the named base).               Count on your fingers in base two. What is the largest number you can represent? What about base three? Base four?       Fill the blank with a number written in the indicated base so that the statement is true.              Arithmetic Operations: Practice     Compute mentally.            Compute each difference (you may use a “same-change” strategy).            Circle the larger value.   or  or  or        Compute using the distributive property (partial products).            Evaluate.          Compute.            Find the quotient and remainder (so with ).            A bus holds 42 students. A bus is filled with students before an additional bus is used.   There are 389 students. How many full buses are needed? How many students ride on the last bus?  Suppose you have 57 busses. What is the maximum and minimum number of students where all of the busses are required?        Compute using the distributive property.           Compute mentally.            Estimate, then compute exactly.            Compute.          Find the missing number.            For each pair with , find integers and such that and .           Properties of Arithmetic: Practice     Evaluate (use standard order of operations).             State whether the set is closed under the operation. If not, give a counterexample.   under subtraction  under division  under multiplication  under addition        Use commutativity to compute mentally.             Regroup using associativity to make the computation easier.             Name the property that justifies each equality (commutative, associative, distributive, identity, or zero property).          Expand using the distributive property and simplify.      (expand to four terms)        Factor using the distributive property.             For the indicated set, give the identity element for the operation and the inverse of the given element (if it exists in the set).   Set , operation: addition; inverse of  Set , operation: multiplication; inverse of  Set , operation: addition; inverse of  Set , operation: multiplication; inverse of        Compute.             Give examples showing that the property fails for the operation. Use integers for part (a) and whole numbers for the other parts.   Subtraction is not commutative.  Division is not commutative.  Subtraction is not associative.  Division is not associative.        Fill in the blanks so the statements are true (whole numbers).             Write each as with .            Compute using distribution or regrouping for efficiency.             Mark each statement True or False (whole numbers). If false, give a counterexample.      is defined  for        Perform the indicated operation.   Expand:  Factor:  Evaluate:  Simplify:       Integers: Practice     Place on a number line and order from least to greatest.            Compute. You may use a number-line or counter model.             Rewrite each difference as a sum, then compute.             Fill in the integer that makes each true.             Compute.             Use the distributive property to expand or factor.     (factor)  (factor out a common integer)        Complete the steps to show .          Fill in the blanks to show .          Verify each by computing both sides (commutative\/associative\/distributive).          Compute the quotient (integers); if not an integer, write “not an integer.”             Answer each; show the integer arithmetic.   At 6 AM it is and the temperature rises by noon. What is the noon temperature?  A hiker is at m and ascends m. New elevation?  A company has a total loss of over 12 months. What is the average monthly loss?        Compute.            Whole Numbers: Explanatory Questions     A student says, “The digit always means the number eight.” Explain why this is not generally true by comparing , , and . In each case, state the value contributed by the 8 -digit (or explain why it is not a valid digit).      Explain why and represent different numbers. Describe a blocks\/regrouping picture that makes the difference unavoidable, and compute both values in base ten.      In base five, converting gives . Explain in words why the “repeated division by 5 with remainders” algorithm produces the same digits you see when you regroup ones → longs → squares in a blocks picture.       “Same-change” subtraction: A student claims because adding to both numbers doesn’t change the answer. Do you agree? Explain why this strategy works (or when it doesn’t), using an equation or number-line argument.      Two students compute in different ways:     Explain why both methods are valid and identify the properties used in each method.      Explain why doubling–halving keeps a product the same: show that whenever is even, and discuss what changes if is odd (give a specific example).       What is the difference between an identity and an inverse for an operation? Why does every integer have an additive inverse but not every integer has a multiplicative inverse (within the integers)? Give examples that include , , and .      Use an area\/array (“chocolate bar”) model to justify . Then extend your explanation to as “cuts” in two directions.      Consider and . Explain why the first is always (give a property or model) and the second is undefined (refer to what division would have to mean).       Two students disagree about . One says “subtract a negative means the answer is always negative,” the other says “subtract a negative means add the positive.” Who is right? Explain with a model (number line or chips) and compute the result.      Complete a proof that using distribution. Fill in the blanks and explain each step in words.         A classmate orders integers by absolute value and gets: “because is the smallest number.” Explain the mistake and give the correct ordering, justifying your answer.     "
 },
 {
-  "id": "number-systems-problems-2-1",
+  "id": "number-systems-problems-2",
   "level": "2",
-  "url": "WholeNumbers-6.html#number-systems-problems-2-1",
+  "url": "WholeNumbers-6.html#number-systems-problems-2",
   "type": "Exercise",
-  "number": "3.5.1.1",
+  "number": "3.5.1",
   "title": "",
   "body": "  What is the value (in base ten) of the underlined digit in the following numbers?           "
 },
 {
-  "id": "number-systems-problems-2-2",
+  "id": "number-systems-problems-3",
   "level": "2",
-  "url": "WholeNumbers-6.html#number-systems-problems-2-2",
+  "url": "WholeNumbers-6.html#number-systems-problems-3",
   "type": "Exercise",
-  "number": "3.5.1.2",
+  "number": "3.5.2",
   "title": "",
   "body": "  Roman numerals. The symbols I, V, X, L, C, D, M represent 1, 5, 10, 50, 100, 500, 1000. Numerals are written from highest to lowest (left to right) and summed, except when a smaller numeral precedes a larger one, indicating subtraction (e.g., IV = 5 − 1 = 4). Convert to base ten:   XV  CMLXXXVII  XXIX  XLIV  DCCLXVIII  MDCCCXII    "
 },
 {
-  "id": "number-systems-problems-2-3",
+  "id": "number-systems-problems-4",
   "level": "2",
-  "url": "WholeNumbers-6.html#number-systems-problems-2-3",
+  "url": "WholeNumbers-6.html#number-systems-problems-4",
   "type": "Exercise",
-  "number": "3.5.1.3",
+  "number": "3.5.3",
   "title": "",
   "body": "  Convert each of the following to base ten.             "
 },
 {
-  "id": "number-systems-problems-2-4",
+  "id": "number-systems-problems-5",
   "level": "2",
-  "url": "WholeNumbers-6.html#number-systems-problems-2-4",
+  "url": "WholeNumbers-6.html#number-systems-problems-5",
   "type": "Exercise",
-  "number": "3.5.1.4",
+  "number": "3.5.4",
   "title": "",
   "body": "  In each of the following groupings of twenty-five ones, identify the base used and write the number using that base’s numerals. (Insert picture of groupings.)   "
 },
 {
-  "id": "number-systems-problems-2-5",
+  "id": "number-systems-problems-6",
   "level": "2",
-  "url": "WholeNumbers-6.html#number-systems-problems-2-5",
+  "url": "WholeNumbers-6.html#number-systems-problems-6",
   "type": "Exercise",
-  "number": "3.5.1.5",
+  "number": "3.5.5",
   "title": "",
   "body": "  Order each list from least to greatest.           "
 },
 {
-  "id": "number-systems-problems-2-6",
+  "id": "number-systems-problems-7",
   "level": "2",
-  "url": "WholeNumbers-6.html#number-systems-problems-2-6",
+  "url": "WholeNumbers-6.html#number-systems-problems-7",
   "type": "Exercise",
-  "number": "3.5.1.6",
+  "number": "3.5.6",
   "title": "",
   "body": "  Each list is ordered from least to greatest. Find a possible value for each missing base so the ordering is correct (bases are integers large enough to permit the shown digits).           "
 },
 {
-  "id": "number-systems-problems-2-7",
+  "id": "number-systems-problems-8",
   "level": "2",
-  "url": "WholeNumbers-6.html#number-systems-problems-2-7",
+  "url": "WholeNumbers-6.html#number-systems-problems-8",
   "type": "Exercise",
-  "number": "3.5.1.7",
+  "number": "3.5.7",
   "title": "",
   "body": "  Fill in the missing symbol ( , , or ) between each pair.           "
 },
 {
-  "id": "number-systems-problems-2-8",
+  "id": "number-systems-problems-9",
   "level": "2",
-  "url": "WholeNumbers-6.html#number-systems-problems-2-8",
+  "url": "WholeNumbers-6.html#number-systems-problems-9",
   "type": "Exercise",
-  "number": "3.5.1.8",
+  "number": "3.5.8",
   "title": "",
   "body": "  Identify the missing base in each equation.           "
 },
 {
-  "id": "number-systems-problems-2-9",
+  "id": "number-systems-problems-10",
   "level": "2",
-  "url": "WholeNumbers-6.html#number-systems-problems-2-9",
+  "url": "WholeNumbers-6.html#number-systems-problems-10",
   "type": "Exercise",
-  "number": "3.5.1.9",
+  "number": "3.5.9",
   "title": "",
   "body": "  Is a “base one” number system possible? If so, describe it. If not, which place-value rules does it violate, and how might you adjust them to make a unary system usable?   "
 },
 {
-  "id": "number-systems-problems-2-10",
+  "id": "number-systems-problems-11",
   "level": "2",
-  "url": "WholeNumbers-6.html#number-systems-problems-2-10",
+  "url": "WholeNumbers-6.html#number-systems-problems-11",
   "type": "Exercise",
-  "number": "3.5.1.10",
+  "number": "3.5.10",
   "title": "",
   "body": "  Consider the following (non-standard rectangular) place-value system (places increase from right to left) where the number regrouped increases by three every additional place value starting with regrouping 5 ones to make one long; that is:   1st place: ones;  2nd place: up to four 1st places (so one 2nd place = five 1st places);  3rd place: up to seven 2nd places (so one 3rd place = eight 2nd places);  4th place: up to ten 3rd places; and so on.   Digits beyond 9 use uppercase letters: , , , etc.    Convert to base ten:   23  5633  AB123  1B204     Convert the base-ten numbers to this system:   97  2021  5000      "
 },
 {
-  "id": "number-systems-problems-2-11",
+  "id": "number-systems-problems-12",
   "level": "2",
-  "url": "WholeNumbers-6.html#number-systems-problems-2-11",
+  "url": "WholeNumbers-6.html#number-systems-problems-12",
   "type": "Exercise",
-  "number": "3.5.1.11",
+  "number": "3.5.11",
   "title": "",
   "body": "  Do tally marks fit our definition of a place-value number system? Justify your answer.   "
 },
 {
-  "id": "number-systems-problems-2-12",
+  "id": "number-systems-problems-13",
   "level": "2",
-  "url": "WholeNumbers-6.html#number-systems-problems-2-12",
+  "url": "WholeNumbers-6.html#number-systems-problems-13",
   "type": "Exercise",
-  "number": "3.5.1.12",
+  "number": "3.5.12",
   "title": "",
   "body": "  Convert each number to the indicated base.   to base  to base  to base  to base  to base  to base    "
 },
 {
-  "id": "number-systems-problems-2-13",
+  "id": "number-systems-problems-14",
   "level": "2",
-  "url": "WholeNumbers-6.html#number-systems-problems-2-13",
+  "url": "WholeNumbers-6.html#number-systems-problems-14",
   "type": "Exercise",
-  "number": "3.5.1.13",
+  "number": "3.5.13",
   "title": "",
   "body": "  Create your own number system: specify the digit set, the place-value rule (fixed base or mixed-base), and demonstrate how to write and interpret at least five example numbers. Include one example of addition in your system.   "
 },
 {
-  "id": "number-systems-problems-2-14",
+  "id": "number-systems-problems-15",
   "level": "2",
-  "url": "WholeNumbers-6.html#number-systems-problems-2-14",
+  "url": "WholeNumbers-6.html#number-systems-problems-15",
   "type": "Exercise",
-  "number": "3.5.1.14",
+  "number": "3.5.14",
   "title": "",
   "body": "  Find so that the equality is true (specify in the named base).           "
 },
 {
-  "id": "number-systems-problems-2-15",
+  "id": "number-systems-problems-16",
   "level": "2",
-  "url": "WholeNumbers-6.html#number-systems-problems-2-15",
+  "url": "WholeNumbers-6.html#number-systems-problems-16",
   "type": "Exercise",
-  "number": "3.5.1.15",
+  "number": "3.5.15",
   "title": "",
   "body": "  Count on your fingers in base two. What is the largest number you can represent? What about base three? Base four?   "
 },
 {
-  "id": "number-systems-problems-2-16",
+  "id": "number-systems-problems-17",
   "level": "2",
-  "url": "WholeNumbers-6.html#number-systems-problems-2-16",
+  "url": "WholeNumbers-6.html#number-systems-problems-17",
   "type": "Exercise",
-  "number": "3.5.1.16",
+  "number": "3.5.16",
   "title": "",
   "body": "  Fill the blank with a number written in the indicated base so that the statement is true.           "
 },
 {
-  "id": "arithmetic-operations-practice-2-1",
+  "id": "arithmetic-operations-practice-2",
   "level": "2",
-  "url": "WholeNumbers-6.html#arithmetic-operations-practice-2-1",
+  "url": "WholeNumbers-6.html#arithmetic-operations-practice-2",
   "type": "Exercise",
-  "number": "3.5.2.1",
+  "number": "3.5.17",
   "title": "",
   "body": "  Compute mentally.        "
 },
 {
-  "id": "arithmetic-operations-practice-2-2",
+  "id": "arithmetic-operations-practice-3",
   "level": "2",
-  "url": "WholeNumbers-6.html#arithmetic-operations-practice-2-2",
+  "url": "WholeNumbers-6.html#arithmetic-operations-practice-3",
   "type": "Exercise",
-  "number": "3.5.2.2",
+  "number": "3.5.18",
   "title": "",
   "body": "  Compute each difference (you may use a “same-change” strategy).        "
 },
 {
-  "id": "arithmetic-operations-practice-2-3",
+  "id": "arithmetic-operations-practice-4",
   "level": "2",
-  "url": "WholeNumbers-6.html#arithmetic-operations-practice-2-3",
+  "url": "WholeNumbers-6.html#arithmetic-operations-practice-4",
   "type": "Exercise",
-  "number": "3.5.2.3",
+  "number": "3.5.19",
   "title": "",
   "body": "  Circle the larger value.   or  or  or    "
 },
 {
-  "id": "arithmetic-operations-practice-2-4",
+  "id": "arithmetic-operations-practice-5",
   "level": "2",
-  "url": "WholeNumbers-6.html#arithmetic-operations-practice-2-4",
+  "url": "WholeNumbers-6.html#arithmetic-operations-practice-5",
   "type": "Exercise",
-  "number": "3.5.2.4",
+  "number": "3.5.20",
   "title": "",
   "body": "  Compute using the distributive property (partial products).        "
 },
 {
-  "id": "arithmetic-operations-practice-2-5",
+  "id": "arithmetic-operations-practice-6",
   "level": "2",
-  "url": "WholeNumbers-6.html#arithmetic-operations-practice-2-5",
+  "url": "WholeNumbers-6.html#arithmetic-operations-practice-6",
   "type": "Exercise",
-  "number": "3.5.2.5",
+  "number": "3.5.21",
   "title": "",
   "body": "  Evaluate.      "
 },
 {
-  "id": "arithmetic-operations-practice-2-6",
+  "id": "arithmetic-operations-practice-7",
   "level": "2",
-  "url": "WholeNumbers-6.html#arithmetic-operations-practice-2-6",
+  "url": "WholeNumbers-6.html#arithmetic-operations-practice-7",
   "type": "Exercise",
-  "number": "3.5.2.6",
+  "number": "3.5.22",
   "title": "",
   "body": "  Compute.        "
 },
 {
-  "id": "arithmetic-operations-practice-2-7",
+  "id": "arithmetic-operations-practice-8",
   "level": "2",
-  "url": "WholeNumbers-6.html#arithmetic-operations-practice-2-7",
+  "url": "WholeNumbers-6.html#arithmetic-operations-practice-8",
   "type": "Exercise",
-  "number": "3.5.2.7",
+  "number": "3.5.23",
   "title": "",
   "body": "  Find the quotient and remainder (so with ).        "
 },
 {
-  "id": "arithmetic-operations-practice-2-8",
+  "id": "arithmetic-operations-practice-9",
   "level": "2",
-  "url": "WholeNumbers-6.html#arithmetic-operations-practice-2-8",
+  "url": "WholeNumbers-6.html#arithmetic-operations-practice-9",
   "type": "Exercise",
-  "number": "3.5.2.8",
+  "number": "3.5.24",
   "title": "",
   "body": "  A bus holds 42 students. A bus is filled with students before an additional bus is used.   There are 389 students. How many full buses are needed? How many students ride on the last bus?  Suppose you have 57 busses. What is the maximum and minimum number of students where all of the busses are required?    "
 },
 {
-  "id": "arithmetic-operations-practice-2-9",
+  "id": "arithmetic-operations-practice-10",
   "level": "2",
-  "url": "WholeNumbers-6.html#arithmetic-operations-practice-2-9",
+  "url": "WholeNumbers-6.html#arithmetic-operations-practice-10",
   "type": "Exercise",
-  "number": "3.5.2.9",
+  "number": "3.5.25",
   "title": "",
   "body": "  Compute using the distributive property.       "
 },
 {
-  "id": "arithmetic-operations-practice-2-10",
+  "id": "arithmetic-operations-practice-11",
   "level": "2",
-  "url": "WholeNumbers-6.html#arithmetic-operations-practice-2-10",
+  "url": "WholeNumbers-6.html#arithmetic-operations-practice-11",
   "type": "Exercise",
-  "number": "3.5.2.10",
+  "number": "3.5.26",
   "title": "",
   "body": "  Compute mentally.        "
 },
 {
-  "id": "arithmetic-operations-practice-2-11",
+  "id": "arithmetic-operations-practice-12",
   "level": "2",
-  "url": "WholeNumbers-6.html#arithmetic-operations-practice-2-11",
+  "url": "WholeNumbers-6.html#arithmetic-operations-practice-12",
   "type": "Exercise",
-  "number": "3.5.2.11",
+  "number": "3.5.27",
   "title": "",
   "body": "  Estimate, then compute exactly.        "
 },
 {
-  "id": "arithmetic-operations-practice-2-12",
+  "id": "arithmetic-operations-practice-13",
   "level": "2",
-  "url": "WholeNumbers-6.html#arithmetic-operations-practice-2-12",
+  "url": "WholeNumbers-6.html#arithmetic-operations-practice-13",
   "type": "Exercise",
-  "number": "3.5.2.12",
+  "number": "3.5.28",
   "title": "",
   "body": "  Compute.      "
 },
 {
-  "id": "arithmetic-operations-practice-2-13",
+  "id": "arithmetic-operations-practice-14",
   "level": "2",
-  "url": "WholeNumbers-6.html#arithmetic-operations-practice-2-13",
+  "url": "WholeNumbers-6.html#arithmetic-operations-practice-14",
   "type": "Exercise",
-  "number": "3.5.2.13",
+  "number": "3.5.29",
   "title": "",
   "body": "  Find the missing number.        "
 },
 {
-  "id": "arithmetic-operations-practice-2-14",
+  "id": "arithmetic-operations-practice-15",
   "level": "2",
-  "url": "WholeNumbers-6.html#arithmetic-operations-practice-2-14",
+  "url": "WholeNumbers-6.html#arithmetic-operations-practice-15",
   "type": "Exercise",
-  "number": "3.5.2.14",
+  "number": "3.5.30",
   "title": "",
   "body": "  For each pair with , find integers and such that and .        "
 },
 {
-  "id": "properties-of-arithmetic-practice-2-1",
+  "id": "properties-of-arithmetic-practice-2",
   "level": "2",
-  "url": "WholeNumbers-6.html#properties-of-arithmetic-practice-2-1",
+  "url": "WholeNumbers-6.html#properties-of-arithmetic-practice-2",
   "type": "Exercise",
-  "number": "3.5.3.1",
+  "number": "3.5.31",
   "title": "",
   "body": "  Evaluate (use standard order of operations).         "
 },
 {
-  "id": "properties-of-arithmetic-practice-2-2",
+  "id": "properties-of-arithmetic-practice-3",
   "level": "2",
-  "url": "WholeNumbers-6.html#properties-of-arithmetic-practice-2-2",
+  "url": "WholeNumbers-6.html#properties-of-arithmetic-practice-3",
   "type": "Exercise",
-  "number": "3.5.3.2",
+  "number": "3.5.32",
   "title": "",
   "body": "  State whether the set is closed under the operation. If not, give a counterexample.   under subtraction  under division  under multiplication  under addition    "
 },
 {
-  "id": "properties-of-arithmetic-practice-2-3",
+  "id": "properties-of-arithmetic-practice-4",
   "level": "2",
-  "url": "WholeNumbers-6.html#properties-of-arithmetic-practice-2-3",
+  "url": "WholeNumbers-6.html#properties-of-arithmetic-practice-4",
   "type": "Exercise",
-  "number": "3.5.3.3",
+  "number": "3.5.33",
   "title": "",
   "body": "  Use commutativity to compute mentally.         "
 },
 {
-  "id": "properties-of-arithmetic-practice-2-4",
+  "id": "properties-of-arithmetic-practice-5",
   "level": "2",
-  "url": "WholeNumbers-6.html#properties-of-arithmetic-practice-2-4",
+  "url": "WholeNumbers-6.html#properties-of-arithmetic-practice-5",
   "type": "Exercise",
-  "number": "3.5.3.4",
+  "number": "3.5.34",
   "title": "",
   "body": "  Regroup using associativity to make the computation easier.         "
 },
 {
-  "id": "properties-of-arithmetic-practice-2-5",
+  "id": "properties-of-arithmetic-practice-6",
   "level": "2",
-  "url": "WholeNumbers-6.html#properties-of-arithmetic-practice-2-5",
+  "url": "WholeNumbers-6.html#properties-of-arithmetic-practice-6",
   "type": "Exercise",
-  "number": "3.5.3.5",
+  "number": "3.5.35",
   "title": "",
   "body": "  Name the property that justifies each equality (commutative, associative, distributive, identity, or zero property).      "
 },
 {
-  "id": "properties-of-arithmetic-practice-2-6",
+  "id": "properties-of-arithmetic-practice-7",
   "level": "2",
-  "url": "WholeNumbers-6.html#properties-of-arithmetic-practice-2-6",
+  "url": "WholeNumbers-6.html#properties-of-arithmetic-practice-7",
   "type": "Exercise",
-  "number": "3.5.3.6",
+  "number": "3.5.36",
   "title": "",
   "body": "  Expand using the distributive property and simplify.      (expand to four terms)    "
 },
 {
-  "id": "properties-of-arithmetic-practice-2-7",
+  "id": "properties-of-arithmetic-practice-8",
   "level": "2",
-  "url": "WholeNumbers-6.html#properties-of-arithmetic-practice-2-7",
+  "url": "WholeNumbers-6.html#properties-of-arithmetic-practice-8",
   "type": "Exercise",
-  "number": "3.5.3.7",
+  "number": "3.5.37",
   "title": "",
   "body": "  Factor using the distributive property.         "
 },
 {
-  "id": "properties-of-arithmetic-practice-2-8",
+  "id": "properties-of-arithmetic-practice-9",
   "level": "2",
-  "url": "WholeNumbers-6.html#properties-of-arithmetic-practice-2-8",
+  "url": "WholeNumbers-6.html#properties-of-arithmetic-practice-9",
   "type": "Exercise",
-  "number": "3.5.3.8",
+  "number": "3.5.38",
   "title": "",
   "body": "  For the indicated set, give the identity element for the operation and the inverse of the given element (if it exists in the set).   Set , operation: addition; inverse of  Set , operation: multiplication; inverse of  Set , operation: addition; inverse of  Set , operation: multiplication; inverse of    "
 },
 {
-  "id": "properties-of-arithmetic-practice-2-9",
+  "id": "properties-of-arithmetic-practice-10",
   "level": "2",
-  "url": "WholeNumbers-6.html#properties-of-arithmetic-practice-2-9",
+  "url": "WholeNumbers-6.html#properties-of-arithmetic-practice-10",
   "type": "Exercise",
-  "number": "3.5.3.9",
+  "number": "3.5.39",
   "title": "",
   "body": "  Compute.         "
 },
 {
-  "id": "properties-of-arithmetic-practice-2-10",
+  "id": "properties-of-arithmetic-practice-11",
   "level": "2",
-  "url": "WholeNumbers-6.html#properties-of-arithmetic-practice-2-10",
+  "url": "WholeNumbers-6.html#properties-of-arithmetic-practice-11",
   "type": "Exercise",
-  "number": "3.5.3.10",
+  "number": "3.5.40",
   "title": "",
-  "body": "  Give whole-number examples showing that the property fails for the operation.   Subtraction is not commutative.  Division is not commutative.  Subtraction is not associative.  Division is not associative.    "
+  "body": "  Give examples showing that the property fails for the operation. Use integers for part (a) and whole numbers for the other parts.   Subtraction is not commutative.  Division is not commutative.  Subtraction is not associative.  Division is not associative.    "
 },
 {
-  "id": "properties-of-arithmetic-practice-2-11",
+  "id": "properties-of-arithmetic-practice-12",
   "level": "2",
-  "url": "WholeNumbers-6.html#properties-of-arithmetic-practice-2-11",
+  "url": "WholeNumbers-6.html#properties-of-arithmetic-practice-12",
   "type": "Exercise",
-  "number": "3.5.3.11",
+  "number": "3.5.41",
   "title": "",
   "body": "  Fill in the blanks so the statements are true (whole numbers).         "
 },
 {
-  "id": "properties-of-arithmetic-practice-2-12",
+  "id": "properties-of-arithmetic-practice-13",
   "level": "2",
-  "url": "WholeNumbers-6.html#properties-of-arithmetic-practice-2-12",
+  "url": "WholeNumbers-6.html#properties-of-arithmetic-practice-13",
   "type": "Exercise",
-  "number": "3.5.3.12",
+  "number": "3.5.42",
   "title": "",
   "body": "  Write each as with .        "
 },
 {
-  "id": "properties-of-arithmetic-practice-2-13",
+  "id": "properties-of-arithmetic-practice-14",
   "level": "2",
-  "url": "WholeNumbers-6.html#properties-of-arithmetic-practice-2-13",
+  "url": "WholeNumbers-6.html#properties-of-arithmetic-practice-14",
   "type": "Exercise",
-  "number": "3.5.3.13",
+  "number": "3.5.43",
   "title": "",
   "body": "  Compute using distribution or regrouping for efficiency.         "
 },
 {
-  "id": "properties-of-arithmetic-practice-2-14",
+  "id": "properties-of-arithmetic-practice-15",
   "level": "2",
-  "url": "WholeNumbers-6.html#properties-of-arithmetic-practice-2-14",
+  "url": "WholeNumbers-6.html#properties-of-arithmetic-practice-15",
   "type": "Exercise",
-  "number": "3.5.3.14",
+  "number": "3.5.44",
   "title": "",
   "body": "  Mark each statement True or False (whole numbers). If false, give a counterexample.      is defined  for    "
 },
 {
-  "id": "properties-of-arithmetic-practice-2-15",
+  "id": "properties-of-arithmetic-practice-16",
   "level": "2",
-  "url": "WholeNumbers-6.html#properties-of-arithmetic-practice-2-15",
+  "url": "WholeNumbers-6.html#properties-of-arithmetic-practice-16",
   "type": "Exercise",
-  "number": "3.5.3.15",
+  "number": "3.5.45",
   "title": "",
   "body": "  Perform the indicated operation.   Expand:  Factor:  Evaluate:  Simplify:    "
 },
 {
-  "id": "integers-practice-tailored-2-1",
+  "id": "integers-practice-tailored-2",
   "level": "2",
-  "url": "WholeNumbers-6.html#integers-practice-tailored-2-1",
+  "url": "WholeNumbers-6.html#integers-practice-tailored-2",
   "type": "Exercise",
-  "number": "3.5.4.1",
+  "number": "3.5.46",
   "title": "",
   "body": "  Place on a number line and order from least to greatest.        "
 },
 {
-  "id": "integers-practice-tailored-2-2",
+  "id": "integers-practice-tailored-3",
   "level": "2",
-  "url": "WholeNumbers-6.html#integers-practice-tailored-2-2",
+  "url": "WholeNumbers-6.html#integers-practice-tailored-3",
   "type": "Exercise",
-  "number": "3.5.4.2",
+  "number": "3.5.47",
   "title": "",
   "body": "  Compute. You may use a number-line or counter model.         "
 },
 {
-  "id": "integers-practice-tailored-2-3",
+  "id": "integers-practice-tailored-4",
   "level": "2",
-  "url": "WholeNumbers-6.html#integers-practice-tailored-2-3",
+  "url": "WholeNumbers-6.html#integers-practice-tailored-4",
   "type": "Exercise",
-  "number": "3.5.4.3",
+  "number": "3.5.48",
   "title": "",
   "body": "  Rewrite each difference as a sum, then compute.         "
 },
 {
-  "id": "integers-practice-tailored-2-4",
+  "id": "integers-practice-tailored-5",
   "level": "2",
-  "url": "WholeNumbers-6.html#integers-practice-tailored-2-4",
+  "url": "WholeNumbers-6.html#integers-practice-tailored-5",
   "type": "Exercise",
-  "number": "3.5.4.4",
+  "number": "3.5.49",
   "title": "",
   "body": "  Fill in the integer that makes each true.         "
 },
 {
-  "id": "integers-practice-tailored-2-5",
+  "id": "integers-practice-tailored-6",
   "level": "2",
-  "url": "WholeNumbers-6.html#integers-practice-tailored-2-5",
+  "url": "WholeNumbers-6.html#integers-practice-tailored-6",
   "type": "Exercise",
-  "number": "3.5.4.5",
+  "number": "3.5.50",
   "title": "",
   "body": "  Compute.         "
 },
 {
-  "id": "integers-practice-tailored-2-6",
+  "id": "integers-practice-tailored-7",
   "level": "2",
-  "url": "WholeNumbers-6.html#integers-practice-tailored-2-6",
+  "url": "WholeNumbers-6.html#integers-practice-tailored-7",
   "type": "Exercise",
-  "number": "3.5.4.6",
+  "number": "3.5.51",
   "title": "",
   "body": "  Use the distributive property to expand or factor.     (factor)  (factor out a common integer)    "
 },
 {
-  "id": "integers-practice-tailored-2-7",
+  "id": "integers-practice-tailored-8",
   "level": "2",
-  "url": "WholeNumbers-6.html#integers-practice-tailored-2-7",
+  "url": "WholeNumbers-6.html#integers-practice-tailored-8",
   "type": "Exercise",
-  "number": "3.5.4.7",
+  "number": "3.5.52",
   "title": "",
   "body": "  Complete the steps to show .      "
 },
 {
-  "id": "integers-practice-tailored-2-8",
+  "id": "integers-practice-tailored-9",
   "level": "2",
-  "url": "WholeNumbers-6.html#integers-practice-tailored-2-8",
+  "url": "WholeNumbers-6.html#integers-practice-tailored-9",
   "type": "Exercise",
-  "number": "3.5.4.8",
+  "number": "3.5.53",
   "title": "",
   "body": "  Fill in the blanks to show .      "
 },
 {
-  "id": "integers-practice-tailored-2-9",
+  "id": "integers-practice-tailored-10",
   "level": "2",
-  "url": "WholeNumbers-6.html#integers-practice-tailored-2-9",
+  "url": "WholeNumbers-6.html#integers-practice-tailored-10",
   "type": "Exercise",
-  "number": "3.5.4.9",
+  "number": "3.5.54",
   "title": "",
   "body": "  Verify each by computing both sides (commutative\/associative\/distributive).      "
 },
 {
-  "id": "integers-practice-tailored-2-10",
+  "id": "integers-practice-tailored-11",
   "level": "2",
-  "url": "WholeNumbers-6.html#integers-practice-tailored-2-10",
+  "url": "WholeNumbers-6.html#integers-practice-tailored-11",
   "type": "Exercise",
-  "number": "3.5.4.10",
+  "number": "3.5.55",
   "title": "",
   "body": "  Compute the quotient (integers); if not an integer, write “not an integer.”         "
 },
 {
-  "id": "integers-practice-tailored-2-11",
+  "id": "integers-practice-tailored-12",
   "level": "2",
-  "url": "WholeNumbers-6.html#integers-practice-tailored-2-11",
+  "url": "WholeNumbers-6.html#integers-practice-tailored-12",
   "type": "Exercise",
-  "number": "3.5.4.11",
+  "number": "3.5.56",
   "title": "",
   "body": "  Answer each; show the integer arithmetic.   At 6 AM it is and the temperature rises by noon. What is the noon temperature?  A hiker is at m and ascends m. New elevation?  A company has a total loss of over 12 months. What is the average monthly loss?    "
 },
 {
-  "id": "integers-practice-tailored-2-12",
+  "id": "integers-practice-tailored-13",
   "level": "2",
-  "url": "WholeNumbers-6.html#integers-practice-tailored-2-12",
+  "url": "WholeNumbers-6.html#integers-practice-tailored-13",
   "type": "Exercise",
-  "number": "3.5.4.12",
+  "number": "3.5.57",
   "title": "",
   "body": "  Compute.         "
 },
 {
-  "id": "whole-numbers-explanatory-2-1",
+  "id": "whole-numbers-explanatory-2",
   "level": "2",
-  "url": "WholeNumbers-6.html#whole-numbers-explanatory-2-1",
+  "url": "WholeNumbers-6.html#whole-numbers-explanatory-2",
   "type": "Exercise",
-  "number": "3.5.5.1",
+  "number": "3.5.58",
   "title": "",
   "body": "  A student says, “The digit always means the number eight.” Explain why this is not generally true by comparing , , and . In each case, state the value contributed by the 8 -digit (or explain why it is not a valid digit).   "
 },
 {
-  "id": "whole-numbers-explanatory-2-2",
+  "id": "whole-numbers-explanatory-3",
   "level": "2",
-  "url": "WholeNumbers-6.html#whole-numbers-explanatory-2-2",
+  "url": "WholeNumbers-6.html#whole-numbers-explanatory-3",
   "type": "Exercise",
-  "number": "3.5.5.2",
+  "number": "3.5.59",
   "title": "",
   "body": "  Explain why and represent different numbers. Describe a blocks\/regrouping picture that makes the difference unavoidable, and compute both values in base ten.   "
 },
 {
-  "id": "whole-numbers-explanatory-2-3",
+  "id": "whole-numbers-explanatory-4",
   "level": "2",
-  "url": "WholeNumbers-6.html#whole-numbers-explanatory-2-3",
+  "url": "WholeNumbers-6.html#whole-numbers-explanatory-4",
   "type": "Exercise",
-  "number": "3.5.5.3",
+  "number": "3.5.60",
   "title": "",
   "body": "  In base five, converting gives . Explain in words why the “repeated division by 5 with remainders” algorithm produces the same digits you see when you regroup ones → longs → squares in a blocks picture.   "
 },
 {
-  "id": "whole-numbers-explanatory-2-4",
+  "id": "whole-numbers-explanatory-5",
   "level": "2",
-  "url": "WholeNumbers-6.html#whole-numbers-explanatory-2-4",
+  "url": "WholeNumbers-6.html#whole-numbers-explanatory-5",
   "type": "Exercise",
-  "number": "3.5.5.4",
+  "number": "3.5.61",
   "title": "",
   "body": "  “Same-change” subtraction: A student claims because adding to both numbers doesn’t change the answer. Do you agree? Explain why this strategy works (or when it doesn’t), using an equation or number-line argument.   "
 },
 {
-  "id": "whole-numbers-explanatory-2-5",
+  "id": "whole-numbers-explanatory-6",
   "level": "2",
-  "url": "WholeNumbers-6.html#whole-numbers-explanatory-2-5",
+  "url": "WholeNumbers-6.html#whole-numbers-explanatory-6",
   "type": "Exercise",
-  "number": "3.5.5.5",
+  "number": "3.5.62",
   "title": "",
   "body": "  Two students compute in different ways:     Explain why both methods are valid and identify the properties used in each method.   "
 },
 {
-  "id": "whole-numbers-explanatory-2-6",
+  "id": "whole-numbers-explanatory-7",
   "level": "2",
-  "url": "WholeNumbers-6.html#whole-numbers-explanatory-2-6",
+  "url": "WholeNumbers-6.html#whole-numbers-explanatory-7",
   "type": "Exercise",
-  "number": "3.5.5.6",
+  "number": "3.5.63",
   "title": "",
   "body": "  Explain why doubling–halving keeps a product the same: show that whenever is even, and discuss what changes if is odd (give a specific example).   "
 },
 {
-  "id": "whole-numbers-explanatory-2-7",
+  "id": "whole-numbers-explanatory-8",
   "level": "2",
-  "url": "WholeNumbers-6.html#whole-numbers-explanatory-2-7",
+  "url": "WholeNumbers-6.html#whole-numbers-explanatory-8",
   "type": "Exercise",
-  "number": "3.5.5.7",
+  "number": "3.5.64",
   "title": "",
   "body": "  What is the difference between an identity and an inverse for an operation? Why does every integer have an additive inverse but not every integer has a multiplicative inverse (within the integers)? Give examples that include , , and .   "
 },
 {
-  "id": "whole-numbers-explanatory-2-8",
+  "id": "whole-numbers-explanatory-9",
   "level": "2",
-  "url": "WholeNumbers-6.html#whole-numbers-explanatory-2-8",
+  "url": "WholeNumbers-6.html#whole-numbers-explanatory-9",
   "type": "Exercise",
-  "number": "3.5.5.8",
+  "number": "3.5.65",
   "title": "",
   "body": "  Use an area\/array (“chocolate bar”) model to justify . Then extend your explanation to as “cuts” in two directions.   "
 },
 {
-  "id": "whole-numbers-explanatory-2-9",
+  "id": "whole-numbers-explanatory-10",
   "level": "2",
-  "url": "WholeNumbers-6.html#whole-numbers-explanatory-2-9",
+  "url": "WholeNumbers-6.html#whole-numbers-explanatory-10",
   "type": "Exercise",
-  "number": "3.5.5.9",
+  "number": "3.5.66",
   "title": "",
   "body": "  Consider and . Explain why the first is always (give a property or model) and the second is undefined (refer to what division would have to mean).   "
 },
 {
-  "id": "whole-numbers-explanatory-2-10",
+  "id": "whole-numbers-explanatory-11",
   "level": "2",
-  "url": "WholeNumbers-6.html#whole-numbers-explanatory-2-10",
+  "url": "WholeNumbers-6.html#whole-numbers-explanatory-11",
   "type": "Exercise",
-  "number": "3.5.5.10",
+  "number": "3.5.67",
   "title": "",
   "body": "  Two students disagree about . One says “subtract a negative means the answer is always negative,” the other says “subtract a negative means add the positive.” Who is right? Explain with a model (number line or chips) and compute the result.   "
 },
 {
-  "id": "whole-numbers-explanatory-2-11",
+  "id": "whole-numbers-explanatory-12",
   "level": "2",
-  "url": "WholeNumbers-6.html#whole-numbers-explanatory-2-11",
+  "url": "WholeNumbers-6.html#whole-numbers-explanatory-12",
   "type": "Exercise",
-  "number": "3.5.5.11",
+  "number": "3.5.68",
   "title": "",
   "body": "  Complete a proof that using distribution. Fill in the blanks and explain each step in words.      "
 },
 {
-  "id": "whole-numbers-explanatory-2-12",
+  "id": "whole-numbers-explanatory-13",
   "level": "2",
-  "url": "WholeNumbers-6.html#whole-numbers-explanatory-2-12",
+  "url": "WholeNumbers-6.html#whole-numbers-explanatory-13",
   "type": "Exercise",
-  "number": "3.5.5.12",
+  "number": "3.5.69",
   "title": "",
   "body": "  A classmate orders integers by absolute value and gets: “because is the smallest number.” Explain the mistake and give the correct ordering, justifying your answer.   "
 },
