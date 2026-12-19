@@ -1,7 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-
-
 <chapter xml:id="WholeNumbers">
         <title>Whole Numbers and Integers</title>
             <section xml:id="sec-2_1NumberSystemsAndPlaceValue">
@@ -35,29 +33,30 @@
                     
   
 
-  <p>
+  <introduction>
+    <p>
     Place value is a very important concept that allows us to write down very large (and very small) numbers in a small amount of space. If we didn't have the concept of place value, we could simply (but not usefully) use the number of "ticks" we wanted to write down to represent that number. For example, if we wanted to write down "twenty" we would do something like the following:
   </p>
-  <p>
-     <image source="WholeNumbers/20Ticks.svg">
+  <image source="WholeNumbers/20Ticks.svg">
         <shortdescription>20 tick marks</shortdescription>
-     </image> 
-  </p>
+     </image>
   <p>
      And if we want to represent the number "one hundred and twelve" we would write:
      
   </p>
-  <p>
-      <image source="WholeNumbers/112Ticks.svg">
+  <image source="WholeNumbers/112Ticks.svg">
         <shortdescription>112 tick marks</shortdescription>
       </image>
-  </p>
   <p>
       You can see how difficult it would be to write down and understand large numbers, or to easily do operations with them, like addition, subtraction, multiplication, and division.
   </p>
   <p>
       The idea of place value is incredibly powerful. It allows us to represent quantities with something more compact and useful than "a bunch of ticks". For example, the number ten is (usually) represented by 10, which is really a 1 followed by a 0. In this chapter, we'll talk about the concept of place value, what we need in order to be able to express any number using the idea of place value (called a numeration system), and how we can use the ideas of place value to easily add, subtract, multiply, and divide whole numbers. 
   </p>
+
+
+
+    </introduction>
 
 
 
@@ -68,11 +67,9 @@
     <p>
         Consider the following objects:
     </p>
-    <p>
-        <image source="WholeNumbers/5Ticks.svg">
+    <image source="WholeNumbers/5Ticks.svg">
             <shortdescription>5 tick marks</shortdescription>
         </image>
-    </p>
     <p>
         In order to work with the idea of quantities, we want some symbol to represent this number of quantities, and other numbers of quantities too. In the Western world (and much of the rest of the world too) we've chosen the symbol "5" to represent these quantities. Note that it doesn't mean these particular five things, but simply the idea of having that many of anything.
     </p>
@@ -118,22 +115,18 @@
 <p>
     How does place value work? Let's see what happens as we count up from one to twelve:
 </p>
-<p>
-    <image source="WholeNumbers/Section 4.1 - 2.svg">
+<image source="WholeNumbers/Section 4.1 - 2.svg">
         <shortdescription>Counting from 1 to 12 using counting blocks</shortdescription>
     </image>
-</p>
 <p>
     The idea is that once we reach nine ticks, we "run out" of digits to express any larger numbers with their own symbol. So, we group ten of these together to make one "ten" and we express this as a digit to the left of the ones place.
 </p>
 <p>
-    Similarly, let's count from ninety-seven to one hundred-three:
+    Similarly, let's count from ninety-seven to one hundred and three:
 </p>
-<p>
-    <image source="WholeNumbers/Section 4.1 - 3.svg">
+<image source="WholeNumbers/Section 4.1 - 3.svg">
         <shortdescription>Counting from 97 to 103 using counting blocks</shortdescription>
     </image>
-</p>
 <p>
     You can see once we add an additional tick (or one) to ninety-nine, we then have ten ones. So we regroup those ones to one ten. Now this gives us ten tens, and since we have ten of those, we need to regroup them into a new place, called the hundreds place.
 </p>
@@ -153,9 +146,9 @@
     This idea of expressing a number in its places will be very helpful later on. For example we can write
     
 </p>
-<me>
+<p><md><mrow>
     57642 = 5\times 10^4 + 7 \times 10^3 + 6 \times 10^2 + 4 \times 10^1 + 2 \times 10^0.
-</me>
+</mrow></md></p>
 <p>
     We call this the <term>expanded place form</term> of a number. Note that we write <m>10</m> as <m>10^1</m> and <m>1</m> as <m>10^0</m> to highlight the pattern of decreasing exponents as you move from left to right.
 </p>
@@ -169,16 +162,14 @@
 <p>
     Let's try writing "thirteen" in a few different bases so that you get a feel for what is happening:
 </p>
-<p>
-    <image source="WholeNumbers/Section 4.1 - 4.svg">
+<image source="WholeNumbers/Section 4.1 - 4.svg">
         <shortdescription>Counting blocks of thirteen in different bases</shortdescription>
     </image>
-</p>
 <p>
     We can write these as the following numerals (note that the base is written as a subscript so that you know what base each number is in. We'll keep this practice up when needed.)
-    <me>
+    <md><mrow>
         13_{ten} \ 15_{eight} \ 23_{five} \ 11_{twelve} \ 1101_{two}
-    </me>
+    </mrow></md>
     
 </p>
 
@@ -208,56 +199,46 @@
     
 <example>
     
-<p> Let's start in base ten. Suppose we wanted to write the base ten number 25 in base four. We can start by thinking to breaking up all of the base ten groupings into single ones:
+<p> Let's start in base ten. Suppose we wanted to write the base ten number 25 in base four. We can start by thinking of breaking up all of the base ten groupings into single ones:
     </p>
-<p>
-    <image source="WholeNumbers/Example 4.2 - 1.svg">
+<image source="WholeNumbers/Example 4.2 - 1.svg">
         <shortdescription>Expressing 2 tens and 5 ones as 25 ones in base ten blocks</shortdescription>
     </image>
-</p>
 <p>
     Then, we can make as many groups of four ones (longs) as possible (we'll regroup those later):
 </p>
 <p>
     There! We've made six longs, and we have 1 one left over. Now we have more than four longs so let's regroup four of them into one sixteen (square):
 </p>
-<p>
-    <image source="WholeNumbers/Example 4.2 - 2.svg">
+<image source="WholeNumbers/Example 4.2 - 2.svg">
         <shortdescription>Regrouping 25 ones into 6 longs and 1 one in base four</shortdescription>
     </image>
-</p>
 <p>
     Now, we have 1 square, 2 longs, and 1 one. So we can write this number as <m>121_{four}</m>.
 
 
 </p>
-<p>
-    <image source="WholeNumbers/Example 4.2 - 3.svg">
+<image source="WholeNumbers/Example 4.2 - 3.svg">
         <shortdescription>Regrouping 6 longs and 1 one as 1 square 2 longs and 1 one in base four</shortdescription>
     </image>
-</p>
 </example> 
 <p>
     Let's do one more example: </p>
 
     <example>
         <p>Let's write the number 77 in base five. First, we make as many groups of five as we can:</p>
-        <p>
-            <image source="WholeNumbers/Example 4.3 - 1.svg">
+        <image source="WholeNumbers/Example 4.3 - 1.svg">
                 <shortdescription>Regrouping 77 ones into longs in base five</shortdescription>
             </image>
-        </p>
         <p>
             We have divided the 77 ones into 15 groups of five (longs) with 2 remaining. 
         </p>
         <p>
             Now we group our 15 longs into groups of five, giving us groups of twenty-five, or squares:
         </p>
-        <p>
-            <image source="WholeNumbers/Example 4.3 - 2.svg">
+        <image source="WholeNumbers/Example 4.3 - 2.svg">
                 <shortdescription>Regrouping longs as squares in base five</shortdescription>
             </image>
-        </p>
         <p>
             Now we have 3 squares, and 2 ones. Can we write this as <m>32_{five}</m>? No! Be careful here. We are missing a place; we have no fives, so we need to indicate that with the digit 0: so we should write <m>302_{five}</m>. Note that <m>32_{five}</m> is 3 fives and 2 ones, which is 17 (in base ten). This is why that 0 digit is important!
         </p>
@@ -266,7 +247,7 @@
     <p>
         Let's analyze the examples above to come up with a procedure to convert any base ten number into a different base.
     </p>
-    <ol>
+    <p><ol>
         <li>
             <p>
                 Divide our base into the number of ones. The remainder is our ones digit.
@@ -286,21 +267,19 @@
                 Repeat the previous step until we have a quotient of 0. Then you have your number in the desired base.
             </p>
         </li>
-    </ol>
+    </ol></p>
     <p>
         Let's view the previous example in terms of division:
     </p>
-    <p>
-        <image source="WholeNumbers/Section 4.1 - 5.svg">
+    <image source="WholeNumbers/Section 4.1 - 5.svg">
             <shortdescription>Long division of 77 by 5 and relation to base five blocks</shortdescription>
         </image>
-        <image source="WholeNumbers/Section 4.1 - 6.svg">
+   <image source="WholeNumbers/Section 4.1 - 6.svg">
             <shortdescription>Long division of 15 by 5 and relation to base five blocks</shortdescription>
         </image>
-    </p>
    <exercise>
       <p> Convert the following numbers from base ten to the indicated base:</p>
-       <ol>
+       <p><ol>
            <li>
                <p>
                    45 (to base seven)
@@ -321,12 +300,8 @@
                    54054 (to base nine)
                </p>
            </li>
-       </ol>
-       <solution>
-           <p>
-               DO SOLUTIONS FOR THESE
-           </p>
-       </solution>
+       </ol></p>
+       <!-- DO SOLUTIONS FOR THESE -->
    </exercise>
   </subsection>
   <subsection xml:id="subsec-ConvertingToBaseTen">
@@ -337,16 +312,16 @@
       <example>
           <p>
               Let's look at <m>2514_{six}</m>. What does this mean? Reading from right to left, we have 4 ones, 1 long, 5 squares, and 2 cubes. Longs are 6 ones, squares are <m>6 \times 6= 6^2 = 36</m> ones, and cubes are <m>6 \times 6 \times 6 = 6^3 = 216</m> ones. We can now add all of the ones and group in our usual base ten:
-              <me>
+              <md><mrow>
                   2 \times 6^3 + 5 \times 6^2 + 1 \times 6 + 4 \times 1 = 622
-              </me>
-              <image source="WholeNumbers/Section 4.1 - 7.svg">
+              </mrow></md>
+              </p>
+      <image source="WholeNumbers/Section 4.1 - 7.svg">
                 <shortdescription>Converting cubes and squares to ones in base six </shortdescription>
             </image>
-            <image source="WholeNumbers/Section 4.1 - 8.svg">
+      <image source="WholeNumbers/Section 4.1 - 8.svg">
                 <shortdescription>Converting our base six number to base ten</shortdescription>
             </image>
-          </p>
       </example>
       <p>
           Let's do one more example:
@@ -354,10 +329,10 @@
       </p>
       <example>
           <p>Let's look at <m>10010101_{two}</m>. Here we have 1 one, 0 longs of size <m>2^1</m>, 1 square of size <m>2^2</m>, and similarly 0 <m>2^3</m>, 1 <m>2^4</m>, 0 <m>2^5</m>, 0 <m>2^6</m>, and 1 <m>2^7</m>. So we have:
-          <me>1 \times 2^7 + 0 \times 2^6 + 0 \times 2^5 + 1 \times 2^4 + 0 \times 2^3 + 1 \times 2^2 + 0 \times 2^1 + 1 \times 1</me>
-          <me>
+          <md><mrow>1 \times 2^7 + 0 \times 2^6 + 0 \times 2^5 + 1 \times 2^4 + 0 \times 2^3 + 1 \times 2^2 + 0 \times 2^1 + 1 \times 1</mrow></md>
+          <md><mrow>
               = 128 + 0 + 0 + 16 + 0+ 4 + 0 + 1 = 149
-          </me>
+          </mrow></md>
           
           </p>
       </example>
@@ -366,7 +341,7 @@
           <ol>
               <li>
                   <p>
-                      1. Multiply the digits in the place value spot by the value of the place. 
+                      Multiply the digits in the place value spot by the value of the place. 
                   </p>
               </li>
               <li>
@@ -386,11 +361,9 @@
           <p>
              To get a feel for base twelve, let's count in base twelve, starting at one, and going to fifteen. 
           </p>
-          <p>
-            <image source="WholeNumbers/Section 4.4 - 1.svg">
+          <image source="WholeNumbers/Section 4.4 - 1.svg">
                 <shortdescription>Counting to fifteen in base twelve blocks</shortdescription>
             </image>
-          </p>
           <p>
               It might take a while to wrap your head around not regrouping when you have ten things, but in base twelve we do not.
           </p>
@@ -398,33 +371,31 @@
           <example>
               <p>
                   Let's convert a base ten number to base twelve to get a feel for it. Let's start with 155 and use our algorithm above.
-                  <me>
+                  <md><mrow>
                       155 = 12 \times 12 + 11
-                      </me>
-                      <me>
+                      </mrow></md>
+                      <md><mrow>
                       12 = 1 \times 12 + 0
-                      </me>
-                      <me>
+                      </mrow></md>
+                      <md><mrow>
                       1 = 0 \times 12 + 1
-                  </me>
+                  </mrow></md>
                   So 155 in base twelve is <m>10B_{twelve}</m>. Note that since we have eleven ones remaining, we write that in base twelve as <m>B</m>.
                   
               </p>
-              <p>
-                <image source="WholeNumbers/Example 4.7.svg">
+              <image source="WholeNumbers/Example 4.7.svg">
                     <shortdescription>Long division of 77 by 5 and relation to base five blocks</shortdescription>
                 </image>
-              </p>
           </example>
           <example>
              <p> Now let's convert a base twelve number to base ten. Let's try <m>13A09_{twelve}</m>. Using the algorithm above:
-              <me>
+              <md><mrow>
                   13A09_{twelve} = 1 \times 12^4 + 3 \times 12^3+ 10 \times 12^2 + 0 \times 12^1 + 9 \times 1
                   
-              </me>
-              <me>
+              </mrow></md>
+              <md><mrow>
                   = 1 \times 20736 + 3 \times 1728 + 10 \times 144 + 0 \times 12 + 9 \times 1 = 27369
-              </me>
+              </mrow></md>
               </p>
               
               
@@ -482,16 +453,16 @@
         </p>
         <p>
             Here is the set model:
-            <image source="WholeNumbers/7+4Set.svg">
+            </p>
+        <image source="WholeNumbers/7+4Set.svg">
                 <shortdescription>Set Model for 7+4</shortdescription>
             </image>
-        </p>
         <p>
             Here is the number line model:
-            <image source="WholeNumbers/7+4Line.svg">
+            </p>
+        <image source="WholeNumbers/7+4Line.svg">
                 <shortdescription>Number Line Model for 7+4</shortdescription>
             </image>
-        </p>
         <p>
             As addition is quite intuitive, we'll take the ability to add numbers as a given (in math we call this an <term>axiom</term>). 
                 
@@ -524,13 +495,15 @@
     </subsection>
     <subsection xml:id="subsec-Subtraction">
         <title>Inequality and Subtraction </title>
-        <p>
+        <introduction>
+    <p>
             Before we talk about subtraction, let's talk about how to compare numbers; that is, how to tell if one number is larger than another. We want to "build" all ideas from addition, so let's see if we can come up with a way of describing this using only addition and whole numbers.
         </p>
         
         
             <exercise>
-            <ol>
+            <statement>
+            <p><ol>
             <li>
                 <p>
                     Draw some sort of diagram showing that 11 is greater than 7.
@@ -551,20 +524,19 @@
                         Can we generalize this? If <m>a,b \in  \mathbb{N}_0</m>, how do we know if <m>a &gt; b</m>? Try and write this as a conditional statement: "If <m>a &gt; b</m> then ..."
                     </p>
                 </li>
-            </ol>
+            </ol></p>
+            </statement>
             <solution>
                 <p>
                     You probably drew a diagram that shows either the set model of addition or the number line model, maybe something like the following if <m>b=7</m>:
                 </p>
-                <p>
-                    <image source="WholeNumbers/GreaterThanLine.svg">
+                <image source="WholeNumbers/GreaterThanLine.svg">
                         <shortdescription>Greater than Seven on Number Line</shortdescription>
                     </image>
-                </p>
             </solution>
             <solution>
                 <p>
-                    The key to this is realizing I can add a (non-zero) counting number to 7 to get 11. In our case it is 4. So we can say that <m>7 &gt; 4</m> since we found the number 4 such that <m>11=7+4</m>.
+                    The key to this is realizing I can add a (non-zero) counting number to 7 to get 11. In our case it is 4. So we can say that <m>11 &gt; 7</m> since we found the number 4 such that <m>11=7+4</m>.
                 </p>
             </solution>
             <solution>
@@ -620,13 +592,11 @@
             </p>
             <example>
                 <p>
-                    Let's let <m>a=7</m> and <m>b=2</m>. Since <m>7 &gt; 2</m> we can talk about <m>7-2</m> using our definition. We know <m>7-2=5</m> since <m>5</m> is the unique number such that <m>7=2+5</m>. So in the definition above, we have that <m>c=5</m> We can view this subtraction via the following diagram.
+                    Let's let <m>a=7</m> and <m>b=2</m>. Since <m>7 &gt; 2</m> we can talk about <m>7-2</m> using our definition. We know <m>7-2=5</m> since <m>5</m> is the unique number such that <m>7=2+5</m>. So in the definition above, we have that <m>c=5</m>. We can view this subtraction via the following diagram.
                 </p>
-                <p>
-                    <image source="WholeNumbers/7-2Line.svg">
+                <image source="WholeNumbers/7-2Line.svg">
                         <shortdescription>Seven subtract two on a number line</shortdescription>
                     </image>
-                </p>
                 <p>
                     It's important to note that we cannot talk about the problem <m>2-7</m> using our definition above, since <m>2 \not\geq 7</m>. We will have to modify our definition later, once we introduce negative numbers.
                 </p>
@@ -634,6 +604,8 @@
             <example>
                 <p> Now let's let <m>a=14</m> and <m>b=0</m>. Then <m>14-0=14</m> since <m>14=0+14</m>. So in the definition above <m>c=14</m>. </p>
             </example>
+           
+    </introduction>
            
     <subsubsection>
   <title>Related Subtraction Problems</title>
@@ -670,7 +642,7 @@
 
 
 
-<video youtube="On5EaTP0UEY" />
+<conclusion><video youtube="On5EaTP0UEY"/></conclusion>
     </subsection>
     <subsection xml:id="subsec-Multiplication">
         <title>Multiplication</title>
@@ -684,36 +656,33 @@
                     Let <m>a,b \in \mathbb{N}_0</m>. We define <m>a \times b</m> to be <m>a</m> copies of <m>b</m> added together. In the case where either <m>a=0</m> or <m>b=0</m> we define <m>a \times b</m> to be <m>0</m>.
                 </p>
             </statement>
-            <p>
+            </definition>
+        <p>
                 We can view this repeated addition. Consider the example <m>4 \times 3</m> in the following diagram.
             </p> 
-            <p>
-                <image source="WholeNumbers/4x3Line.svg">
+            <image source="WholeNumbers/4x3Line.svg">
                     <shortdescription>A number line model of 4 times 3</shortdescription>
                 </image>
-            </p>
-
-        </definition>
 
         <p>
             Another way of viewing the multiplication <m>a \times b</m> is as an area or array. Really, this idea is very similar to the number line model, except each group of <m>b</m> is directly to the right of the first group. Later, we will see that this model is an excellent one for thinking about multiplication of fractions and decimals too. 
         </p>
         <p>
             Again, let's model <m>4 \times 3</m>:
-            <image source="WholeNumbers/4x3Area.svg">
+            </p>
+        <image source="WholeNumbers/4x3Area.svg">
                 <shortdescription>Area model for 4 times 3</shortdescription>
             </image>
-        </p>
         </introduction>
        
         <subsubsection xml:id="subsubsec-Exponents">
             <title>Exponents</title>
             <p>
-                MOVE SECTION TO AFTER PROPERTIES OF ARITHMETIC Just like how multiplication is a nice way of writing repeated addition, it's very useful to be able to have the idea of repeated multiplication. To write  <m>a \times a \times a \times  \ldots \times a</m>, where <m>a</m> is a product of itself <m>b</m> times, we write <m>a^b</m>, where we call <m>a</m> the <term>base</term> and <m>b</m> the <term>exponent.</term>
+                <!-- MOVE SECTION TO AFTER PROPERTIES OF ARITHMETIC --> Just like how multiplication is a nice way of writing repeated addition, it's very useful to be able to have the idea of repeated multiplication. To write  <m>a \times a \times a \times  \ldots \times a</m>, with <m>b</m> factors of <m>a</m>, we write <m>a^b</m>, where we call <m>a</m> the <term>base</term> and <m>b</m> the <term>exponent.</term>
             </p>
             <example>
                 <p>
-                    We can write <m>4 \times 4 \times 4</m> as <m>4^3</m> since <m>4</m> is multiplied by itself <m>3</m> times.
+                    We can write <m>4 \times 4 \times 4</m> as <m>4^3</m> since there are <m>3</m> factors of <m>4</m>.
                 </p>
                 
             </example>
@@ -721,18 +690,18 @@
                 It's clear that for any positive whole number <m>a</m> we have <m>0^a=0</m>. Also, for any whole number <m>a</m> we say <m>a^1 = a</m> and if <m>a \neq 0</m> we say <m>a^0=1</m>. Note that we leave <m>0^0</m> undefined; as this causes a lot of trouble if we try and give this meaning. We will see why later. 
             </p>
             <p>
-                Let's try and come up with some rules for multiplying exponents. What if we wanted to multiply <m>3^2 \times 3^4? </m> We could write
-                <me>
+                Let's try and come up with some rules for multiplying powers with the same base. What if we wanted to multiply <m>3^2 \times 3^4? </m> We could write
+                <md><mrow>
                     \quad 3^2 \times 3^4
-                    = (3 \times 3) \times (3 \times 3 \times 3 \times 3).
+                    = (3 \times 3) \times (3 \times 3 \times 3 \times 3)
                     = (3 \times 3 \times 3 \times 3 \times 3 \times 3)
                     = 3^6
-                </me>
+                </mrow></md>
                 
             </p>
             
         </subsubsection>
-        <video youtube="lfLOFIlx3Bg" />
+        <conclusion><video youtube="lfLOFIlx3Bg"/></conclusion>
     </subsection>
     <subsection xml:id="subsec-Division">
         <title>Division with Remainders</title>
@@ -748,24 +717,22 @@
        <example>
            <p>
                Let's say we wanted to do the division problem <m>21 \div 5.</m> We can view this as counting the number of times we can subtract 5 from 21 until we're unable to anymore (without going in to negative numbers). We know
-               <me> 21-5=16 </me>
-                 <me>16-5=11 </me>
-                  <me> 11-5=6 </me>
-                  <me> 6-5=1  </me>
+               <md><mrow> 21-5=16 </mrow></md>
+                 <md><mrow>16-5=11 </mrow></md>
+                  <md><mrow> 11-5=6 </mrow></md>
+                  <md><mrow> 6-5=1  </mrow></md>
                and since 1 is less than 5 we cannot subtract 5 from 1 using our definition of subtraction. We were able to subtract 5 four times from 21, so we say that <m>21 \div 5 = 4 \ R \ 1</m> since there is 1 remaining at the end of this repeated subtraction. Let's look at this in general:
                
            </p>
-           <p>
-               <image source="WholeNumbers/21div5Line.svg">
+           <image source="WholeNumbers/21div5Line.svg">
                 <shortdescription>Number line model of 21 divided by 5</shortdescription>
                </image>
-           </p>
        </example>
 
        <definition xml:id="def-Division">
            <statement>
                <p>
-                   Let <m>a,b\in \mathbb{N}_0</m> with <m>b \neq 0</m>. Then we say that <m>a \div b = q \ R \ r</m> if and only if there are unique numbers <m>q</m> and <m>r</m>  where <m>a = q \times b+r</m> and <m>0 \leq r \leq (b-1)</m>. 
+                   Let <m>a,b\in \mathbb{N}_0</m> with <m>b \neq 0</m>. Then we say that <m>a \div b = q \ R \ r</m> if and only if there are unique whole numbers <m>q</m> and <m>r</m>  where <m>a = q \times b+r</m> and <m>0 \leq r \leq (b-1)</m>. 
                </p>
            </statement>
        </definition>
@@ -776,25 +743,22 @@
        <p>
            We can also view the division <m>a \div b</m> as the number of groups with <m>b</m> elements you can make out of <m>a</m> objects. This is called the <term>measurement model of division.</term> Let's look at <m>21 \div 5</m>.
        </p>
-       <p>
-           <image source="WholeNumbers/21div5Groups.svg">
+       <image source="WholeNumbers/21div5Groups.svg">
             <shortdescription>Dividing 21 into groups of size 5</shortdescription>
            </image>
-       </p>
        <p>
            The division <m>a \div b</m> can be viewed in another way as well; we can ask if we wish to partition <m>a</m> objects into <m>b</m> groups, how many objects are in each group? This is called the <term>partitive model of division</term> (the word "partitive" being related to the idea of a partition). Again, we look at <m>21 \div 5</m> using this model
        </p>
-<p>
-          <image source="WholeNumbers/21div5Grouping.svg">
+<image source="WholeNumbers/21div5Grouping.svg">
             <shortdescription>21 divided into 5 equal groups</shortdescription>
           </image>
-       </p>
        <exercise>
+          <statement>
           <p> Which of the following is viewing division using the measurement model, and which is viewing division using the partitive model? </p>
-          <ol>
+          <p><ol>
               <li>
                   <p>
-                      You wish to divide <m>43</m> students into <m>4</m> equal sized groups? How many students are in each group, and how many students are left over?
+                      You wish to divide <m>43</m> students into <m>4</m> equal-sized groups. How many students are in each group, and how many students are left over?
                   </p>
               </li>
               <li>
@@ -802,7 +766,8 @@
                       You wish to divide <m>43</m> students into groups of size <m>4</m>. How many groups can you make, and how many students are left over?
                   </p>
               </li>
-          </ol>
+          </ol></p>
+          </statement>
           <solution>
               <p>
                   This is partitive, since the size of the groups is unknown, but the number of groups is fixed.
@@ -823,7 +788,7 @@
            </p>
        </assemblage>
        </subsubsection>
-       <video youtube="f667-6l8hMI" />
+       <conclusion><video youtube="f667-6l8hMI"/></conclusion>
 
     </subsection>
 </section>
@@ -887,9 +852,9 @@
 
         <example>
             <p>
-                Be careful when you see expressions like <m>3+4(5-2)</m>. It is a very common error to add the <m>3+4</m> first, which is incorrect as it does not follow our order of operations. Of course, we should have <me>
+                Be careful when you see expressions like <m>3+4(5-2)</m>. It is a very common error to add the <m>3+4</m> first, which is incorrect as it does not follow our order of operations. Of course, we should have <md><mrow>
                     3+4(5-2) = 3+4(3) = 3+12 = 15.
-                </me>
+                </mrow></md>
                 
             </p>
         </example>
@@ -908,77 +873,73 @@
                 Closure - We say a set <m>S</m> is <term>closed under the operation </term> <m>\square</m> exactly when it's the case that if both <m>a,b \in S</m> then <m>(a \square b) \in S</m>.
             </p>
         </statement>
-        <example>
+        </definition>
+    <example>
             <p>
                 Since addition of two whole numbers gives us another whole number, we have that the set <m>\mathbb{N}_0</m> is closed under <m>+</m>. Similarly, <m>\mathbb{N}_0</m> is closed under <m>\times</m> as well. However, <m>\mathbb{N}_0</m> is *not* closed under subtraction, since (as a counterexample to the if-then statement in the definition of closure) <m>2-4 = (-2)</m>. We know that <m>2,4 \in \mathbb{N}_0</m> (so the if part of the definition is true) but <m>(-2) \notin \mathbb{N}_0</m> (so the then part of the definition is false). 
             </p>
         </example>
-    </definition>
     <definition xml:id="def-Commutativity">
         <statement>
             <p>
                 We say an operation <m>\square</m> is <term>commutative</term> exactly when it's the case that when  <m>a \square b=c</m> then <m>b \square a=c</m>; that is, <m>a \square b = b \square a</m>  (order of performing the operation doesn't matter).
             </p>
         </statement>
-        <example>
+        </definition>
+    <example>
             <p>
                 In <m>\mathbb{N}</m>, addition and multiplication are commutative. For example, <m>4+11 = 11+4</m> and <m>3 \times 7 = 7 \times 3</m>. We can view these pictorially:
             </p>
-            <p>
-                <image source="WholeNumbers/CommutativeLine.svg">
+            <image source="WholeNumbers/CommutativeLine.svg">
                     <shortdescription>4+11 and 11+4 on a number line</shortdescription>
                 </image>
-                <image source="WholeNumbers/CommutativeArea.svg">
+            <image source="WholeNumbers/CommutativeArea.svg">
                     <shortdescription>3x7 and 7x3 using area model</shortdescription>
                 </image>
-            </p>
             <p>
                 Let's move to the set  <m>\mathbb{Z}</m> so that subtraction is closed and our subtractions make sense. Subtraction is *not* a commutative operation since, as a counterexample, <m>3-2=1</m> but <m>2-3=(-1)</m>. Similarly, division in the set <m>\mathbb{Q}</m> is not commutative.
             </p>
         </example>
-    </definition>
     <definition xml:id="def-Associativity">
         <statement>
             <p>
-               We say an operation <m>\square</m> is <term>associative</term> exactly when for all <m>a,b,c</m> in our set it's the case that when  <m>(a \square b) \square c =d</m> then <m>a (\square b \square c) =d</m>; that is, <m>(a \square b) \square c = a\square (b \square c)</m>  (grouping performing the operation doesn't matter). 
+               We say an operation <m>\square</m> is <term>associative</term> exactly when for all <m>a,b,c</m> in our set it's the case that when  <m>(a \square b) \square c =d</m> then <m>a \square (b \square c) =d</m>; that is, <m>(a \square b) \square c = a\square (b \square c)</m>  (the grouping doesn't matter). 
             </p>
         </statement>
-        <example>
+        </definition>
+                <example>
             <p>
                 In <m>\mathbb{N}</m>, addition and multiplication are associative. For example, <m>(3 \times 2) \times 4 = 3 \times (2 \times 4)</m> and <m>(3 + 7)+4 = 3+ (7 +4)</m>. We can view these pictorially:
             </p>
-            <p>
-                <image source="WholeNumbers/AssociativeLine.svg">
+            <image source="WholeNumbers/AssociativeLine.svg">
                     <shortdescription>3+7+4 on number line showing associativity</shortdescription>
                 </image>
-                <image source="WholeNumbers/AssociativePrism.svg">
+            <image source="WholeNumbers/AssociativePrism.svg">
                     <shortdescription>3x2x4 prism showing associativity</shortdescription>
                 </image>
-            </p>
             <p>
                 Now in <m>\mathbb{N},</m> subtraction is *not* associative. As a counterexample, we have <m>(6-4)-1 = 2-1 =1</m> but <m>6-(4-1) = 6-3 = 3</m>.
             </p>
         </example>
-            </definition>
                 <p>
                    Using associativity and commutativity can help us do arithmetic more quickly and easily. For example, if we were to add <m>7+5+11+4+8+3,</m> we can look for pairs (or triples, etc) of numbers that sum to a multiple of ten. Using associativity and commutativity we can rearrange the above to 
-                   <me>
+                   <md><mrow>
                        7+5+11+4+8+3 = (7+3) + (11+5+4) + 8 = 10 +20 +8 = 38
-                   </me>
+                   </mrow></md>
                    
                </p>
                <p>
-                   Similarly for multiplication, we can look for number that multiply together to give multiples of a power of ten. This will make our multiplication much easier. For example, if we were to multiply <m>4 \times 7 \times 5 \times 15</m> we could use associativity and commutativity to rearrange to above to
+                   Similarly for multiplication, we can look for numbers that multiply together to give multiples of a power of ten. This will make our multiplication much easier. For example, if we were to multiply <m>4 \times 7 \times 5 \times 15</m> we could use associativity and commutativity to rearrange the above to
 
-                <me>
-                   <m>4 \times 7 \times 5 \times 15 = (4 \times 5) \times 7 \times 15</m> 
-                </me>
-                <me>
+                <md><mrow>
+                   4 \times 7 \times 5 \times 15 = (4 \times 5) \times 7 \times 15 
+                </mrow></md>
+                <md><mrow>
                     = 20 \times 7 \times 15 = (20 \times 15) \times 7
-                </me>
-                <me>
+                </mrow></md>
+                <md><mrow>
                     =300 \times 7 = 2100.
-                </me>
+                </mrow></md>
                 
                 
                 
@@ -1012,26 +973,26 @@
                     </p>
                    
                 </statement>
-                 <example>
+                 </definition>
+            <example>
                         <p>In the set of integers, <m>(-2)</m> is the negative of <m>2</m> since <m>(-2)+2=0</m>. This also means that <m>2</m> is the negative of <m>(-2)</m>.</p>
                     </example>
                     <example>
                         <p>However, <m>2</m> has no negative in the set of whole numbers, since there is no <m>b \in \mathbb{N}_0</m> such that <m>2+b=0</m>. So depending on the set you are working with, negatives may or may not exist.</p>
                     </example>
-            </definition>
             <definition xml:id="def-MultiplicativeInverse">
                 <statement>
                     <p>
                         Let <m>a</m> be a number. Then <m>b</m> is the <term>multiplicative inverse</term> or <term>reciprocal</term> of <m>a</m> if and only if <m>a \times b = 1</m>.
                     </p>
                 </statement>
-                <example>
+                </definition>
+            <example>
                    <p> In the set of rational numbers, or fractions, <m>\frac{1}{5}</m> is the reciprocal of <m>5</m> since <m>\frac{1}{5} \times 5 = 1</m>. This also means that <m>5</m> is the reciprocal of <m>\frac{1}{5}</m>.</p>
                 </example>
                 <example>
                    <p> Note that in any set, <m>0</m> does not have a reciprocal, since there is no number <m>b</m> such that <m>0 \times b = 1</m> since we know that <m>0 \times b = 0</m> for any choice of <m>b</m> (of course, we know this fact is true, but we will carefully show *why* it is true later in this section.) </p>
                 </example>
-            </definition>
             
             <p>
                 The last property we will discuss involves how multiplication and addition "play" together. 
@@ -1042,28 +1003,24 @@
                         Let <m>a,b,c</m> be numbers. Then we call the property that <m>a \times (b+c) = a\times b + a\times c</m> the <term>distributive property</term>.
                     </p>
                 </statement>
-                <example>
+                </definition>
+            <example>
                     <p>
                        The easiest way to view why distributivity holds is via a picture using the array model of multiplication. Consider a chocolate bar that measures <m>6</m> blocks vertically and <m>8</m> blocks horizontally. In total, the chocolate bar has <m>6 \times 8 = 48</m> blocks: 
                     </p>
-                    <p>
-                        <image source="WholeNumbers/6x8Rectangle">
+                    <image source="WholeNumbers/6x8Rectangle">
                             <shortdescription>A 6x8 rectangle</shortdescription>
                         </image>
-                    </p>
                     <p>
                        Now, let's "break" this chocolate bar between the 3rd and 4th horizontal block thus giving us 3 blocks horizontally in the first section and 5 in the second (of course, we still have the same amount of chocolate). So we can view this now as <m>6 \times (3+5)=48</m>. But we could calculate the number of blocks separately in each of the two sections, and then add them together. Obviously we would still have the same amount of chocolate. So there are <m>6 \times 3+ 6 \times 5 = 18 + 30 = 48</m> blocks of chocolate.
                     </p>
-                    <p>
-                        <image source="WholeNumbers/6x(3+5)Rectangle.svg">
+                    <image source="WholeNumbers/6x(3+5)Rectangle.svg">
                             <shortdescription>Showing distributivity by breaking a 6x8 rectangle into a 6x3 and a 6x5 rectangle.</shortdescription>
                         </image>
-                    </p>
                     <p>
                         This idea represents the idea behind distributivity. Note that distributivity is *very* important when we start discussing methods for multiplying in a later section.
                     </p>
                 </example>
-            </definition>
             <p>
                 Note that we can extend the idea in the previous example to any number of "cuts" in our chocolate bar. We could show this more formally, but the following examples should give an idea of how this works
             </p>
@@ -1071,46 +1028,44 @@
                 <p>
                     Let's look at <m>6 \times 8</m> again. We can break <m>6</m> into <m>2+4</m>, and <m>8</m> into <m>3+5</m>. Thus we can view <m>6 \times 8</m> as <m>(2+4) \times (3+5)</m>. Viewed as a chocolate bar as in the previous example:
                 </p>
-                <p>
-                    <image source="WholeNumbers/(2+4)x(3+5)Rectangle.svg">
+                <image source="WholeNumbers/(2+4)x(3+5)Rectangle.svg">
                         <shortdescription>Distributivity of (2+4)x(3+5)</shortdescription>
                     </image>
-                </p>
                 <p>
-                    We can now multiply the constituent parts and the add them together to obtain the final answer. Note that we multiply each number in the first bracket by each number in the second. So <me>6 \times 8 = (2+4) \times (3+5)</me> <me> = 2 \times 3 + 2 \times 5 + 4 \times 3 + 4 \times 5</me> <me> = 6+10+12+20 = 48 </me>.
+                    We can now multiply the constituent parts and then add them together to obtain the final answer. Note that we multiply each number in the first bracket by each number in the second. So <md><mrow>6 \times 8 = (2+4) \times (3+5)</mrow></md> <md><mrow> = 2 \times 3 + 2 \times 5 + 4 \times 3 + 4 \times 5</mrow></md> <md><mrow> = 6+10+12+20 = 48 </mrow></md>.
                 </p>
             </example>
             <example>
+                                                                                                                                         <p>
                 There is nothing special about the numbers in the previous example. In fact, we can do this for any numbers. In fact, if <m>a,b,c,d </m> are numbers then <m>(a+b)(c+d) = ac + ad +bc +bd</m>. 
-                <p>
-                    <image source="WholeNumbers/(a+b)x(c+d)Rectangle.svg">
+                </p>
+                                                                                                                                         <image source="WholeNumbers/(a+b)x(c+d)Rectangle.svg">
                         <shortdescription>Distributivity of (a+b)x(c+d)</shortdescription>
                     </image>
-                </p>
             </example>
             <example>
                 <p>Let's use the same idea to multiply <m>237 \times 841</m>. We can split each number in terms of its place values: <m>(200+30+7) \times (800 + 40 + 1)</m>. Using the same idea as the previous examples we can view this as
-                    <me>
+                    <md><mrow>
                         200 \times 800 + 200 \times 40 + 200 \times 1
-                    </me>
-                    <me>
+                    </mrow></md>
+                    <md><mrow>
                         + 30 \times 800 + 30 \times 40 + 30 \times 1
-                    </me>
-                    <me>
+                    </mrow></md>
+                    <md><mrow>
                         + 7 \times 800 + 7 \times 40 + 7 \times 1
-                    </me>
-                    <me>
+                    </mrow></md>
+                    <md><mrow>
                         = 160000 + 8000 + 200
-                    </me>
-                    <me>
+                    </mrow></md>
+                    <md><mrow>
                         +24000 + 1200 + 30
-                    </me>
-                    <me>
+                    </mrow></md>
+                    <md><mrow>
                         +5600 + 280 + 7
-                    </me>
-                    <me>
+                    </mrow></md>
+                    <md><mrow>
                         =199317
-                    </me>
+                    </mrow></md>
                     
                                 </p>   
 
@@ -1135,7 +1090,7 @@
         <subsubsection xml:id="subsubsec-RelatedSubtractionandDivisionProblems">
             <title>Related Subtraction and Division Problems</title>
            <p>
-               Using the definitions of subtraction and division (in terms of addition and multiplication, respectively) and the property of commutativity, if we know the answer to one subtraction or division problem (with a remainder of <m>0</m>), we know the answer to another related subtraction or division problem. 
+               Using the definitions of subtraction and division (in terms of addition and multiplication, respectively) and the property of commutativity, if we know the answer to one subtraction or division problem (for division, with a remainder of <m>0</m> and a nonzero quotient), we know the answer to another related subtraction or division problem. 
            </p> 
 
            <p>
@@ -1145,18 +1100,16 @@
                <p>
                    Consider the subtraction problem <m>11-4=7</m>. Intuitively, we are taking away <m>4</m> from <m>11</m> to leave <m>7</m>. However, there is no real difference between the ideas of "taking away" and "leaving". We're simply separating <m>11</m> into two groups; one of size <m>4</m> and one of size <m>7</m>.
                </p>
-               <p>
-                   <image source="WholeNumbers/11-4Dots.svg">
+               <image source="WholeNumbers/11-4Dots.svg">
                     <shortdescription>11-4 dots</shortdescription>
                    </image>
-                   <image source="WholeNumbers/11-7Dots.svg">
+               <image source="WholeNumbers/11-7Dots.svg">
                     <shortdescription>11-7 dots</shortdescription>
                    </image>
-               </p>
                <p>
-                  So <m>4</m> and <m>7</m> are playing similar roles here. We can see this in the definition of addition: we know <me>11-4 = 7</me> since <m>7</m> is the number such that <m>11 = 4+7</m>. However, we can use the idea of commutativity to swap the <m>4</m> and <m>7</m>: <me> 11=7+4</me> and thus <m>4</m> can be viewed as the number, when added to <m>7</m>, to have a sum of <m>11</m>. This is the definition of the subtraction problem <me>
+                  So <m>4</m> and <m>7</m> are playing similar roles here. We can see this in the definition of subtraction: we know <md><mrow>11-4 = 7</mrow></md> since <m>7</m> is the number such that <m>11 = 4+7</m>. However, we can use the idea of commutativity to swap the <m>4</m> and <m>7</m>: <md><mrow> 11=7+4</mrow></md> and thus <m>4</m> can be viewed as the number, when added to <m>7</m>, to have a sum of <m>11</m>. This is the definition of the subtraction problem <md><mrow>
                       11-7=4.
-                  </me> So we have two related subtraction problems, <m>11-4=7</m> and <m>11-7=4</m>.
+                  </mrow></md> So we have two related subtraction problems, <m>11-4=7</m> and <m>11-7=4</m>.
                    
                    
                </p>
@@ -1166,25 +1119,27 @@
 
            <example>
                <p>
-                   Now consider the division problem <m>15 \div 5 = 3</m>. This means that <m>3</m> is the number such that <me>15 = 3 \times 5</me> (note there is no remainder here so we don't have to worry about that part of division). Like the previous example, we can use commutativity to swap the <m>3</m> and <m>5</m>: <me>
+                   Now consider the division problem <m>15 \div 5 = 3</m>. This means that <m>3</m> is the number such that <md><mrow>15 = 3 \times 5</mrow></md> (note there is no remainder here so we don't have to worry about that part of division). Like the previous example, we can use commutativity to swap the <m>3</m> and <m>5</m>: <md><mrow>
                        15 = 5 \times 3.
-                   </me>
-                   Thus we can view <m>5</m> as the number, when multiplied by <m>3</m>, to give you a product of <m>15</m> and thus <me>
+                   </mrow></md>
+                   Thus we can view <m>5</m> as the number, when multiplied by <m>3</m>, to give you a product of <m>15</m> and thus <md><mrow>
                        15 \div 3 = 5.
-                   </me>
+                   </mrow></md>
                    
                </p>
 
                 <p>
                     Here is a picture of the measurement model of division on both related division problems. First <m>15 \div 5 = 3</m>:
-                    <image source="WholeNumbers/15div5Dots.svg">
+                    </p>
+                <image source="WholeNumbers/15div5Dots.svg">
                         <shortdescription>15 divided by 5 in dots</shortdescription>
                     </image>
+                <p>
                     and now <m>15 \div 3 = 5</m>:
-                    <image source="WholeNumbers/15div3Dots.svg">
+                    </p>
+                <image source="WholeNumbers/15div3Dots.svg">
                         <shortdescription>15 divided by 3 in dots</shortdescription>
                     </image>
-                </p>
 
                 <p>
                     Thus we have two related division problems: <m>15 \div 5 = 3</m> and <m>15 \div 3 = 5</m>.
@@ -1193,7 +1148,7 @@
            </example>
 
            <p>
-               If we look (somewhat) carefully at the last two examples, we notice that there is nothing special about any of the numbers in the examples; the important part in the first example is splitting the top number of the subtraction into two parts, and in the second example it's grouping our dividend horizontally and vertically (in the area model of division). We can generalize this idea to any numbers being subtracted or divided (in the case of division, with remainder of 0) using the exact logic of above. Let's write these out as theorems below. It's a good idea to try and prove these ourselves before looking at the proof given.
+               If we look (somewhat) carefully at the last two examples, we notice that there is nothing special about any of the numbers in the examples; the important part in the first example is splitting the top number of the subtraction into two parts, and in the second example it's grouping our dividend horizontally and vertically (in the area model of division). We can generalize this idea to any numbers being subtracted or divided (in the case of division, with remainder of 0 and a nonzero quotient) using the exact logic of above. Let's write these out as theorems below. It's a good idea to try and prove these ourselves before looking at the proof given.
            </p>
 
 
@@ -1201,7 +1156,7 @@
            <theorem xml:id="thm-RelatedSubtraction">
                <statement>
                    <p>
-                       Let <m>a,b,c \in \mathbb{N}_0</m>. If<m>a-b=c</m> then <m>a-c=b</m>.
+                       Let <m>a,b,c \in \mathbb{N}_0</m>. If <m>a-b=c</m> then <m>a-c=b</m>.
                    </p>
                </statement>
                <proof>
@@ -1224,7 +1179,7 @@
            <theorem xml:id="thm-RelatedDivision">
                <statement>
                    <p>
-                       Let <m>a,b,c \in \mathbb{N}_0, and b,c &gt; 0 </m>. If<m>a \div b=c</m> (with a remainder of <m>0</m>) then <m>a \div c=b</m>.
+                       Let <m>a,b,c \in \mathbb{N}_0</m> with <m>b,c &gt; 0</m>. If <m>a \div b=c</m> (with a remainder of <m>0</m>) then <m>a \div c=b</m>.
                    </p>
                </statement>
                <proof>
@@ -1267,11 +1222,9 @@
         
     
     <p>
-        Does it have to be the case that multiplication by zero always gives and answer of zero, or is that something we just decided because it works (more specifically, do we need to make an axiom covering multiplication by zero)? In fact, it's something that *must* follow from previous properties we've discussed. An important result that can be proved from axioms or previous results is called a <term>theorem</term>. Let's write this as a theorem, and then prove it. We have to be careful here, since we may be tempted to simplify <m>a \times 0 = 0</m>, but we need to put ourselves in the mindset of the first person ever to think about this; we have no idea what it could equal, so we need to solve for it using some properties that we know.
+        Does it have to be the case that multiplication by zero always gives an answer of zero, or is that something we just decided because it works (more specifically, do we need to make an axiom covering multiplication by zero)? In fact, it's something that *must* follow from previous properties we've discussed. An important result that can be proved from axioms or previous results is called a <term>theorem</term>. Let's write this as a theorem, and then prove it. We have to be careful here, since we may be tempted to simplify <m>a \times 0 = 0</m>, but we need to put ourselves in the mindset of the first person ever to think about this; we have no idea what it could equal, so we need to solve for it using some properties that we know.
     </p>
-    <example>
-        
-        <theorem xml:id="thm-atimeszero">
+    <theorem xml:id="thm-atimeszero">
             <statement>
                 <p>
                     If <m>a</m> is a number then <m>a \times 0 = 0</m>
@@ -1282,7 +1235,7 @@
             Let <m>a</m> be a number and let's consider <m>a \times 0</m>, which is our unknown expression; this is what we need to solve for. Remember, we *cannot* simplify this. The key to this is trying to come up with a way of finding something equal to <m>a \times 0</m> and then using some algebra to solve for our unknown expression. 
         </p>
         <p>
-            One way of doing this is remembering the multiplicative identity and additive identity properties. Let's be very precise here, and make sure we label all of the properties we are using. By the multiplicative identity property we know <me> a \times 1 = a</me> and by the additive identity property we know <me> 1+0 = 1 </me>. Using substitution of equal expressions we can write <me>a \times (1+0) = a </me>. Now using distributivity we can say that <me> a \times 1 + a\times 0 = a</me>. Again, by multiplicative identity we can simplify this to <me>a + a\times 0 = a </me>. Finally, by arithmetic of equal expressions we can subtract <m>a</m> from both sides to have <m>a \times 0 = 0</m>.           
+            One way of doing this is remembering the multiplicative identity and additive identity properties. Let's be very precise here, and make sure we label all of the properties we are using. By the multiplicative identity property we know <md><mrow> a \times 1 = a</mrow></md> and by the additive identity property we know <md><mrow> 1+0 = 1 </mrow></md>. Using substitution of equal expressions we can write <md><mrow>a \times (1+0) = a </mrow></md>. Now using distributivity we can say that <md><mrow> a \times 1 + a\times 0 = a</mrow></md>. Again, by multiplicative identity we can simplify this to <md><mrow>a + a\times 0 = a </mrow></md>. Finally, by arithmetic of equal expressions we can subtract <m>a</m> from both sides to have <m>a \times 0 = 0</m>.           
         </p>
        
         
@@ -1292,9 +1245,6 @@
          <p>
             Keep in mind what this is saying; if we want 1 to be the multiplicative identity, 0 to be the additive identity, and the properties of equality and distributivity to hold, it *must* be the case that <m>a \times 0 = 0</m>. So this is a consequence of these properties; if we want to live in a mathematical world where these properties hold, then multiplying by zero *must* give you an answer of zero.
         </p>
-        
-
-    </example>
     
     </subsubsection>
     <subsubsection xml:id="subsubsec-DivisionByZero">
@@ -1309,10 +1259,10 @@
         </example>
         
     </subsubsection>
-    <video youtube="3wCt173Qkas"/>
+    <conclusion><video youtube="3wCt173Qkas"/></conclusion>
     
     </subsection>
-    <video youtube="nrS1VEiVOhk"/>
+    <conclusion><video youtube="nrS1VEiVOhk"/></conclusion>
 </section>
 <section xml:id="integers">
   <title>Integers</title>
@@ -1345,9 +1295,9 @@
         <p>
           The <term>integers</term> consist of the whole numbers and the negatives of the positive whole numbers. We write this set as
         </p>
-        <me>
+        <p><md><mrow>
           \mathbb{Z}=\{\ldots,-3,-2,-1,0,1,2,3,\ldots\}.
-        </me>
+        </mrow></md></p>
       </statement>
     </definition>
 
@@ -1430,9 +1380,9 @@
         <p>
           If we represent money available by positive numbers and money owed by negative numbers, Maria begins with a balance of <m>-15</m> dollars. Her earnings increase this balance by <m>20</m> dollars, giving
         </p>
-        <me>
+        <p><md><mrow>
           -15+20=5.
-        </me>
+        </mrow></md></p>
         <p>
           Fifteen dollars of her earnings cancel the debt, leaving her with 5 dollars. This is the same idea as removing fifteen zero pairs.
         </p>
@@ -1455,7 +1405,7 @@
       The properties of addition that we used for whole numbers also hold for integers. Let's collect them here, paying particular attention to what changes when negative numbers are available. For any integers <m>a</m>, <m>b</m>, and <m>c</m>, we have:
     </p>
 
-    <ol>
+    <p><ol>
       <li xml:id="commutativity">
         <p>Commutativity: <m>a+b=b+a</m>.</p>
       </li>
@@ -1471,7 +1421,7 @@
       <li xml:id="additive-inverse">
         <p>Additive inverse: <m>a+(-a)=(-a)+a=0</m>.</p>
       </li>
-    </ol>
+    </ol></p>
 
     <p>
       The last property is the new possibility here: every integer has an additive inverse within the integers. This was not true in the whole numbers. For example, there is no whole number we can add to <m>7</m> to obtain zero, but the integer <m>-7</m> does exactly this.
@@ -1480,9 +1430,9 @@
     <p>
       These properties can make calculations easier. Suppose we want to add <m>-17+8+17</m>. We can rearrange and regroup to obtain
     </p>
-    <me>
+    <p><md><mrow>
       -17+8+17=(-17+17)+8=0+8=8.
-    </me>
+    </mrow></md></p>
     <p>
       Here we used commutativity and associativity to bring the opposites together, then the additive inverse and additive identity properties to finish the calculation.
     </p>
@@ -1497,23 +1447,23 @@
       <p>
         Earlier, we described subtraction using a related addition problem. For example, <m>8-3=5</m> because <m>5+3=8</m>. We want to keep this relationship when we include negative numbers. So, to calculate <m>a-b</m>, we look for a number <m>x</m> such that
       </p>
-      <me>
+      <p><md><mrow>
         x+b=a.
-      </me>
+      </mrow></md></p>
 
       <p>
         Since <m>b</m> now has an additive inverse, we can add <m>-b</m> to both sides:
       </p>
-      <me>
+      <p><md><mrow>
         (x+b)+(-b)=a+(-b).
-      </me>
+      </mrow></md></p>
 
       <p>
         Using associativity, the additive inverse property, and the additive identity property, the left-hand side becomes <m>x+(b+(-b))=x+0=x</m>. Therefore,
       </p>
-      <me>
+      <p><md><mrow>
         a-b=a+(-b).
-      </me>
+      </mrow></md></p>
 
       <p>
         This explains the rule you may already know: to subtract a number, add its opposite. In particular, <m>5-(-3)=5+3=8</m> because the opposite of <m>-3</m> is <m>3</m>. We can check this using the original meaning of subtraction: <m>8+(-3)=5</m>.
@@ -1542,9 +1492,9 @@
         <p>
           The opposite of <m>-7</m> is <m>7</m>, so
         </p>
-        <me>
+        <p><md><mrow>
           -10-(-7)=-10+7=-3.
-        </me>
+        </mrow></md></p>
         <p>
           To check, we add the subtracted number back to the answer: <m>-3+(-7)=-10</m>. Notice that subtracting a negative number increased our starting value, but the answer is still negative.
         </p>
@@ -1561,9 +1511,9 @@
         <p>
           Let's record money owed as a negative number. The debt begins at <m>-8</m> dollars. Repaying 3 dollars removes 3 dollars of debt, represented by <m>-3</m>, so the remaining debt is
         </p>
-        <me>
+        <p><md><mrow>
           -8-(-3)=-8+3=-5.
-        </me>
+        </mrow></md></p>
         <p>
           Alex still owes 5 dollars. We are tracking the debt here; we are not calculating how much cash he has left after making the payment.
         </p>
@@ -1584,15 +1534,15 @@
       <p>
         Subtraction is still neither commutative nor associative. For example,
       </p>
-      <me>
+      <p><md><mrow>
         3-5=-2,\qquad 5-3=2,
-      </me>
+      </mrow></md></p>
       <p>
         and
       </p>
-      <me>
+      <p><md><mrow>
         (3-5)-2=-4,\qquad 3-(5-2)=0.
-      </me>
+      </mrow></md></p>
       <p>
         So we must keep track of both the order of the numbers and the placement of brackets.
       </p>
@@ -1616,9 +1566,9 @@
       <p>
         We can interpret <m>3\times(-5)</m> as three groups of <m>-5</m>. Thus,
       </p>
-      <me>
+      <p><md><mrow>
         3\times(-5)=(-5)+(-5)+(-5)=-15.
-      </me>
+      </mrow></md></p>
       <p>
         Using negative counters, this gives three groups of five negative counters. On the number line, we can start at zero and make three moves of five units to the left. Both models give <m>-15</m>.
       </p>
@@ -1631,9 +1581,9 @@
           <p>
             Commutativity lets us write this as <m>4\times(-6)</m>, which we can interpret as four groups of <m>-6</m>:
           </p>
-          <me>
+          <p><md><mrow>
             (-6)\times4=4\times(-6)=(-6)+(-6)+(-6)+(-6)=-24.
-          </me>
+          </mrow></md></p>
         </solution>
       </example>
 
@@ -1647,9 +1597,9 @@
           <p>
             Let the surface have position zero, with positions below the surface represented by negative numbers. Each minute changes the submarine's position by <m>-30</m> metres. After five minutes its position is
           </p>
-          <me>
+          <p><md><mrow>
             5\times(-30)=-150.
-          </me>
+          </mrow></md></p>
           <p>
             So the submarine is 150 metres below the surface. The signed position is <m>-150</m> metres; its depth below the surface is 150 metres.
           </p>
@@ -1678,12 +1628,12 @@
           <p>
             We know that <m>1+(-1)=0</m>. Multiplying this equality by <m>a</m> and distributing gives
           </p>
-          <me>
+          <p><md><mrow>
             (1+(-1))\times a=0\times a,
-          </me>
-          <me>
+          </mrow></md></p>
+          <p><md><mrow>
             1\times a+(-1)\times a=0.
-          </me>
+          </mrow></md></p>
           <p>
             Since <m>1\times a=a</m>, we have <m>a+(-1)\times a=0</m>. Thus <m>(-1)\times a</m> is the additive inverse of <m>a</m>, which is <m>-a</m>.
           </p>
@@ -1710,15 +1660,15 @@
           <p>
             Since <m>1+(-1)=0</m>,
           </p>
-          <me>
+          <p><md><mrow>
             (-1)\times(1+(-1))=(-1)\times0=0.
-          </me>
+          </mrow></md></p>
           <p>
             Distributing and using the multiplicative identity gives
           </p>
-          <me>
+          <p><md><mrow>
             -1+(-1)\times(-1)=0.
-          </me>
+          </mrow></md></p>
           <p>
             Adding <m>1</m> to both sides leaves <m>(-1)\times(-1)=1</m>.
           </p>
@@ -1732,9 +1682,9 @@
       <p>
         Now let <m>a</m> and <m>b</m> be positive integers. We can use our two results, together with associativity and commutativity, to obtain
       </p>
-      <me>
+      <p><md><mrow>
         (-a)(-b)=\big((-1)a\big)\big((-1)b\big)=\big((-1)(-1)\big)(ab)=ab.
-      </me>
+      </mrow></md></p>
       <p>
         Thus multiplying two negative integers gives a positive integer. For example, <m>(-3)(-5)=3\times5=15</m>.
       </p>
@@ -1764,7 +1714,7 @@
       The properties we used above hold for all integers, including zero. For integers <m>a</m>, <m>b</m>, and <m>c</m>, we have:
     </p>
 
-    <ol>
+    <p><ol>
       <li xml:id="commutativity-multiplication">
         <p>Commutativity: <m>ab=ba</m>.</p>
       </li>
@@ -1780,14 +1730,14 @@
       <li xml:id="multiplicative-identity">
         <p>Multiplicative identity: <m>a\times1=1\times a=a</m>.</p>
       </li>
-    </ol>
+    </ol></p>
 
     <p>
       For example, we can use distribution to calculate
     </p>
-    <me>
+    <p><md><mrow>
       (-7)\times19=(-7)\times(20+(-1))=-140+7=-133.
-    </me>
+    </mrow></md></p>
     <p>
       Notice that we used the product of two negative numbers in the second term. The same properties that explain the sign rules also give us ways to simplify calculations.
     </p>
@@ -1844,9 +1794,9 @@
           <p>
             Representing losses by negative numbers, the average monthly change is
           </p>
-          <me>
+          <p><md><mrow>
             -60{,}000\div12=-5{,}000.
-          </me>
+          </mrow></md></p>
           <p>
             The average monthly loss is 5,000 dollars. This does not mean the company lost exactly that amount every month; it is the amount that would give the same total if the loss were spread equally over the twelve months.
           </p>
@@ -1875,23 +1825,21 @@
 </section>
 
   
-  <section><title>Supplementary Exercises</title>
-<subsection xml:id="number-systems-problems">
+  <exercises><title>Supplementary Exercises</title>
+<subexercises xml:id="number-systems-problems">
   <title>Number Systems Questions</title>
-  <exercises>
-
-    <!-- 1 -->
+  <!-- 1 -->
     <exercise>
       <statement>
         <p>What is the value (in base ten) of the underlined digit in the following numbers?</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>11\underline{1}00011_{two}</m></li>
           <li><m>6\underline{3}72_{eleven}</m></li>
           <li><m>320\underline{2}10_{four}</m></li>
           <li><m>40\underline{8}063_{twelve}</m></li>
           <li><m>\underline{5}025_{seven}</m></li>
           <li><m>8100\underline{5}_{ten}</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -1899,14 +1847,14 @@
     <exercise>
       <statement>
         <p><em>Roman numerals.</em> The symbols I, V, X, L, C, D, M represent 1, 5, 10, 50, 100, 500, 1000. Numerals are written from highest to lowest (left to right) and summed, except when a smaller numeral precedes a larger one, indicating subtraction (e.g., IV = 5 − 1 = 4). Convert to base ten:</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li>XV</li>
           <li>CMLXXXVII</li>
           <li>XXIX</li>
           <li>XLIV</li>
           <li>DCCLXVIII</li>
           <li>MDCCCXII</li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -1914,7 +1862,7 @@
     <exercise>
       <statement>
         <p>Convert each of the following to base ten.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>12_{eleven}</m></li>
           <li><m>3122_{four}</m></li>
           <li><m>615_{seven}</m></li>
@@ -1923,7 +1871,7 @@
           <li><m>110100_{two}</m></li>
           <li><m>13A48_{twelve}</m></li>
           <li><m>945_{twenty}</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -1941,14 +1889,14 @@
     <exercise>
       <statement>
         <p>Order each list from least to greatest.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>3_{nine},\; 11_{eight},\; 300_{six},\; 42_{five},\; 92_{eleven}</m></li>
           <li><m>201_{five},\; 202_{four},\; 81_{eleven},\; 10002_{three},\; 450_{twelve}</m></li>
           <li><m>61_{eleven},\; 122_{seven},\; 64_{ten},\; 111111_{two},\; 1002_{four}</m></li>
           <li><m>1034_{five},\; 331_{seven},\; 121_{nine},\; 69_{twelve},\; 321_{six}</m></li>
           <li><m>101111_{two},\; 38_{eleven},\; 45_{eight},\; 111_{six},\; 133_{four}</m></li>
           <li><m>56_{eleven},\; 114_{five},\; 110100_{two},\; 43_{ten},\; 31_{eight}</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -1956,14 +1904,14 @@
     <exercise>
       <statement>
         <p>Each list is ordered from least to greatest. Find a possible value for each missing base so the ordering is correct (bases are integers large enough to permit the shown digits).</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>10_{three} \lt 12_{a} \lt 20_{five} \lt 24_{six}</m></li>
           <li><m>101_{two} \lt 22_{b} \lt 24_{eight} \lt 30_{seven}</m></li>
           <li><m>100_{four} \lt 1A_{eleven} \lt 33_{c} \lt 40_{nine}</m></li>
           <li><m>1001_{two} \lt 210_{d} \lt 122_{five} \lt 51_{eight}</m></li>
           <li><m>7_{ten} \lt 20_{e} \lt 111_{three} \lt 1A_{twelve}</m></li>
           <li><m>222_{four} \lt 10000_{three} \lt 210_{seven} \lt 121_{f}</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -1971,14 +1919,14 @@
     <exercise>
       <statement>
         <p>Fill in the missing symbol (<m>&lt;</m>, <m>&gt;</m>, or <m>=</m>) between each pair.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>56_{eight}\; \square \; 63_{seven}</m></li>
           <li><m>1B_{twelve}\; \square \; 120_{four}</m></li>
           <li><m>71_{nine}\; \square \; 144_{six}</m></li>
           <li><m>90_{eleven}\; \square \; 1000110_{two}</m></li>
           <li><m>2122_{three}\; \square \; 203_{five}</m></li>
           <li><m>101010_{two}\; \square \; 2A_{sixteen}</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -1986,14 +1934,14 @@
     <exercise>
       <statement>
         <p>Identify the missing base in each equation.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>9_{twelve} + 10_{four} = 21_{\square}</m></li>
           <li><m>31_{five} + 17_{nine} = 200_{\square}</m></li>
           <li><m>1020_{three} - 14_{eight} = 21_{\square}</m></li>
           <li><m>82_{\square} + 35_{seven} = 400_{five}</m></li>
           <li><m>57_{eight} - 30_{five} = 112_{\square}</m></li>
           <li><m>46_{twelve} + 1203_{\square} = 12A_{eleven}</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -2008,32 +1956,32 @@
     <exercise>
       <statement>
         <p>Consider the following (non-standard rectangular) place-value system (places increase from right to left) where the number regrouped increases by three every additional place value starting with regrouping 5 ones to make one long; that is:</p>
-        <ul>
+        <p><ul>
           <li>1st place: ones;</li>
           <li>2nd place: up to four 1st places (so one 2nd place = five 1st places);</li>
           <li>3rd place: up to seven 2nd places (so one 3rd place = eight 2nd places);</li>
           <li>4th place: up to ten 3rd places; and so on.</li>
-        </ul>
+        </ul></p>
         <p>Digits beyond 9 use uppercase letters: <m>A=10</m>, <m>B=11</m>, <m>C=12</m>, etc.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li>
             <p>Convert to base ten:</p>
-            <ol marker="i">
+            <p><ol marker="i">
               <li>23</li>
               <li>5633</li>
               <li>AB123</li>
               <li>1B204</li>
-            </ol>
+            </ol></p>
           </li>
           <li>
             <p>Convert the base-ten numbers to this system:</p>
-            <ol marker="i">
+            <p><ol marker="i">
               <li>97</li>
               <li>2021</li>
               <li>5000</li>
-            </ol>
+            </ol></p>
           </li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -2048,14 +1996,14 @@
     <exercise>
       <statement>
         <p>Convert each number to the indicated base.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>345_{ten}</m> to base <m>7</m></li>
           <li><m>1001101_{two}</m> to base <m>8</m></li>
           <li><m>7A5_{sixteen}</m> to base <m>9</m></li>
           <li><m>1234_{five}</m> to base <m>10</m></li>
           <li><m>888_{nine}</m> to base <m>3</m></li>
           <li><m>2024_{ten}</m> to base <m>12</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -2070,14 +2018,14 @@
     <exercise>
       <statement>
         <p>Find <m>x</m> so that the equality is true (specify <m>x</m> in the named base).</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>401_{ten} = x_{three}</m></li>
           <li><m>2A_{sixteen} = x_{ten}</m></li>
           <li><m>x_{five} = 324_{seven}</m></li>
           <li><m>100000_{two} = x_{ten}</m></li>
           <li><m>x_{twelve} = 999_{ten}</m></li>
           <li><m>731_{eight} = x_{four}</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -2092,33 +2040,30 @@
     <exercise>
       <statement>
         <p>Fill the blank with a number written in the indicated base so that the statement is true.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>100_{two} \lt \square_{three} \lt 22_{five}</m></li>
           <li><m>17_{eight} \lt \square_{four} \lt 24_{seven}</m></li>
           <li><m>2A_{twelve} \lt \square_{ten} \lt 1111_{three}</m></li>
           <li><m>33_{six} \lt \square_{nine} \lt 43_{five}</m></li>
           <li><m>1010_{two} \lt \square_{eight} \lt 31_{five}</m></li>
           <li><m>90_{eleven} \lt \square_{sixteen} \lt 400_{seven}</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
-  </exercises>
-</subsection>
+  </subexercises>
 
-<subsection xml:id="arithmetic-operations-practice">
+<subexercises xml:id="arithmetic-operations-practice">
   <title>Arithmetic Operations: Practice</title>
-  <exercises>
-
-    <!-- 1: Mental addition -->
+  <!-- 1: Mental addition -->
     <exercise>
       <statement>
         <p>Compute mentally.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>398 + 257</m></li>
           <li><m>250 + 175 + 325</m></li>
           <li><m>1{,}999 + 3{,}501</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -2126,11 +2071,11 @@
     <exercise>
       <statement>
         <p>Compute each difference (you may use a “same-change” strategy).</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>1{,}000 - 398</m></li>
           <li><m>10{,}003 - 4{,}999</m></li>
           <li><m>5{,}004 - 2{,}997</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -2138,11 +2083,11 @@
     <exercise>
       <statement>
         <p>Circle the larger value.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>37 \times 48</m>  or  <m>36 \times 49</m></li>
           <li><m>501 - 248</m>  or  <m>500 - 249</m></li>
           <li><m>25 \times 32</m> or <m>20 \times 37</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -2150,11 +2095,11 @@
     <exercise>
       <statement>
         <p>Compute using the distributive property (partial products).</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>27 \times 16</m></li>
           <li><m>304 \times 25</m></li>
           <li><m>99 \times 48</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -2178,11 +2123,11 @@
     <exercise>
       <statement>
         <p>Compute.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>3^4 \times 3^2</m></li>
           <li><m>10^3 + 10^3</m></li>
           <li><m>5^0 + 4^0</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -2190,11 +2135,11 @@
     <exercise>
       <statement>
         <p>Find the quotient <m>q</m> and remainder <m>r</m> (so <m>a = bq + r</m> with <m>0 \le r &lt; b</m>).</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>587 \div 23</m></li>
           <li><m>127 \div 12</m></li>
           <li><m>1{,}005 \div 32</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -2202,10 +2147,10 @@
     <exercise>
       <statement>
         <p>A bus holds 42 students. A bus is filled with students before an additional bus is used.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li>There are 389 students. How many full buses are needed? How many students ride on the last bus?</li>
           <li>Suppose you have 57 busses. What is the maximum and minimum number of students where all of the busses are required? </li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -2213,10 +2158,10 @@
     <exercise>
       <statement>
         <p>Compute using the distributive property.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>25 \times (20 - 2)</m></li>
           <li><m>(60 + 7)\times 14</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -2224,11 +2169,11 @@
     <exercise>
       <statement>
         <p>Compute mentally.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>125 \times 32</m></li>
           <li><m>50 \times 47</m></li>
           <li><m>24 \times 75</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -2236,11 +2181,11 @@
     <exercise>
       <statement>
         <p>Estimate, then compute exactly.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>683 \times 29</m></li>
           <li><m>1{,}497 \times 51</m></li>
           <li><m>198 \times 203</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -2262,11 +2207,11 @@
     <exercise>
       <statement>
         <p>Find the missing number.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>\square + 47 = 123</m></li>
           <li><m>9 \times \square = 468</m></li>
           <li><m>\square \div 12 = 58 \text{ remainder } 7</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -2274,31 +2219,28 @@
     <exercise>
       <statement>
         <p>For each pair <m>(a,b)</m> with <m>b &gt; 0</m>, find integers <m>q</m> and <m>r</m> such that <m>a = bq + r</m> and <m>0 \le r &lt; b</m>.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>(a,b) = (1{,}375, 24)</m></li>
           <li><m>(a,b) = (940, 45)</m></li>
           <li><m>(a,b) = (2{,}019, 100)</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
-  </exercises>
-</subsection>
+  </subexercises>
 
-<subsection xml:id="properties-of-arithmetic-practice">
+<subexercises xml:id="properties-of-arithmetic-practice">
   <title>Properties of Arithmetic: Practice</title>
-  <exercises>
-
-    <!-- 1: Order of operations -->
+  <!-- 1: Order of operations -->
     <exercise>
       <statement>
         <p>Evaluate (use standard order of operations).</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>3 + 4(5 - 2)</m></li>
           <li><m>(18 - 6) \div 3 + 7</m></li>
           <li><m>2(9 + 8) - 3^2</m></li>
           <li><m>40 \div (5 \cdot 2) + 6</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -2306,12 +2248,12 @@
     <exercise>
       <statement>
         <p>State whether the set is closed under the operation. If not, give a counterexample.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>\mathbb{N}_0</m> under subtraction</li>
           <li><m>\mathbb{Z}</m> under division</li>
           <li><m>\mathbb{Q}</m> under multiplication</li>
           <li><m>\mathbb{N}_0</m> under addition</li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -2319,12 +2261,12 @@
     <exercise>
       <statement>
         <p>Use commutativity to compute mentally.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>27 + 58 = \square</m></li>
           <li><m>58 + 27 = \square</m></li>
           <li><m>14 \times 25 = \square</m></li>
           <li><m>25 \times 14 = \square</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -2332,12 +2274,12 @@
     <exercise>
       <statement>
         <p>Regroup using associativity to make the computation easier.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>(37 + 63) + 25</m></li>
           <li><m>8 \times (25 \times 4)</m></li>
           <li><m>(125 + 275) + 600</m></li>
           <li><m>(5 \times 12) \times 25</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -2361,12 +2303,12 @@
     <exercise>
       <statement>
         <p>Expand using the distributive property and simplify.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>7(30 + 6)</m></li>
           <li><m>(200 + 4)\cdot 19</m></li>
           <li><m>9(50 - 3)</m></li>
           <li><m>(a + b)(c + d)</m> (expand to four terms)</li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -2374,12 +2316,12 @@
     <exercise>
       <statement>
         <p>Factor using the distributive property.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>18x + 24x</m></li>
           <li><m>35a + 14b</m></li>
           <li><m>48 \cdot 25 + 2 \cdot 25</m></li>
           <li><m>9m - 3n</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -2387,12 +2329,12 @@
     <exercise>
       <statement>
         <p>For the indicated set, give the identity element for the operation and the inverse of the given element (if it exists in the set).</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li>Set <m>\mathbb{Z}</m>, operation: addition; inverse of <m>19</m></li>
           <li>Set <m>\mathbb{Q} \setminus \{0\}</m>, operation: multiplication; inverse of <m>\dfrac{3}{7}</m></li>
           <li>Set <m>\mathbb{N}_0</m>, operation: addition; inverse of <m>5</m></li>
           <li>Set <m>\mathbb{Q}</m>, operation: multiplication; inverse of <m>0</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -2400,25 +2342,25 @@
     <exercise>
       <statement>
         <p>Compute.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>0 \times 3{,}458</m></li>
           <li><m>1 \times 3{,}458</m></li>
           <li><m>(a+1) - a</m></li>
           <li><m>0 \cdot (a + b + c)</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
     <!-- 10: Not commutative / not associative (construct examples) -->
     <exercise>
       <statement>
-        <p>Give whole-number examples showing that the property fails for the operation.</p>
-        <ol marker="a">
+        <p>Give examples showing that the property fails for the operation. Use integers for part (a) and whole numbers for the other parts.</p>
+        <p><ol marker="a">
           <li>Subtraction is not commutative.</li>
           <li>Division is not commutative.</li>
           <li>Subtraction is not associative.</li>
           <li>Division is not associative.</li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -2426,12 +2368,12 @@
     <exercise>
       <statement>
         <p>Fill in the blanks so the statements are true (whole numbers).</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>87 - \square = 29</m></li>
           <li><m>\square - 45 = 18</m></li>
           <li><m>a - b = c \;\Rightarrow\; a = \square + \square</m></li>
           <li><m>a - c = b \;\Rightarrow\; a = \square + \square</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -2439,11 +2381,11 @@
     <exercise>
       <statement>
         <p>Write each as <m>a = bq + r</m> with <m>0 \le r &lt; b</m>.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>973 \div 24</m></li>
           <li><m>1{,}406 \div 35</m></li>
           <li><m>2{,}019 \div 100</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -2451,12 +2393,12 @@
     <exercise>
       <statement>
         <p>Compute using distribution or regrouping for efficiency.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>125 \times 32</m></li>
           <li><m>(300 - 1)\times 48</m></li>
           <li><m>49 \times 18</m></li>
           <li><m>250 \times 16</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -2464,13 +2406,13 @@
     <exercise>
       <statement>
         <p>Mark each statement True or False (whole numbers). If false, give a counterexample.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>(a+b)+c = a+(b+c)</m></li>
           <li><m>a - b = b - a</m></li>
           <li><m>a(b+c) = ab + ac</m></li>
           <li><m>a \div 0</m> is defined</li>
           <li><m>0 \div a = 0</m> for <m>a \ne 0</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -2478,30 +2420,27 @@
     <exercise>
       <statement>
         <p>Perform the indicated operation.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li>Expand: <m>(200 + 7)(30 + 6)</m></li>
           <li>Factor: <m>54x + 36y</m></li>
           <li>Evaluate: <m>(18 - 6) \div 3 + 7 \cdot 2</m></li>
           <li>Simplify: <m>9(a+b) - 3(a+b)</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
-  </exercises>
-</subsection>
-<subsection xml:id="integers-practice-tailored">
+  </subexercises>
+<subexercises xml:id="integers-practice-tailored">
   <title>Integers: Practice</title>
-  <exercises>
-
-    <!-- Order and number line -->
+  <!-- Order and number line -->
     <exercise>
       <statement>
         <p>Place on a number line and order from least to greatest.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>\{-4,\,7,\,-1,\,0,\,5\}</m></li>
           <li><m>\{-12,\,-9,\,-15,\,-3\}</m></li>
           <li><m>\{8,\,-2,\,8,\,-10,\,3\}</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -2509,12 +2448,12 @@
     <exercise>
       <statement>
         <p>Compute. You may use a number-line or counter model.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>7 + (-3)</m></li>
           <li><m>-8 + 5</m></li>
           <li><m>-12 + (-9)</m></li>
           <li><m>19 + (-19)</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -2522,12 +2461,12 @@
     <exercise>
       <statement>
         <p>Rewrite each difference as a sum, then compute.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>9 - 14</m></li>
           <li><m>-6 - 7</m></li>
           <li><m>-10 - (-3)</m></li>
           <li><m>25 - (-12)</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -2535,12 +2474,12 @@
     <exercise>
       <statement>
         <p>Fill in the integer that makes each true.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>a + \square = 0</m></li>
           <li><m>\square + 0 = -23</m></li>
           <li><m>-17 + \square = -5</m></li>
           <li><m>\square + (-11) = 8</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -2548,12 +2487,12 @@
     <exercise>
       <statement>
         <p>Compute.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>6\cdot(-7)</m></li>
           <li><m>-8\cdot-9</m></li>
           <li><m>-12\cdot0</m></li>
           <li><m>-3\cdot15</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -2561,12 +2500,12 @@
     <exercise>
       <statement>
         <p>Use the distributive property to expand or factor.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>-7(12 - 3)</m></li>
           <li><m>(-15 + 4)\cdot 9</m></li>
           <li><m>-9x + 27x</m> (factor)</li>
           <li><m>14a - 21b</m> (factor out a common integer)</li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -2619,12 +2558,12 @@
     <exercise>
       <statement>
         <p>Compute the quotient (integers); if not an integer, write “not an integer.”</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>84 \div -7</m></li>
           <li><m>-96 \div -12</m></li>
           <li><m>35 \div 6</m></li>
           <li><m>-100 \div 25</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -2632,11 +2571,11 @@
     <exercise>
       <statement>
         <p>Answer each; show the integer arithmetic.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li>At 6 AM it is <m>-4^\circ\text{C}</m> and the temperature rises <m>7^\circ</m> by noon. What is the noon temperature?</li>
           <li>A hiker is at <m>-120</m> m and ascends <m>85</m> m. New elevation?</li>
           <li>A company has a total loss of <m>\$60{,}000</m> over 12 months. What is the average monthly loss?</li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
@@ -2644,22 +2583,19 @@
     <exercise>
       <statement>
         <p>Compute.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>(-18) - [\,7 + (-9)\,]</m></li>
           <li><m>3\cdot(-12) + 5\cdot 6</m></li>
           <li><m>-(2\cdot 11) + (4 - 19)</m></li>
           <li><m>(-3)(-8) - (27 \div -3)</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
 
-  </exercises>
-</subsection>
-<subsection xml:id="whole-numbers-explanatory">
+  </subexercises>
+<subexercises xml:id="whole-numbers-explanatory">
   <title>Whole Numbers: Explanatory Questions</title>
-  <exercises>
-
-    <!-- Number Systems & Place Value -->
+  <!-- Number Systems & Place Value -->
     <exercise>
       <statement>
         <p>A student says, “The digit <m>8</m> always means the number eight.” Explain why this is not generally true by comparing <m>180_{ten}</m>, <m>180_{nine}</m>, and <m>180_{two}</m>. In each case, state the value contributed by the <em>8</em>-digit (or explain why it is not a valid digit).</p>
@@ -2751,12 +2687,11 @@
       </statement>
     </exercise>
 
-  </exercises>
-</subsection>
+  </subexercises>
 
 
 
-</section>
+</exercises>
     
   
 

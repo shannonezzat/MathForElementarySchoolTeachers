@@ -1,11 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-
-    <chapter xml:id="test">
+<chapter xml:id="test">
         <title>The Language of Mathematics</title>
             <section xml:id="IntroToLogic">
                 <title>Intro To Logic</title>
-                    <objectives permid="dEf" xml:id="objectives-structures">
+                    <objectives xml:id="objectives-structures">
   <title>Logic</title>
   <introduction>
     <p>
@@ -39,7 +38,10 @@
 </p>
 
 <definition>
+<statement>
 <p>A <term> statement </term> is a sentence that has exactly one truth value; True or False.</p>
+</statement>
+</definition>
 <example>
     <p>"Ottawa is the capital of Canada" is a true statement. </p> <p>"<m>4^2=10</m>" is a false statement.</p>
 </example>
@@ -48,14 +50,16 @@
 <p>
     "What time is it?" is a sentence that is not a statement. It is simply a question and cannot be given a truth value of true or false. Similarly, "Go do you homework." is a command, and not a statement.</p>
 </example>
-</definition>
 
 <p>
     Sometimes we want sentences to have a variable in them so that when we fill in the variable with a value it becomes a statement.
 </p>
 
-<definition>    
+<definition>
+<statement>    
 <p>An <term> open sentence </term> is a sentence with a variable such that the sentence becomes a statement when you fill in a value into the variable.</p>
+</statement>
+</definition>
 <example>
     <p>
         "<m>x^2 = 1</m>" is an open sentence. It is true when <m>x=1</m> or <m>x=-1</m> and false for any other numbers.
@@ -65,8 +69,6 @@
     </p>
     
 </example>
-
-</definition>
 
 <assemblage xml:id="assemblage-Logic">
     <title>Notes For a Deeper Understanding</title>
@@ -87,48 +89,50 @@
 </assemblage>
 
 <exercise xml:id="open-sentences-exercises">
-  <p>
+  <statement>
+        <p>
     Answer the following questions about <term>open sentences</term>. Recall that an open sentence is a mathematical sentence containing one or more variables that becomes either a true or false statement when specific values are substituted for the variables.
   </p>
-  <ol>
+  <p><ol>
     <li>
       <p>
         Determine whether each of the following is an open sentence:
       </p>
-      <ol marker="a">
+      <p><ol marker="a">
         <li><m>x+3=10</m></li>
         <li><m>7-4=3</m></li>
         <li><m>y^2=25</m></li>
         <li><m>12 \gt 15</m></li>
-      </ol>
+      </ol></p>
     </li>
     <li>
       <p>
         For each open sentence below, state whether it is true or false when the given value is substituted for the variable.
       </p>
-      <ol marker="a">
+      <p><ol marker="a">
         <li><m>2x+5=11</m> when <m>x=3</m></li>
         <li><m>n-7 \leq 2</m> when <m>n=10</m></li>
         <li><m>3y=18</m> when <m>y=6</m></li>
-      </ol>
+      </ol></p>
     </li>
     <li>
       <p>
         Write an open sentence that describes each situation:
       </p>
-      <ol marker="a">
+      <p><ol marker="a">
         <li>The cost <m>C</m> of <m>t</m> tickets if each ticket costs $12.</li>
         <li>The area <m>A</m> of a square with side length <m>s</m>.</li>
-      </ol>
+      </ol></p>
     </li>
     <li>
       <p>
-        Suppose <m>P(x)</m> is the open sentence “<m>x</m> is a prime number.” List three values of <m>x</m> that make <m>P(x)</m> true and three that make it false.
+        Suppose <m>P(x)</m> is the open sentence <q><m>x</m> is a prime number.</q> List three values of <m>x</m> that make <m>P(x)</m> true and three that make it false.
       </p>
     </li>
-  </ol>
+  </ol></p>
+  </statement>
   <solution>
-    <ol>
+    <p><ol>
       <li>
         <ol marker="a">
           <li>Open</li>
@@ -155,7 +159,7 @@
           True examples: <m>x=2,3,5</m>. False examples: <m>x=1,4,6</m>.
         </p>
       </li>
-    </ol>
+    </ol></p>
   </solution>
 </exercise>
 
@@ -186,16 +190,19 @@
     In mathematics, we aim to be as precise as possible with our language. We want to make sure that everyone understands the exact same ideas when we express ourselves, especially in determining when a statement is true or false. The mathematical community has agreed upon precise meanings for words such as "and", "or", "not", "all", "some", and "if-then" (among others). Let's learn about them now. In the following definition we use <m>P</m> and <m>Q</m> as variables to mean any two statements:
 </p>
 <definition>
+<statement>
 <p>If <m>P</m> and <m>Q</m> are statements, then:
     <ol>
         <li> the statement "<m>P</m> <term>and</term> <m>Q</m>" is true exactly when <m>P</m> is true and <m>Q</m> is true. Otherwise it is false.</li>
         <li> the statement "<m>P</m> <term>or</term> <m>Q</m>" is false exactly when <m>P</m> is false and <m>Q</m> is false. Otherwise it is true. </li>
     </ol>
 </p>
+</statement>
 </definition>
 <exercise>
-   <p> Let <m>P :=</m> "I will have a donair for dinner" and <m>Q :=</m> "I will have pizza for dinner". Determine if the statements "<m>P</m> and <m>Q</m>" and "<m>P</m> or <m>Q</m>" are true when: </p>
-    <ol>
+   <statement>
+        <p> Let <m>P :=</m> "I will have a donair for dinner" and <m>Q :=</m> "I will have pizza for dinner". Determine if the statements "<m>P</m> and <m>Q</m>" and "<m>P</m> or <m>Q</m>" are true when: </p>
+    <p><ol>
         <li>
             <p>
                 I had both a donair and pizza for dinner
@@ -216,7 +223,8 @@
                 I had neither a donair nor pizza for dinner.
             </p>
         </li>
-    </ol>
+    </ol></p>
+ </statement>
  <solution>
      <p>
        <m>P</m> and <m>Q</m>:
@@ -272,22 +280,28 @@
 </exercise>
 
 <definition>
+<statement>
 <p>
     If <m>P</m> is a statement, then the <term>negation</term> of <m>P</m>, written <m>\sim P</m> is a statement with the opposite truth value of <m>P</m> (but with the same context). If <m>P</m> is an open sentence, then <m>\sim P</m> is an open sentence with the opposite truth value for each variable input.
 
 </p>
+</statement>
+</definition>
 <example>
+    <p>
     If <m>P:=</m> "2 is a prime number" (which is true) then <m>\sim P = </m> "2 is not a prime number" (which is false).
+</p>
 </example>
 <example>
     <p>If <m>P = "x &lt; 5"</m> over the domain of counting numbers (which is true when <m>x= 1,2,3,4</m> and false otherwise) then <m>\sim P = "x \geq 5"</m> (which is false when <m>x=1,2,3,4</m> and true otherwise). You could also write <m>\sim P</m> as <m>"x &gt; 4"</m>, or in many other logically equivalent ways.
 </p>
 </example>
-</definition>
 <exercise>
-    <p>
+    <statement>
+        <p>
         If <m>P = "x &lt; 5"</m> over the domain of counting numbers, explain why <m>x &gt; 5</m> isn't the negation of <m>P</m>.
     </p>
+    </statement>
     <solution>
         <p>
            When <m>x = 5</m>, <m>P</m> is false, since 5 is not less than 5. However <m>x &gt; 5</m> is also false when <m>x=5</m> since 5 is not greater than 5.  Since these open sentences do not have opposite truth values for every possible input, one cannot be the negation of the other.
@@ -299,14 +313,16 @@
 </p>
 
 <definition>
+<statement>
 <p>
     If <m>A</m> and <m>B</m> are two (usually compound) statements, we say that they are <term>logically equivalent</term> when their truth values always agree given the truth values of the constituent parts.
 </p>
+</statement>
 </definition>
 
 <figure xml:id="TestFig">
     <caption>Supplementary Video</caption>
-    <video xml:id="Test" youtube="F4eG0HzKZeU" />
+    <video xml:id="Test" youtube="F4eG0HzKZeU"/>
 
     
 </figure>
@@ -316,8 +332,9 @@
     <title>Quantified Statements</title>
     
 
-When we talk about mathematical ideas, we want to express how many objects they apply to. We do this by using quantifiers:
+<p>When we talk about mathematical ideas, we want to express how many objects they apply to. We do this by using quantifiers:</p>
 <definition>
+<statement>
 <p>
     Universal quantifiers are words that signify every object in our domain (that is, every object under consideration). These are words like "all", "for all", "every", "no", "none", and "each".
 </p>
@@ -326,6 +343,8 @@ When we talk about mathematical ideas, we want to express how many objects they 
     Existential quantifiers are words that signify at least one object in our domain. These are words and phrases like "there is", "some", "at least one", and "there exists".
 </p>
 
+</statement>
+</definition>
 <example>
     <p>
         Some universally quantified statements are:
@@ -380,14 +399,15 @@ When we talk about mathematical ideas, we want to express how many objects they 
         </ol>
     </p>
 </example>
-</definition>
 
 <p>You may have noticed that these quantified statements are a combination of a quantifier (universal or existential) and an open sentence, though sometimes when written in English the variable can be hidden. For example, "there is an odd integer" can be reworded to "there is an integer <m>x</m> such that <m>x</m> is odd." </p>
 
 <exercise>
-    <p>
+    <statement>
+        <p>
         In the two examples above, write the quantified statement using a combination of a quantifier (use only "For All" or "There is") and an open sentence. Make sure to include a variable. Then, determine the truth value of the quantified statement.
     </p>
+    </statement>
     <solution>
         <p>
             You may have a different wording, but one choice would be:
@@ -471,8 +491,9 @@ When we talk about mathematical ideas, we want to express how many objects they 
 </p>
 
 <exercise>
-   <p> A friend tells you that all cats are blue. This is obviously a false statement! Suppose you wanted to reply to your friend with the correct  negated (true) statement. Which of the following could you reply with? </p>
-    <ol>
+   <statement>
+        <p> A friend tells you that all cats are blue. This is obviously a false statement! Suppose you wanted to reply to your friend with the correct  negated (true) statement. Which of the following could you reply with? </p>
+    <p><ol>
         <li>
             <p>
                 Some cats are blue
@@ -498,7 +519,8 @@ When we talk about mathematical ideas, we want to express how many objects they 
                 No cats are blue
             </p>
         </li>
-    </ol>
+    </ol></p>
+    </statement>
     <solution>
         <p>
             Statements 2 and 4 are correct. Be careful with statements 3 and 5; the reason we know not all cats are blue is that we've seen cats that are not blue. There may be a cat out there that is blue that we've never seen, so we can't say for sure that no cats are blue.
@@ -507,8 +529,9 @@ When we talk about mathematical ideas, we want to express how many objects they 
 </exercise>
 
 <exercise>
-    <p> A friend tells you that some cats have wings. This, like the exercise above, is obviously a false statement! Suppose you wanted to reply to your friend with the correct negated (true) statement. Which of the following could you reply with? </p>
-    <ol>
+    <statement>
+        <p> A friend tells you that some cats have wings. This, like the exercise above, is obviously a false statement! Suppose you wanted to reply to your friend with the correct negated (true) statement. Which of the following could you reply with? </p>
+    <p><ol>
         <li>
             <p>
                 All cats have wings
@@ -530,7 +553,8 @@ When we talk about mathematical ideas, we want to express how many objects they 
             </p>
         </li>
         
-    </ol>
+    </ol></p>
+    </statement>
     <solution>
         <p>
             Statements 2 and 4 are correct. Note the form of these two statements: statement 2 is "No P are Q" and statement 4 is "All P are not Q". As mentioned above, these are logically equivalent.
@@ -577,75 +601,60 @@ When we talk about mathematical ideas, we want to express how many objects they 
     <p>
        We want to be able to represent both universally- and existentially quantified statements. For both types, we first need to draw a box representing the domain of all possible objects under consideration:
     </p>
-    <p>
-        
-        <image source="1.jpg" width="50%">
-            <description>First Image</description>
+    <image source="1.jpg" width="50%">
+            <shortdescription>First Image</shortdescription>
         </image>
-        
-            
-            
-        
-    </p>
-    <ol>
+    <p><ol>
         <li>
             <p>
                 For universally quantified statements (e.g., "All A are B" or as a concrete example "All cats are mammals") we want a circle representing all objects that satisfy condition A (all cats in our example).
             </p>
-            <p>
-                <image source="Section1.4b.svg" width="50%">
-                    <description>Second Image</description>
+            <image source="Section1.4b.svg" width="50%">
+                    <shortdescription>Second Image</shortdescription>
                 </image>
-            </p>
             <p>
                 Now, we want a circle to represent all objects that satisfy B (in our example, all mammals). Note that since we wish to show all A are B, we want to draw this circle so that all of the A objects are also included in the B circle:
             </p>
-            <p>
-                <image source="Section1.4c.svg" width="50%">
-                    <description>Third Image</description>
+            <image source="Section1.4c.svg" width="50%">
+                    <shortdescription>Third Image</shortdescription>
                 </image>
-            </p>
         </li>
         <li>
             <p>
               For existentially quantified statements (e.g., "Some A are B" or as a concrete example "Some cats are grey") we want a circle representing all objects that satisfy condition A (all cats in our example).  
             </p>
-            <p>
-                <image source="Section1.4d.svg" width="50%">
-                    <description>Fourth Image</description>
+            <image source="Section1.4d.svg" width="50%">
+                    <shortdescription>Fourth Image</shortdescription>
                 </image>
-            </p>
             <p>
                 Now, we want a circle to represent all objects that satisfy B (in our example, things that are grey). Note that there could be cats that are not grey, and grey things that are not cats, so we need to draw the diagram so that they only partially overlap. We also know that there is definitely at least one A that is B (cat that is grey) since the statement tells us so, therefore we can put a little dot in the intersection to represent that object (the grey cat).
             </p>
-            <p>
-                <image source="Section1.4e.svg" width="50%">
-                    <description>Fifth Image</description>
+            <image source="Section1.4e.svg" width="50%">
+                    <shortdescription>Fifth Image</shortdescription>
                 </image>
-            </p>
         </li>
-    </ol>
+    </ol></p>
     <p>
         There is an alternate way of representing a universally quantified statement with overlapping circles. We will hatch out the area where we know is empty (the area that is A but not B, or in our example the area that is cats that are not mammals):
     </p>
     <exercise>
+        <statement>
         <p>Using the ideas above, draw a diagram representing the statement "No A are B". </p>
+        </statement>
         <solution>
             <p>
                 We could represent this in (at least) two ways. One way is as two non-overlapping circles:
             </p>
-            <p>
-                <image source="Checkpoint1.21a.svg" width="50%">
-                    <description>No A are B</description>
+            <image source="Checkpoint1.21a.svg" width="50%">
+                    <shortdescription>No A are B</shortdescription>
                     
                 </image>
-            </p>
             <p>
                 Or as intersecting circles with the intersection hatched out to indicate it is empty.
             </p>
 
             <image source="Checkpoint1.21b.svg" width="50%">
-                <description>No A are B Ver 2</description>
+                <shortdescription>No A are B Ver 2</shortdescription>
                 
             </image>
                             
@@ -665,40 +674,32 @@ When we talk about mathematical ideas, we want to express how many objects they 
         To determine the truth values of these statements, it's not enough to only look at some examples, as we'll see in the upcoming section <xref ref="subsec-Counterexamples"/>. So we will have to learn to express the idea of even and odd numbers in terms of the property that makes them even and odd.
     </p>
     <exercise>
-       <p> How would you explain or show to someone that the number 12 is even? How about that 15 is odd? Can you extend these ideas to any even or odd number? </p>
+       <statement>
+        <p> How would you explain or show to someone that the number 12 is even? How about that 15 is odd? Can you extend these ideas to any even or odd number? </p>
+       </statement>
        <solution>
            <p>
                Of course, there are many ways of doing this, but one way is to draw a picture. There is a very good chance that you would do the same thing! Let's start by showing 12 is even:
            </p>
-           <p>
-            
-            <image source="Checkpoint1.22a.svg" width="50%">
-                <description>12=2x6</description>
+           <image source="Checkpoint1.22a.svg" width="50%">
+                <shortdescription>12=2x6</shortdescription>
                 
             </image>
-           </p>
            <p>
                Here we took 12 dots and organized them as 6 rows of 2. Since 12 can be grouped evenly into rows of 2, we know that 12 is even. Hence, we can write <m>12=2 \times 6.</m>
            </p>
            <p>
                In general, the number of rows of 2 isn't particularly important to say that a number is even; it's the fact that we can group the number into *some amount* of rows of 2. Usually we'll express this as <m>k</m> rows of 2. So for an even whole number <m>n</m>, we know <m>n=2k</m> for some whole number <m>k</m>.
            </p>
-           <p>
-            
-            
-            <image source="Checkpoint1.22b.svg" width="50%">
-                <description>2k=2xk</description>
+           <image source="Checkpoint1.22b.svg" width="50%">
+                <shortdescription>2k=2xk</shortdescription>
                 </image>
-           
-           </p>
            <p>
                To show 15 is odd, you probably drew a picture similar to this:
            </p>
-           <p>
-            <image source="Checkpoint1.22c.svg" width="50%">
-                                <description>15=2x7+1</description>
+           <image source="Checkpoint1.22c.svg" width="50%">
+                                <shortdescription>15=2x7+1</shortdescription>
                             </image>
-           </p>
            <p>
                Here we took the 15 dots and organized them into 7 rows of 2, but we had 1 dot remaining where we were unable to complete a full row of two. Hence, we can write <m>15=2 \times 7 + 1.</m>
             </p>
@@ -707,10 +708,10 @@ When we talk about mathematical ideas, we want to express how many objects they 
             </p>
             <p>
                 In picture form:
-                <image source="Checkpoint1.22d.svg" width="50%">
-                    <description>15=2x7+1</description>
+                </p>
+       <image source="Checkpoint1.22d.svg" width="50%">
+                    <shortdescription>15=2x7+1</shortdescription>
                 </image>
-            </p>
        </solution>
     </exercise>
     <p>
@@ -757,7 +758,7 @@ When we talk about mathematical ideas, we want to express how many objects they 
 
     <figure xml:id="EvenOddVid">
         <caption>Supplementary Video: Even and Odd Numbers</caption>
-        <video youtube="aofNN-ZGf4I" />
+        <video youtube="aofNN-ZGf4I"/>
     
         
     </figure>
@@ -771,22 +772,22 @@ When we talk about mathematical ideas, we want to express how many objects they 
 
 <section xml:id="sec-ConditionalStatements">
     <title>Conditional Statements</title>
-    <objectives permid="sec-conditional-objs" xml:id="objectives-ConditionalStatements">
+    <objectives xml:id="objectives-ConditionalStatements">
   <title>Conditional Statements</title>
   <introduction>
     <p>
-      In this section we’ll get comfortable with “if–then” statements and how to work with them.
+      In this section we'll get comfortable with <q>if<ndash/>then</q> statements and how to work with them.
     </p>
   </introduction>
   <ol>
     <li xml:id="obj-cond-meet">
-      introduce if–then, or conditional, statements: name the parts (P, Q) and write them in symbols with a clear domain
+      introduce if<ndash/>then, or conditional, statements: name the parts (P, Q) and write them in symbols with a clear domain
     </li>
     <li xml:id="obj-cond-truth">
-      decide when “if P then Q” is true or false (including vacuous truth) using a truth tables, proofs, or a quick counterexample
+      decide when <q>if P then Q</q> is true or false (including vacuous truth) using a truth tables, proofs, or a quick counterexample
     </li>
     <li xml:id="obj-cond-prove">
-      prove conditionals three ways—direct, by contrapositive, or by contradiction
+      prove conditionals three ways<mdash/>direct, by contrapositive, or by contradiction
     </li>
     <li xml:id="obj-cond-related">
       tell apart converse, inverse, and contrapositive; know which ones are equivalent and when a converse fails
@@ -797,7 +798,7 @@ When we talk about mathematical ideas, we want to express how many objects they 
   </ol>
   <conclusion>
     <p>
-      By the end, you’ll understand, test, and prove “if–then” (and simple “iff”) statements with confidence.
+      By the end, you'll understand, test, and prove <q>if<ndash/>then</q> (and simple <q>iff</q>) statements with confidence.
     </p>
   </conclusion>
 </objectives>
@@ -806,14 +807,13 @@ When we talk about mathematical ideas, we want to express how many objects they 
     <title>What is a Conditional Statement</title>
     
     
-    <introduction>
-        <p>
+    <p>
             One of the most important types of statements in mathematics is the <term>conditional statement</term> or, more colloquially, <term>if-then statement</term>. These statements are of the form "if P then Q". We call P the <term>condition</term> and Q the <term>conclusion</term> of the conditional statement, or simply the if-part and then-part. We want to know when these statements are true or false, so let's explore this now:
-        </p>
-    </introduction>
+    </p>
 
     <exercise>
-       <p> Your professor tells you "if you get 100 percent on the next midterm then I will give you a dollar". In which of the following four situations is the professor lying to you (remember, we say a statement is false if it is indeed a lie): </p>
+       <statement>
+        <p> Your professor tells you "if you get 100 percent on the next midterm then I will give you a dollar". In which of the following four situations is the professor lying to you (remember, we say a statement is false if it is indeed a lie): </p>
     
         <p>
             <ol>
@@ -839,6 +839,7 @@ When we talk about mathematical ideas, we want to express how many objects they 
                 </li>
             </ol>
         </p>
+    </statement>
     <solution>
         <p>
            The only situation where your professor is lying to you is in situation 2. Situation 1 is obviously true, and the statement does not really apply to situations 3 and 4 as the if-part isn't satisfied. We call the statement <term>vacuously true</term> in these two situations.
@@ -853,8 +854,8 @@ When we talk about mathematical ideas, we want to express how many objects they 
 
     <figure xml:id="IfThenTruthTable">
         <caption>Truth Table for "if P then Q"</caption>
-        <image  source="Figure2.2.svg">
-            <description>Truth Table for "if P then Q"</description>
+        <image source="Figure2.2.svg">
+            <shortdescription>Truth Table for "if P then Q"</shortdescription>
             
         </image>
     </figure>
@@ -915,7 +916,8 @@ When we talk about mathematical ideas, we want to express how many objects they 
 </p>
 
 <exercise>
-    <p> Show that the following statements are true using direct proofs:
+    <statement>
+        <p> Show that the following statements are true using direct proofs:
     <ol>
         <li>
             <p>
@@ -934,6 +936,7 @@ When we talk about mathematical ideas, we want to express how many objects they 
         </li>
     </ol>
     </p>
+    </statement>
     <solution>
         <p>
             We need to:
@@ -952,15 +955,15 @@ When we talk about mathematical ideas, we want to express how many objects they 
             So let's assume that <m>n</m> is even. This means that <m>n=2k</m> for some integer <m>k</m>. We need to show that <m>n^2</m> is even, thus <m>n^2 = 2( \quad )</m> where the expression in the brackets must be an integer.   
             
             
-                Now that we have our set-up, we can prove this result. Consider <m>n^2</m>. By our assumption: <me>
+                Now that we have our set-up, we can prove this result. Consider <m>n^2</m>. By our assumption: <md><mrow>
                     n^2=(2k)^2 = (2k)(2k)
-                </me>
+                </mrow></md>
                                
             
             We know how we need the expression to look algebraically ( as <m>2( \quad )</m>), so we use our creativity to get there:
-                <me>
+                <md><mrow>
                 (2k)(2k) = 2(2k^2)
-                </me>
+                </mrow></md>
         </p>
             <p> Since <m>2k^2</m> is an integer, we are done. We have shown that we can always express <m>n^2</m> in the form of an even integer, and this is what we wanted to prove. </p>
     </solution>
@@ -984,18 +987,19 @@ When we talk about mathematical ideas, we want to express how many objects they 
         <p>
             
                 </p>
-                <p><assemblage xml:id="assemblage-CautionProof">
+                <aside xml:id="assemblage-CautionProof">
                     <title>Caution!!</title>
                     <p>
                         CAUTION!! A very common mistake that students make is to use the same variable for the integers in the two above expressions (e.g. <m>a=2r+1</m> and <m>b=2r+1</m> for some integer <m>r</m>). Note that this would mean that <m>a</m> and <m>b</m> would be the same number (depending on the choice of <m>r</m>). We want <m>a</m> and <m>b</m> to be possibly different numbers, so we need two different variables to be able to express this.
                     </p>
-                </assemblage>
+                </aside>
+                <p>
                     We need to show that <m>a+b=2( \quad )</m> where the bracket is some integer. Now that we have our set-up we can prove the result.
                 </p>
                 <p>
-                    Consider <m>a+b</m>. By our assumption, <me>a+b=(2r+1)+(2s+1)</me>. We know how we need the expression to look, so we can use our creativity to get there: <me>
+                    Consider <m>a+b</m>. By our assumption, <md><mrow>a+b=(2r+1)+(2s+1)</mrow></md>. We know how we need the expression to look, so we can use our creativity to get there: <md><mrow>
                         (2r+1) +(2s+1) = 2r+2s+2 = 2(r+s+1)
-                    </me>
+                    </mrow></md>
                     Since the expression in the brackets is the sum of integers, the bracket simplifies to an integer. So we've written <m>a+b</m> in the form we like and we are done.
                 </p>
     
@@ -1003,10 +1007,10 @@ When we talk about mathematical ideas, we want to express how many objects they 
     <solution>
         <p>
             As the hint says, it might be easiest to reword this as an if-then statement first. One way to do this is  
-            <p>
+            </p>
+        <p>
                 If <m>a,b,c,d,e,f</m> are consecutive integers (in that order), then <m>a+b+c+d+e+f</m> is odd.
             </p>
-        </p>
         <p>
             Now that we have a conditional statement we need to:
             <ol>
@@ -1021,52 +1025,45 @@ When we talk about mathematical ideas, we want to express how many objects they 
                     </p>
                 </li>
             </ol>
-            <p>
-                So let's write our assumption algebraically: Since the variables are just names for our numbers, let's let <m>a</m> be the smallest integer, <m>b</m> be the next smallest, and so on. Since they're all consecutive:
             </p>
-            <me>
+    <p>
+                So let's write our assumption algebraically: Since the variables are just names for our numbers, let's let <m>a</m> be the smallest integer, <m>b</m> be the next smallest, and so on. Since they're all consecutive:
+            <md><mrow>
                 b = a+1
-            </me>
-            <me>
+            </mrow></md>
+            <md><mrow>
                 c=b+1=(a+1)+1=a+2
-            </me>
+            </mrow></md>
             and similarly
-            <me>
+            <md><mrow>
                 d = a+3
-            </me>
-            <me>
+            </mrow></md>
+            <md><mrow>
                 e=a+4
-            </me>
+            </mrow></md>
             and
-            <me>
+            <md><mrow>
                 f=a+5.
-            </me>
-            <p>
+            </mrow></md>
+            </p>
+    <p>
                 Now we need to show that we can always write <m>a+b+c+d+e+f = 2( \quad)+1</m> where the bracket is some integer. Let's try to use our creativity to get there:
             </p>
-            <p>
+    <p>
                 Consider <m>a+b+c+d+e+f</m>. Using our assumption and noting the form we want to get, we can do the following:
-                <me>
+                <md><mrow>
                     a+b+c+d+e+f=a+(a+1)+(a+2)+(a+3)+(a+4)+(a+5) = 6a+15
-                </me>
+                </mrow></md>
                 We know we want the expression to be of the form <m>a+b+c+d+e+f = 2( \quad)+1</m> so we can "pull out" a 1, and hopefully what is left will have a common factor of 2 so we can factor it out:
-                <me>
+                <md><mrow>
                     6a+15=(6a+14)+1 = 2(3a+7)+1
-                </me>
+                </mrow></md>
                 
                 
             </p>
-            <p>
+    <p>
                 Since the expression in brackets are integers multiplied and added together,  the expression is an integer, and thus the sum is odd. We have finished our proof.
             </p>
-            
-
-            
-            
-            
-            
-            
-        </p>
 
 
     </solution>
@@ -1080,9 +1077,11 @@ When we talk about mathematical ideas, we want to express how many objects they 
 
 
 <example>
-    <p>
+    <statement>
+        <p>
         Is the conditional statement "if <m>n</m> is a whole number then <m>n^2+n+11</m> is a prime number" always true? Remember, a prime number is a whole number divisible by exactly two whole numbers, 1 and itself.
     </p>
+    </statement>
     <solution>
         <p>
             It is not! However, it may take a while to find a counterexample. If we let <m>n=1,2, \dots, 9</m> we find that <m>n^2+n+11</m> is indeed prime. For example, if <m>n=6</m> then <m>6^2+6+11=53</m> and you can check that 53 is a prime number. However, when <m>n=10</m>, we have that <m>10^2+10+11=121</m> and <m>121=11 \times 11,</m> so <m>10^2+10+11</m> is not a prime number. 
@@ -1100,22 +1099,22 @@ When we talk about mathematical ideas, we want to express how many objects they 
 <p>
         Additionally, proofs can give you more information about *why* a result is true. If you study the structure of a proof, in many cases it can give you insight into the precise reasons why a result holds. We'll explore this idea in many proofs to come!
     </p>
-    <p>
-        <video youtube="ioS1_srvu4U"/>
-    </p>
+    <video youtube="ioS1_srvu4U"/>
 
     </subsection>
     <subsection xml:id="subsec-Counterexamples">
         <title>Counterexamples</title>
         <p>
             When we were learning about conditional statements, we discussed when conditional statements were false. Remember, these are false exactly when the if-part is true and the then-part is false. 
-            <definition xml:id="def-Counterexample">
+            </p>
+        <definition xml:id="def-Counterexample">
                 <statement>
                     <p>
                        We call an object that makes the if-part true and the then-part false a <term>counterexample</term> to the conditional statement. 
                     </p>
                 </statement>
             </definition>
+        <p>
              Whenever we can find a counterexample, we know that the conditional statement is a false one.  
         </p>
         <example>
@@ -1135,7 +1134,8 @@ When we talk about mathematical ideas, we want to express how many objects they 
     </p>
 </assemblage>
 <exercise>
-    <p>
+    <statement>
+        <p>
         Find a counterexample for each of the following false conditional statements:
         <ol>
             <li>
@@ -1155,6 +1155,7 @@ When we talk about mathematical ideas, we want to express how many objects they 
             </li>
         </ol>
     </p>
+    </statement>
     <solution>
         <p>
             As of 2022, the counterexamples are Fredericton (Moncton and Saint John are larger), Quebec City (Montreal [among others] is larger), Regina (Saskatoon is larger), Edmonton (Calgary is larger), and Victoria (Vancouver [among others] is larger).
@@ -1173,7 +1174,7 @@ When we talk about mathematical ideas, we want to express how many objects they 
 </exercise>
 <example>
     <p>A usual rule in most Canadian provinces is "If you are drinking alcohol then you must be at least 19 years old". Which of the following people may be violating this rule (assume people are drinking at most one beverage)?</p>
-    <ol>
+    <p><ol>
         <li>
             <p>
                 A 20 year old
@@ -1194,11 +1195,11 @@ When we talk about mathematical ideas, we want to express how many objects they 
                 A 16 year old
             </p>
         </li>
-    </ol>
+    </ol></p>
     <p>
         Intuitively, most people know that you would need to check the person drinking beer, and the 16 year old. The person drinking a beer may be under 19, and the 16 year old may be drinking alcohol. Let's analyze this using the idea of a counterexample:
     </p>
-    <ol>
+    <p><ol>
         <li>
             <p>
                 The 20 year old satisfies the condition "then-part true". Since the only time a conditional statement is false is when the "if-part" is true and the "then-part" false, this can never be a counterexample.
@@ -1219,22 +1220,22 @@ When we talk about mathematical ideas, we want to express how many objects they 
                 The 16 year old satisfies "then part false". If they are also drinking (the "if-part" true) then they are a counterexample. You would check this person.
             </p>
         </li>
-    </ol>
+    </ol></p>
 </example>
 
 <p>
     Even though this was an easy question when you're familiar with the context, many people find reasoning like this *very* challenging to do. Try the next exercise using the same technique as the previous example.
 </p>
 <exercise>
-    <p>
-        Each of the following cards have a letter on one side and a number on the other. Here is a rule: “if a card has a D on one side, then it has a 3 on the other”. Your task is to
+    <statement>
+        <p>
+        Each of the following cards have a letter on one side and a number on the other. Here is a rule: <q>if a card has a D on one side, then it has a 3 on the other</q>. Your task is to
 select all those cards, but only those cards, which you would have to turn over in order to find out whether the rule is true or false. Which cards would you select?  Try your best to explain your reasoning.
-<image source="Cards.svg">
+</p>
+    <image source="Cards.svg">
     <shortdescription>Wason Selection Task Cards</shortdescription>
 </image>
-
-
-    </p>
+    </statement>
     <solution>
         <p>
           Just like the previous example, we need to check situations when either:
@@ -1259,9 +1260,7 @@ select all those cards, but only those cards, which you would have to turn over 
         </p>
     </solution>
 </exercise>
-<p>
-    <video youtube="WNS3ML-xQsM"/>
-</p>
+<video youtube="WNS3ML-xQsM"/>
     </subsection>
 
     <subsection xml:id="subsec-CondExist">
@@ -1272,17 +1271,16 @@ select all those cards, but only those cards, which you would have to turn over 
         <p>
             We can view this as logically equivalent to the statement "all cats are mammals" (again with the domain of all animals), and we can see the link from the Venn diagram of the statement to all true possibilities for the conditional statement:
         </p>
-        <p>
-            <image source="Section2.5.svg" width="50%">
-                <description>All Cats are Mammals</description>
+        <image source="Section2.5.svg" width="50%">
+                <shortdescription>All Cats are Mammals</shortdescription>
             </image>
-        </p>
        <p> Note that the three distinct areas in that diagram represent one of the true possibilities of the conditional statement. The area that does *not* appear is the "dreaded row;" when the if-part is true and the then-part is false. This illustrates that there are no counterexamples for conditional statements that are always true.</p>
        <exercise>
-           <p>
+           <statement>
+        <p>
                Reword each conditional statement as a universally quantified statement. Then draw a Venn diagram representing each conditional statement as a universally quantified statement, identify each of the regions, and give an example of an element in each region:
            </p>
-           <ol>
+           <p><ol>
                <li>
                    <p>
                        If <m>x</m> is a whole number with a ones-digit of 0 then <m>x</m> is divisible by 5. (domain: all whole numbers)
@@ -1298,16 +1296,15 @@ select all those cards, but only those cards, which you would have to turn over 
                        If <m>n</m> is a number whose English name has four letters, then <m>n</m> is odd or less than eight. (domain: all counting numbers). Make this diagram with three circles: all numbers with four letters in their name, all numbers less than eight, and all odd numbers.  
                    </p>
                </li>
-           </ol>
+           </ol></p>
+           </statement>
            <solution>
                <p>
                    Reworded: "All whole numbers with a ones-digit of 0 are divisible by 5"
                </p>
-               <p>
-                <image source="Checkpoint2.10.svg" width="50%">
-                    <description>All whole numbers with a ones-digit of 0 are divisible by 5</description>
+               <image source="Checkpoint2.10.svg" width="50%">
+                    <shortdescription>All whole numbers with a ones-digit of 0 are divisible by 5</shortdescription>
                 </image>
-               </p>
                <p>
                    Regions:
                    <ol>
@@ -1430,22 +1427,20 @@ select all those cards, but only those cards, which you would have to turn over 
         </p>
         <p>
             Let's formalize these as a definition:
-            <definition xml:id="def-ConvInvContra">
+            </p>
+        <definition xml:id="def-ConvInvContra">
                 <statement>
                     <p>
                         Let S="if P then Q" be a conditional statement for some P and Q. Then the conditional statement "if Q then P" is the <term>converse</term>" of S, the conditional statement "if (not P) then (not Q)" is the <term>inverse</term> of S, and the conditional statement "if (not Q) then (not P)" is the <term>contrapositive</term> of S.
                     </p>
                 </statement>
             </definition>
-        </p>
         <p>
             We can show that the contrapositive is logically equivalent to the original statement. Let's do it using a truth table:
         </p>
-        <p>
-            <image source="Section 2.6a.svg">
+        <image source="Section 2.6a.svg">
                 <shortdescription>Truth Table for "If P then Q"</shortdescription>
             </image>
-        </p>
         <p>
             You can see that no matter what the truth values for P and Q, the truth value of the original statement "if P then Q" and the contrapositive statement "If (not Q) then (not P)" agree. So, if we want, we can reword a conditional statement to its contrapositive.
         </p>
@@ -1454,21 +1449,22 @@ select all those cards, but only those cards, which you would have to turn over 
            
         </p>
         <exercise>
-            <p>Show that the converse and inverse of a conditional statement are logically equivalent.</p>
+            <statement>
+        <p>Show that the converse and inverse of a conditional statement are logically equivalent.</p>
+            </statement>
             <solution>
-                <p>
-                    <image source="Example2.14.svg">
+                <image source="Example2.14.svg">
                         <shortdescription>Truth table for converse and inverse of "If P then Q"</shortdescription>
                     </image>
-                </p>
                 <p>
                     You can see that no matter what the truth values for P and Q, the truth value of the converse statement "if Q then P" and the inverse statement "If (not P) then (not Q)" agree. 
                 </p>
             </solution>
         </exercise>
         <example xml:id="Bicond1">
-            <p>Write the converse, inverse, and contrapositive of the following statements. Determine the truth value of each conditional statement:</p>
-            <ol>
+            <statement>
+        <p>Write the converse, inverse, and contrapositive of the following statements. Determine the truth value of each conditional statement:</p>
+            <p><ol>
                 <li>
                     <p>
                         If T is a polygon with three sides, then T is a triangle (domain: polygona).
@@ -1479,7 +1475,8 @@ select all those cards, but only those cards, which you would have to turn over 
                         If L is a whole number with a ones-digit of 2 or 4, then L is even (domain: whole numbers). 
                     </p>
                 </li>
-            </ol>
+            </ol></p>
+            </statement>
             <solution>
                 <p>
                     Original: If T is a polygon with three sides, then T is a triangle. (T)
@@ -1498,7 +1495,7 @@ select all those cards, but only those cards, which you would have to turn over 
                 <p>
                     Note that the if-part of this statement is a compound, so we have to be careful negating it. If we let A = "have a ones digit of 2" and B = "have a ones digit of 4", we can either say "has a ones digit other than 2 or 4" [not (A or B)] or we can say "does not have a ones digit of 2 and does not have a ones digit of 4" [(not A) and (not B)]. We will use the first, but the second is equally correct.
                 </p>
-                <ol>
+                <p><ol>
                     <li>
                         <p>
                             Original: If L is a whole number with a ones-digit of 2 or 4, then L is even. (T)
@@ -1519,7 +1516,7 @@ select all those cards, but only those cards, which you would have to turn over 
                             Contrapositive: If L is an odd whole number, then its ones digit is something other than 2 or 4. (T)
                         </p>
                     </li>
-                </ol>
+                </ol></p>
             </solution>
         </example>
        
@@ -1529,43 +1526,42 @@ select all those cards, but only those cards, which you would have to turn over 
         <p>
             Look at the previous examples in <xref ref="Bicond1"/>. Notice in the first example, the original statement and its converse were true (and, it follows that the inverse and contrapositive are true too!). However, in the second, only the original statement and contrapositive were true. Let's view these as Venn diagrams: 
         </p>
-        <p>
-            <image source="Section2.7a.svg" >
+        <image source="Section2.7a.svg">
                 <shortdescription>If a triangle then a three sided polygon Venn Diagram</shortdescription>
             </image>
-            <image source="Section2.7b.svg" >
+        <image source="Section2.7b.svg">
                 <shortdescription>If a three sided polygon then a triangle Venn Diagram</shortdescription>
             </image>
-            <image source="Section2.7c.svg" >
+        <image source="Section2.7c.svg">
                 <shortdescription>If a number ending in 2 or 4 then even Venn Diagram</shortdescription>
             </image>
-        </p>
         <p>
             In the second example, we know there are numbers with ones-digit that aren't 2 or 4 that are still even, so we can think of numbers that do have a ones-digit of 2 or 4 as only a part (later we'll call it a <term>subset</term>) of the even numbers. For example, 10 is a counterexample to "If Q then P" for this example.</p> 
             <p>Looking at the first example, we want both Venn diagrams to be true. The only way for this to be possible is if both circles are actually the same circle! That's because the two ideas of polygons with three sides and triangles are really the same thing. 
 
-                <image source="Section2.7b2.svg">
+                </p>
+        <image source="Section2.7b2.svg">
                     <shortdescription>Biconditional Venn Diagram for Triangles and Three Sided Polygons</shortdescription>
                 </image>
+        <p>
                 
             These situations are very special, and we can think of one part as just a "rewording" of the idea of the other part. Formally, we call statements where both the original statement and its converse are true <term>biconditional statements</term> and we write it as "P if and only if Q", which means "(if P then Q) *and* (if Q then P)". 
         </p>
         <p>
             Let's look at a truth table of the biconditional statement:
         </p>
-        <p>
-            <image source="Section2.72.svg">
+        <image source="Section2.72.svg">
                 <shortdescription>Truth Table for Biconditional</shortdescription>
             </image>
-        </p>
         <p>
             Here you can see that the biconditional statement is true exactly when its truth values match. So it can never be the case that one of P or Q is true and the other false. This idea will inform how we go about proving biconditional statements.
         </p>
         <exercise>
-            <p>
+            <statement>
+        <p>
                 Which of the following statements can be expressed as true biconditional statements? If so, reword the conditional as a biconditional, and if not, give a counterexample to show why not. 
             </p>
-            <ol>
+            <p><ol>
                 <li>
                     <p>
                         If <m>n</m> is an even whole number then <m>n^2</m> is also an even whole number.
@@ -1576,7 +1572,8 @@ select all those cards, but only those cards, which you would have to turn over 
                         (Let <m>a,b</m> be integers). If both <m>a</m> and <m>b</m> are positive, then <m>a+b</m> is positive.
                     </p>
                 </li>
-            </ol>
+            </ol></p>
+            </statement>
             <solution>
                 <p>
                     This can be a true biconditional statement. We can say: a whole number <m>n</m> is even if and only if <m>n^2</m> is even.
@@ -1592,43 +1589,43 @@ select all those cards, but only those cards, which you would have to turn over 
             When we want to prove the biconditional statement "P if and only if Q", we do it in two proofs: first, we prove "if P then Q"; second, we prove "if Q then P". Note that sometimes it's easier to use a logically equivalent form to prove a result (e.g. you can prove the inverse instead of the converse since they are logically equivalent).
         </p>
         <example>
-            <p>Prove " a whole number <m>n</m> is even if and only if <m>n^2</m> is even."</p>
+            <statement>
+        <p>Prove " a whole number <m>n</m> is even if and only if <m>n^2</m> is even."</p>
+            </statement>
             <solution>
                 <p>
                     Let's do "if <m>n</m> is even then <m>n^2</m> is even" first. Then we'll find that it's easier to prove the inverse statement "if <m>n</m> is odd then <m>n^2</m> is odd" than the converse.
                 </p>
-                <ol>
+                <p><ol>
                     <li>
                         <p>
-                            Let <m>n</m> be even. Then <m>n=2k</m> for some whole number <m>k</m>. We want to show that <m>n^2 = 2(\text{integer})</m> which would show that it is always even when <m>n</m> is even. Consider <me>
+                            Let <m>n</m> be even. Then <m>n=2k</m> for some whole number <m>k</m>. We want to show that <m>n^2 = 2(\text{integer})</m> which would show that it is always even when <m>n</m> is even. Consider <md><mrow>
                                 n^2 = (2k)^2 = 4k^2 = 2(2k^2).
-                            </me>
+                            </mrow></md>
                          Since <m>2k^2</m> is a whole number, we have written <m>n^2</m> as an even whole number.  
                         </p>
                     </li>
                     <li>
                         <p>
-                          Let <m>n</m> be odd. Then <m>n=2k+1</m> for some whole number <m>k</m>. We want to show that <m>n^2 = 2(\text{integer})+1</m> which would show that it is always odd when <m>n</m> is odd. Consider <me>
+                          Let <m>n</m> be odd. Then <m>n=2k+1</m> for some whole number <m>k</m>. We want to show that <m>n^2 = 2(\text{integer})+1</m> which would show that it is always odd when <m>n</m> is odd. Consider <md><mrow>
                                 n^2 = (2k+1)^2 = (2k+1)(2k+1) = 4k^2+4k+1 = 2(2k^2+2k)+1.
-                            </me>
+                            </mrow></md>
                          Since <m>2k^2+2k</m> is a whole number, we have written <m>n^2</m> as an odd whole number.  
                         </p>
                     </li>
-                </ol>
+                </ol></p>
                 <p>
                     Since we showed that both the original statement and its inverse are true, we have shown the biconditional statement is true.
                 </p>
             </solution>
         </example>
-        <p>
-            <video youtube="5ZTKEPcYwEM"/>
-        </p>
+        <video youtube="5ZTKEPcYwEM"/>
     </subsection>
 
 </section>
 <section xml:id="sec-Sets">
     <title>Sets</title>
-    <objectives permid="sec-sets-objs" xml:id="objectives-Sets">
+    <objectives xml:id="objectives-Sets">
   <title>Sets</title>
   <introduction>
     <p>
@@ -1667,7 +1664,6 @@ select all those cards, but only those cards, which you would have to turn over 
    <p>
        In this section, we introduce our language for collections of objects and their members. We also look at how to combine collections and the relationship between our language for collections and logic.
    </p>
-   <p>
    <definition xml:id="def-Set">
        <statement>
            <p>
@@ -1687,8 +1683,6 @@ select all those cards, but only those cards, which you would have to turn over 
            </p>
        </statement>
    </definition>
-       
-   </p>
    <p>
        Often, sets are written with capital letters, like <m>A,B,X,Y</m>, and so on, and elements of these sets are written with lower case letters, like <m>a,b,x,y</m>, and so on. If an object <m>a</m> is an element of a set <m>A</m> we write <m>a \in A</m>. If <m>a</m> is not an element of <m>A</m>, we write <m>a \notin A</m>.
    </p>
@@ -1715,8 +1709,9 @@ select all those cards, but only those cards, which you would have to turn over 
    </p>
 
    <exercise>
-       List all of the elements of these sets, which are initially given in a text description or in set builder notation:
-       <ol>
+       <statement>
+        <p>List all of the elements of these sets, which are initially given in a text description or in set builder notation:</p>
+       <p><ol>
            <li>
                <p>
                    <m>A_1 = \{ \text{all prime numbers less than 11} \}</m>
@@ -1737,7 +1732,8 @@ select all those cards, but only those cards, which you would have to turn over 
                   <m>A_4 = \{ \text{prime numbers } p \ | \ p \geq 3 \text{ and } p^2 \text{ is even} \}</m> 
                </p>
            </li>
-       </ol>
+       </ol></p>
+       </statement>
        <solution>
            <p>
                <m>A_1 = \{2,3,5,7 \}</m>. Note that 11 is not included as 11 is not less than 11.
@@ -1764,11 +1760,9 @@ select all those cards, but only those cards, which you would have to turn over 
    Remember that sets do not have an order to their elements. It's simply a list of what the set contains. A good analogy for a set is a bag containing the elements in your set:
 
    </p>
-   <p>
-      <image source="Section3.1a.svg" >
+   <image source="Section3.1a.svg">
         <shortdescription>Bag analogy of a set</shortdescription>
       </image>
-   </p>
    <p>
         Note that in the previous exercise, we came across the set with no elements. We call this the <term>empty set</term> and write it as <m>\{ \}</m> or with <m>\emptyset.</m>
        
@@ -1776,7 +1770,9 @@ select all those cards, but only those cards, which you would have to turn over 
    <p>
        It's very useful to be able to talk about sets contained in other sets. We call these subsets. More generally, let A and B be two sets. If all elements of B are also elements of A, then we say B is a subset of A, and we write <m>B \subseteq A.</m> </p>
 <example>
-   <p> Notice that the definition of a subset contains a quantifier. Use the idea of negation of quantifiers to determine when B is not a subset of A, written <m>B \not \subseteq A</m>. </p>
+   <statement>
+        <p> Notice that the definition of a subset contains a quantifier. Use the idea of negation of quantifiers to determine when B is not a subset of A, written <m>B \not \subseteq A</m>. </p>
+   </statement>
    <solution>
        <p>
            Remember, to negate a quantifier, we change the quantifier type, and negate the open sentence. So <m>B \not \subseteq A</m> means "There is an element in B that is not in A." In the language of counterexamples, this says that there is a counterexample to the definition of subsets.
@@ -1786,18 +1782,16 @@ select all those cards, but only those cards, which you would have to turn over 
 <p>
     You can view the idea of a subset using Venn diagrams. In the diagram below, B is a subset of A:
 </p>
-<p>
-    <image source="Section3.1b.svg">
+<image source="Section3.1b.svg">
         <shortdescription>Subset Venn diagram</shortdescription>
     </image>
-</p>
 <p>
     Let's look at a few examples of subsets to help us understand how the concept works:
 </p>
 
    <example>
       <p> Let's define the following sets: </p>
-       <ol>
+       <p><ol>
            <li>
                <p>
                    <m>A = \{1,2,3,4,5,6,7\}</m>
@@ -1818,7 +1812,7 @@ select all those cards, but only those cards, which you would have to turn over 
                    <m>D = \emptyset</m>
                </p>
            </li>
-       </ol>
+       </ol></p>
        <p>
            Let's check if <m>B \subseteq A</m>. If we find one element that is in B but not in A, then <m>B \not \subseteq A.</m> Note that <m>8 \in B</m> but <m>8 \not \in A</m>. We've found a counterexample to the definition of a subset, thus <m>B \not \subseteq A.</m>
                
@@ -1837,8 +1831,10 @@ select all those cards, but only those cards, which you would have to turn over 
        Another concept that is important to us is the number of elements in a set A, which we call the <term>cardinality</term> of A. We write this <m>|A|</m>.
    </p>
    <example>
+    <p>
        Let's let A,B,C, and D be the sets above. Also let <m>E = \{ \text{all even counting numbers} \}.</m> Then <m>|A| = 7,  \ |B| = 4, \ |C|= 4, \ |D| = 0, \ |E| = \infty</m>.
-   </example>
+   </p>
+</example>
 
    <assemblage xml:id="assemblage-Sets">
     <title>Notes for Additional Understanding</title>
@@ -1859,7 +1855,7 @@ select all those cards, but only those cards, which you would have to turn over 
    <p>
        There are a few sets of numbers that we talk about quite a lot (you've probably noticed that so far). Since they are so commonly used, mathematicians have some notation for these, and we'll use this throughout the rest of the textbook to save time and space.
    </p>
-   <ul>
+   <p><ul>
        <li>
            <p>
                We let <m>\mathbb{N} = \{1,2,3,4, \ldots \}</m> and call it the set of <term>natural numbers</term>, or <term>counting numbers</term>.
@@ -1885,18 +1881,18 @@ select all those cards, but only those cards, which you would have to turn over 
                We let <m>\mathbb{R} = \{ \text{all numbers on the number line} \}</m> be the set of <term>real numbers</term>. This set includes numbers like <m>\pi, \sqrt{2},</m> and all others.
            </p>
        </li>
-   </ul>
+   </ul></p>
    <p>
        From the following diagram you can see that these sets are listed in a "subset ordering", that is <m>\mathbb{N} \subseteq \mathbb{N}_0 \subseteq \mathbb{Z} \subseteq \mathbb{Q} \subseteq \mathbb{R}</m>.
    </p>
-   <p>
-       <image source="Section3.1c.svg">
+   <image source="Section3.1c.svg">
         <shortdescription>Inclusion Diagram of Number Sets</shortdescription>
        </image>
-   </p>
 
    <exercise>
-      <p>Let A,B,C be sets that aren't the empty set (so <m>A,B,C \neq \emptyset</m>). Show that if <m>A \subseteq B</m> and <m>B \subseteq C</m> then <m>A \subseteq C</m>. </p>
+      <statement>
+        <p>Let A,B,C be sets that aren't the empty set (so <m>A,B,C \neq \emptyset</m>). Show that if <m>A \subseteq B</m> and <m>B \subseteq C</m> then <m>A \subseteq C</m>. </p>
+      </statement>
       <solution>
           <p>
               Note that this is an if-then statement. So we need to show that it's never the case that the if-part is true and the then-part is false. But, in the definition of subsets we have additional if-then statements as well, so we have to be careful with these "nested" conditional statements.
@@ -1914,11 +1910,9 @@ select all those cards, but only those cards, which you would have to turn over 
           <p>
               Note that you can see this visually using the following Venn diagram:
           </p>
-          <p>
-              <image source="Checkpoint3.7.svg">
+          <image source="Checkpoint3.7.svg">
                 <shortdescription>Inclusion diagram for A, B, and C above</shortdescription>
               </image>
-          </p>
 
       </solution>
    </exercise>
@@ -2001,7 +1995,7 @@ select all those cards, but only those cards, which you would have to turn over 
        </definition>
        <example>
            <p> Suppose we were only interested in the counting numbers up to 10. Let's define the universe <m>U = \{ 1,2,3, \ldots , 9, 10 \}</m> and the following sets: </p>
-       <ol>
+       <p><ol>
            <li>
                <p>
                    <m>A = \{1,2,3,4,5,6,7\}</m>
@@ -2012,25 +2006,24 @@ select all those cards, but only those cards, which you would have to turn over 
                    <m>B = \{2,4,6,8\}</m>
                </p>
            </li>
-        </ol>
+        </ol></p>
         <p>
-            Then <me>A \cup B = \{ 1,2,3,4,5,6,7,8\}, \ A \cap B = \{2,4,6\}, \ A - B = \{1,3,5,7\}, \ B - A = \{8\}, \ \sim A = \{8,9,10\} </me>
+            Then <md><mrow>A \cup B = \{ 1,2,3,4,5,6,7,8\}, \ A \cap B = \{2,4,6\}, \ A - B = \{1,3,5,7\}, \ B - A = \{8\}, \ \sim A = \{8,9,10\} </mrow></md>
         </p>
         <p>
             Here are some Venn diagrams showing the sets above:
         </p>
-        <p>
-            <image source="Example3.14.svg">
+        <image source="Example3.14.svg">
                 <shortdescription>Venn Diagram for sets above</shortdescription>
             </image>
-        </p>
        </example>
        <exercise>
-           <p>
+           <statement>
+        <p>
                Let the universe <m>U = \{ \text{ all polygons } \}</m> and define the following sets:
-               <me> A = \{ \text{ all triangles } \}, </me>
-               <me> B = \{ \text{ all polygons with at least one obtuse angle (angle larger than 90 degrees) }\}, </me>
-               <me> C= \{ \text{ all polygons with at most 5 sides } \}.</me>
+               <md><mrow> A = \{ \text{ all triangles } \}, </mrow></md>
+               <md><mrow> B = \{ \text{ all polygons with at least one obtuse angle (angle larger than 90 degrees) }\}, </mrow></md>
+               <md><mrow> C= \{ \text{ all polygons with at most 5 sides } \}.</mrow></md>
            </p>
            <p>
                For each set:
@@ -2081,61 +2074,66 @@ select all those cards, but only those cards, which you would have to turn over 
                        </p>
                    </li>
                </ol>
-               <solution>
+               </p>
+       </statement>
+       <solution>
                    <p>
                        Since elements in an intersection need to satisfy  being a member of *both* A and B, we have that <m>A \cap B = \{ \text{ obtuse triangles} \}</m>.
 
                    </p>
                    <p> A possible example of an element in this set is a triangle with one angle of 100 degrees:
-                       <image source="Checkpoint3.15a.svg">
+                       </p>
+               <image source="Checkpoint3.15a.svg">
                         <shortdescription>An obtuse triangle</shortdescription>
                        </image>
+               <p>
                        A possible example of an element not in this set is a square:
-                       <image source="square_diagram_same_size.svg">
+                       </p>
+               <image source="square_diagram_same_size.svg">
                         <shortdescription>A square</shortdescription>
                        </image>
-                   </p>
                </solution>
-               <solution>
+       <solution>
                    <p>
                        Since elements in a union need to satisfy  being a member of *either* A or C (or both), we have that <m>A \cup C = \{ \text{ all polygons that are triangles or have at most 5 sides.} \}</m>. However, triangles are polygons of at most 5 sides (they have three). Thus we have that <m>A \subseteq C</m> and thus we can express <m>A \cup C = \{ \text{ all polygons of at most 5 sides.} \}</m> and note <m>A \cup C = C</m>.
 
                    </p>
-                   <p>
-                       <image source="Checkpoint3.15b.svg">
+                   <image source="Checkpoint3.15b.svg">
                         <shortdescription>Venn diagram of polygons of at most 5 sides and triangles</shortdescription>
                        </image>
-                   </p>
                    <p>
                        An example of an element of the set is the square:
-                       <image source="square_diagram_same_size.svg">
+                       </p>
+               <image source="square_diagram_same_size.svg">
                         <shortdescription>Picture of a square</shortdescription>
                        </image>
+               <p>
                        and a non-example would be a hexagon since it has more than 5 sides:
-                       <image source="hexagon_diagram_same_size.svg">
+                       </p>
+               <image source="hexagon_diagram_same_size.svg">
                         <shortdescription>Picture of a hexagon</shortdescription>
                        </image>
-
-                   </p>
                    
                </solution>
-               <solution>
+       <solution>
                    <p>
                        Since elements in complement are all elements not in the original set, we have that <m>\sim B = \{ \text{ all polygons with no obtuse angles } \}</m>. In a future Geometry chapter we will show that this set will only contain certain triangles and quadrilaterals (polygons with 4 sides).
 
                    </p>
                    <p>
                        An example of an element in the set is a square, since it has all angles of measure exactly 90 degrees (and not larger):
-                       <image source="square_diagram_same_size.svg">
+                       </p>
+               <image source="square_diagram_same_size.svg">
                         <shortdescription>Picture of a square</shortdescription>
                        </image>
+               <p>
                         A non-example is a triangle with one angle with measure 100 degrees:
-                        <image source="Checkpoint3.15a.svg">
+                        </p>
+               <image source="Checkpoint3.15a.svg">
                             <shortdescription>Picture of an obtuse triangle</shortdescription>
                         </image>
-                   </p>
                </solution>
-                 <solution>
+       <solution>
                    <p>
                        Since elements in the set difference need to satisfy being a member of C but not B, we have that <m>C - B = \{ \text{ polygons with at most 5 sides but without any obtuse angles } \}</m>. Again, in a future chapter we will show that <m>\sim B = C - B</m>
 
@@ -2144,7 +2142,7 @@ select all those cards, but only those cards, which you would have to turn over 
                        Note that the examples and non-examples from the previous part work for this set as well.
                    </p>
                </solution>
-               <solution>
+       <solution>
                    
                    <p>
                        Elements in the set difference need to satisfy being a member of A but not A. However there are, of course, *no* elements that are both a member and not a member of a set. Thus, we have that <m>A - A =\emptyset</m>. 
@@ -2155,28 +2153,25 @@ select all those cards, but only those cards, which you would have to turn over 
                    </p>
                
                </solution>
-           </p>
        </exercise>
        <video youtube="x53Fqvr3T_E"/>
    </subsection>
 </section>
-   <section>
+   <exercises>
     <title>Supplemental Exercises</title>
-    <subsection xml:id="logic-problems">
+    <subexercises xml:id="logic-problems">
   <title>Logic Questions</title>
-  <exercises>
-  
-    <exercise>
+  <exercise>
       <statement>
         <p>Which of the following are statements?</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li>It rained yesterday in Nova Scotia.</li>
           <li>All cars have engines.</li>
           <li>Did you see the game last night?</li>
           <li>All dogs go to Heaven.</li>
           <li>This statement is false.</li>
           <li>Come visit sometime.</li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
     
@@ -2189,7 +2184,7 @@ select all those cards, but only those cards, which you would have to turn over 
     <exercise>
       <statement>
         <p>Given each truth table below, provide a statement it represents (that is, define P and Q and determine the relationship between them).</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li>
             <tabular>
               <row><cell>P</cell><cell>Q</cell><cell/></row>
@@ -2226,21 +2221,21 @@ select all those cards, but only those cards, which you would have to turn over 
               <row><cell>F</cell><cell>F</cell><cell>T</cell></row>
             </tabular>
           </li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
     
     <exercise>
       <statement>
         <p>Which of the following are open sentences? For each open sentence, identify its domain.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>x+3&lt;5</m></li>
           <li>Dog <m>D</m> is a mastiff.</li>
           <li>Vitamin C helps prevent scurvy.</li>
           <li>The statement <m>P</m> is both true and false.</li>
           <li>Some countries have kings.</li>
           <li>No one lives in a house.</li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
     
@@ -2259,47 +2254,47 @@ select all those cards, but only those cards, which you would have to turn over 
     <exercise>
       <statement>
         <p>Draw a truth table for each of the following.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li>The cow is awake and the pig is asleep.</li>
           <li>Stores accept cash or credit as payment.</li>
           <li>Education prepares you for a career or is a poor way to spend your time.</li>
           <li>Anna and Jordan are not happy.</li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
     
     <exercise>
       <statement>
         <p>Write a negation of each of the following.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li>Gravity is not a force.</li>
           <li>City <m>C</m> has a population of at least 10 million.</li>
           <li>Harold ate a burger and fries for lunch.</li>
           <li>There is at least one penguin that has never seen Antarctica.</li>
           <li>Everyone on campus is a student or a staff-member.</li>
           <li>No beverage is hot and sweet.</li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
     
     <exercise>
       <statement>
         <p>For each of the following statements, give a logically equivalent statement with the same domain.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li>Peter is not unhappy.</li>
           <li>Not all books are informative or interesting.</li>
           <li>All sculptures are not made of marble.</li>
           <li>No film has sound.</li>
           <li><m>n-2=9</m></li>
           <li>Some buses have 4 tires.</li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
     
     <exercise>
       <statement>
         <p>Draw (and label) a Venn diagram to illustrate each of the following quantified statements.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li>All parrots are birds.</li>
           <li>Some widgets are gizmos.</li>
           <li>No mountains are volcanoes.</li>
@@ -2308,7 +2303,7 @@ select all those cards, but only those cards, which you would have to turn over 
           <li>Not all athletes have strict diets and exercise every day.</li>
           <li>Some vegans eat honey, but no vegans eat chicken.</li>
           <li>All mammals breathe oxygen, but not all oxygen-breathers are mammals.</li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
     
@@ -2326,42 +2321,43 @@ select all those cards, but only those cards, which you would have to turn over 
           <row><cell>T</cell><cell>F</cell><cell>F</cell><cell/></row>
           <row><cell>F</cell><cell>F</cell><cell>F</cell><cell/></row>
         </tabular>
-        <ol marker="a">
+        <p><ol marker="a">
           <li>How many rows would be required to construct a truth table for "(P and Q) or (R or S)"?</li>
           <li>Construct a truth table for "(P or Q) and R."</li>
           <li>Is "(P or R) and Q" logically equivalent to "(P or Q) and R"? Why or why not?</li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
     
-  </exercises>
-</subsection>
+  </subexercises>
 
-<subsection xml:id="conditional-problems">
+<subexercises xml:id="conditional-problems">
   <title>Conditional Questions</title>
-  <exercises>
-  
-    <exercise>
+  <exercise>
       <statement>
         <p>Which of the following are conditional statements?</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li>When it rains, it pours.</li>
           <li>If you have any snacks left over, can I have them?</li>
           <li>If the stock market crashes, the economy will enter a recession.</li>
           <li><m>c+d</m> is even if <m>c</m> and <m>d</m> are both multiples of 3.</li>
           <li>Let someone else hold your phone if you're scared of dropping it.</li>
           <li>If you want to cross the street, then make sure to look both ways for traffic first.</li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
     
     <exercise>
       <statement>
-        <p>Is the following a valid direct proof of “if <m>n</m> is even then <m>n^3</m> is even”? How do you know?</p>
+        <p>Is the following a valid direct proof of <q>if <m>n</m> is even then <m>n^3</m> is even</q>? How do you know?</p>
         <p>
-          Assume <m>n=2</m>.<br/>
-          Then, <m>n^3=8</m>.<br/>
-          Since 2 and 8 are even, we have shown “if <m>n</m> is even then <m>n^3</m> is even” to be true.
+          Assume <m>n=2</m>.
+        </p>
+        <p>
+          Then, <m>n^3=8</m>.
+        </p>
+        <p>
+          Since 2 and 8 are even, we have shown <q>if <m>n</m> is even then <m>n^3</m> is even</q> to be true.
         </p>
       </statement>
     </exercise>
@@ -2369,24 +2365,24 @@ select all those cards, but only those cards, which you would have to turn over 
     <exercise>
       <statement>
         <p>For each of the following conditional statements, write a contrapositive.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li>If the Blue Jays win the World Series, I will eat my hat.</li>
           <li>Sharks die if they stop moving.</li>
           <li>When the weather is cold, the roads are slippery.</li>
           <li>If <m>n</m> is odd, then it can be written as the sum of an even number and an odd number.</li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
     
     <exercise>
       <statement>
         <p>For each of the following conditional statements, determine its truth value. If it is false, make it true by limiting its domain.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li>If <m>p</m> is prime, then <m>p^2</m> is odd.</li>
           <li>If <m>Q</m> is a polygon, then the sum of its interior angles is at least <m>360^\circ</m>.</li>
           <li>If person <m>A</m> speaks both official languages of Canada, then they are bilingual.</li>
           
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
     
@@ -2399,65 +2395,62 @@ select all those cards, but only those cards, which you would have to turn over 
     <exercise>
       <statement>
         <p>Which of the following are biconditional statements?</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li>If the sky is clear at night, you can see the stars.</li>
           <li>You will excel academically if and only if you study diligently.</li>
           <li><m>2n</m> is even exactly when <m>n</m> is an integer.</li>
           <li>If <m>x</m> is an integer, then <m>x^2</m> is as well.</li>
           <li>If an animal is a bird then it has feathers, and if an animal has feathers then it is a bird.</li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
     
    
     
-  </exercises>
-</subsection>
+  </subexercises>
 
-<subsection xml:id="sets-problems">
+<subexercises xml:id="sets-problems">
   <title>Set Theory Questions</title>
-  <exercises>
-  
-    <exercise>
+  <exercise>
       <statement>
         <p>For each of the following sets, state a possible universe.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li>{a, b, c, d, e, f}</li>
           <li><m>{1, 2, 3, 5, 1, 4}</m></li>
           <li>{Cats, dogs, parrots, goldfish, snakes}</li>
           <li><m>\{x \in \mathbb{Z} | x \text{ is prime}\}</m></li>
           <li>{I want to go to the park.}</li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
     
     <exercise>
       <statement>
         <p>Rewrite each of the following sets by listing their members.</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li>{All egg-laying mammals}</li>
           <li>{All Canadian provinces}</li>
           <li><m>∅</m></li>
           <li>{All prime numbers between 10 and 30}</li>
           <li><m>\{x \in \mathbb{Z} ∣ |x| &lt; 4\}</m></li>
           <li>{Canadian NHL teams}</li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
     
     <exercise>
       <statement>
         <p>Using the following sets, write the resulting set of each of the set operations below:</p>
-        <p><m>A = \{1, 2, 3, 7, 8\}</m><br/>
-           <m>B = \{4, 9, 1, 0\}</m><br/>
-           <m>C = \{1^4, 2^2, (7-2), 10\}</m><br/>
-           <m>D = \{6\}</m></p>
-        <ol marker="a">
+        <p><m>A = \{1, 2, 3, 7, 8\}</m></p>
+        <p><m>B = \{4, 9, 1, 0\}</m></p>
+        <p><m>C = \{1^4, 2^2, (7-2), 10\}</m></p>
+        <p><m>D = \{6\}</m></p>
+        <p><ol marker="a">
           <li><m>A \cup B</m></li>
           <li><m>B \cap C</m></li>
           <li><m>A \cap B \cap C</m></li>
           <li><m>B - A</m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
     
@@ -2469,7 +2462,7 @@ select all those cards, but only those cards, which you would have to turn over 
     
     <exercise>
       <statement>
-        <p>Within the universe <m>\mathbb{Z}</m>, find <m>\tilde\mathbb{N}</m>.</p>
+        <p>Within the universe <m>\mathbb{Z}</m>, find <m>\sim\mathbb{N}</m>.</p>
       </statement>
     </exercise>
     
@@ -2481,48 +2474,45 @@ select all those cards, but only those cards, which you would have to turn over 
     
     <exercise>
       <statement>
-        <p>In the universe of integers, if <m>A - B = \{n \in \mathbb{N}_0 | 2 = 2k \text{ for some } k \in \mathbb{N_0} \}</m>, then for each of the following values of <m>A</m>, find <m>B</m> if possible.</p>
-        <ol marker="a">
+        <p>In the universe of integers, if <m>A - B = \{n \in \mathbb{N}_0 \mid n = 2k \text{ for some } k \in \mathbb{N}_0 \}</m>, then for each of the following values of <m>A</m>, find one possible set <m>B</m>, if such a set exists.</p>
+        <p><ol marker="a">
           <li><m>A = \mathbb{Z}</m></li>
           <li><m>A = \mathbb{N}_0</m> …</li>
           <li><m>A = \mathbb{N}</m> …</li>
           <li><m>A = \mathbb{Q}</m> …</li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
     
     <exercise>
       <statement>
         <p>What is the cardinality of each of the following sets?</p>
-        <ol marker="a">
+        <p><ol marker="a">
           <li><m>\{corn, peas, carrots, potatoes, tomatoes, pumpkins\}</m></li>
-          <li><m>\{x \in \mathbb{N} | x \text{ is a perfect square and } x ≤ 100\}</m></li>
+          <li><m>\{x \in \mathbb{N} | x \text{ is a perfect square and } x \leq 100\}</m></li>
           <li> <m>\{x \ | \ x \text{is a two digit natural number with no digit being 7 and } x \leq 100 \}</m> </li>
           <li><m>\{40, 45, 50, 55, \ldots, 375, 380, 385 \} </m></li>
-        </ol>
+        </ol></p>
       </statement>
     </exercise>
     
     
     
-  </exercises>
-</subsection>
-<subsection xml:id="explanatory-questions">
+  </subexercises>
+<subexercises xml:id="explanatory-questions">
   <title>Explanatory and Critical Thinking Questions</title>
-  <exercises>
-
-    <!-- Logic -->
+  <!-- Logic -->
     <exercise>
       <statement>
-        <p>A student says: “The sentence ‘This statement is false’ must be false, because it says so.”  
+        <p>A student says: <q>The sentence <sq>This statement is false</sq> must be false, because it says so.</q>  
         Do you agree? Explain what makes this sentence different from other statements in logic.</p>
       </statement>
     </exercise>
 
     <exercise>
       <statement>
-        <p>Another student argues: “Questions and commands are not statements, because they don’t have truth values.  
-        But they are still useful in logic because we can always assign them ‘true’ or ‘false.’”  
+        <p>Another student argues: <q>Questions and commands are not statements, because they don't have truth values.  
+        But they are still useful in logic because we can always assign them <sq>true</sq> or <sq>false.</sq></q>  
         Identify the flaw in this reasoning.</p>
       </statement>
     </exercise>
@@ -2530,51 +2520,50 @@ select all those cards, but only those cards, which you would have to turn over 
     <!-- Conditionals -->
     <exercise>
       <statement>
-        <p>A student claims: “The contrapositive of ‘If a shape is a square, then it has four sides’ is  
-        ‘If a shape is not a square, then it does not have four sides.’”  
+        <p>A student claims: <q>The contrapositive of <sq>If a shape is a square, then it has four sides</sq> is  
+        <sq>If a shape is not a square, then it does not have four sides.</sq></q>  
         Is this correct? If not, explain why and give the correct contrapositive.</p>
       </statement>
     </exercise>
 
     <exercise>
       <statement>
-        <p>Consider the statement: “If n is even, then n² is divisible by 4.”  
-        A student says: “This is true because 2² = 4 and 4 is divisible by 4.”  
-        Critique the student’s reasoning. What mistake are they making, and how should the statement be proved?</p>
+        <p>Consider the statement: <q>If <m>n</m> is even, then <m>n^2</m> is divisible by 4.</q>  
+        A student says: <q>This is true because <m>2^2 = 4</m> and 4 is divisible by 4.</q>  
+        Critique the student's reasoning. What mistake are they making, and how should the statement be proved?</p>
       </statement>
     </exercise>
 
     <!-- Sets -->
     <exercise>
       <statement>
-        <p>A student writes: “The set {1, 2, 2, 3} has four elements.”  
+        <p>A student writes: <q>The set {1, 2, 2, 3} has four elements.</q>  
         Explain why this is incorrect, and clarify how sets treat repeated elements.</p>
       </statement>
     </exercise>
 
     <exercise>
       <statement>
-        <p>Another student argues: “The empty set must contain something — otherwise, how would we know it exists?”  
+        <p>Another student argues: <q>The empty set must contain something <mdash/> otherwise, how would we know it exists?</q>  
         Do you agree or disagree? Explain carefully.</p>
       </statement>
     </exercise>
 
     <exercise>
       <statement>
-        <p>Suppose a student claims: “Since A ∩ B is always a subset of A and B, then A ∪ B must always be a subset of both as well.”  
+        <p>Suppose a student claims: <q>Since <m>A \cap B</m> is always a subset of <m>A</m> and <m>B</m>, then <m>A \cup B</m> must always be a subset of both as well.</q>  
         Explain why this reasoning is flawed, and give a counterexample.</p>
       </statement>
     </exercise>
 
-  </exercises>
-</subsection>
+  </subexercises>
 
 
 
     
 
 
-   </section>
+   </exercises>
 
 
 
